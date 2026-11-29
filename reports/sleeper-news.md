@@ -2,32 +2,47 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6074**
-- Newly captured: **8**
+- Stored stories: **6050**
+- Newly captured: **7**
 
 ## Latest news
 
-- **NEW — Troy Franklin** — Troy Franklin - One catch in blowout loss (2026-11-29T02:00:57Z)
+- **NEW — A.J. Brown** — A.J. Brown (hamstring) placed on IR (2026-11-29T09:20:40.719000Z)
+  - Brown will miss at least four more games with another stint on injured reserve. 
+  - Source: https://www.fantasypros.com/nfl/news/623265/aj-brown-hamstring-placed-on-ir.php
+- **NEW — Travis Hunter** — Travis Hunter a Speculative Stash Following Injury to Teammate (2026-11-29T02:16:25Z)
+  - Source: https://www.rotoballer.com/player-news/travis-hunter-a-speculative-stash-following-injury-to-teammate/2007362
+- **NEW — Kaelon Black** — Kaelon Black Remains Rosterable Despite Week 11 Dud (2026-11-29T02:01:25Z)
+  - Source: https://www.rotoballer.com/player-news/kaelon-black-remains-rosterable-despite-week-11-dud/2007360
+- **Troy Franklin** — Troy Franklin - One catch in blowout loss (2026-11-29T02:00:57Z)
   - The wideout logged 20 of 71 offensive snaps, playing ahead of Marvin Mims as the Broncos' WR4 behind Courtland Sutton, Jaylen Waddle and Pat Bryant. It's been a 2026 to forget for Franklin, who has just 10 catches for 101 yards and no touchdowns on 18 targets after producing a 65-709-6 receiving line during the regular season last campaign.
-- **NEW — Chris Boswell** — Chris Boswell - Knocks in both FG attempts Friday (2026-11-29T01:48:33Z)
+- **Chris Boswell** — Chris Boswell - Knocks in both FG attempts Friday (2026-11-29T01:48:33Z)
   - Boswell converted a 47-yard FG in the second quarter and added a 33-yarder early in the fourth. The veteran kicker has been perfect since Pittsburgh's Week 9 bye, going 6-for-6 on field-goal attempts and 5-for-5 on PAT tries in three games over that span. On the season, Boswell has made 24 of 29 field-goal tries and all 21 of his point-after attempts.
-- **NEW — Ted Hurst III** — Ted Hurst III Could be Desperation Deep League Play (2026-11-28T22:19:15Z)
+- **NEW — Braelon Allen** — Braelon Allen's Fantasy Upside Fading (2026-11-29T01:46:11Z)
+  - Source: https://www.rotoballer.com/player-news/braelon-allens-fantasy-upside-fading/2007358
+- **NEW — Jalen Coker** — Jalen Coker is Drop-Candidate Due to Inconsistent Play (2026-11-28T22:55:14Z)
+  - Source: https://www.rotoballer.com/player-news/jalen-coker-is-drop-candidate-due-to-inconsistent-play/2007341
+- **NEW — Mike Washington Jr.** — Mike Washington Jr. is Losing Steam as Streaming Option (2026-11-28T22:42:13Z)
+  - Source: https://www.rotoballer.com/player-news/mike-washington-jr-is-losing-steam-as-streaming-option/2007333
+- **NEW — Cade Otton** — Cade Otton is Avoidable for Week 12 (2026-11-28T22:30:18Z)
+  - Source: https://www.rotoballer.com/player-news/cade-otton-is-avoidable-for-week-12/2007329
+- **Ted Hurst III** — Ted Hurst III Could be Desperation Deep League Play (2026-11-28T22:19:15Z)
   - Source: https://www.rotoballer.com/player-news/ted-hurst-iii-could-be-desperation-deep-league-play/2007327
 - **J.K. Dobbins** — J.K. Dobbins - Has suspension lifted (2026-11-28T22:10:20Z)
   - Dobbins was handed a one-game ban by Denver for conduct detrimental to the team this week, and he completed it upon the conclusion of Friday's 27-5 loss at Pittsburgh. Now that he's available again to the backfield, the team waived Cody Schrader on Saturday, but Dobbins will remain behind rookie fourth-rounder Jonah Coleman. RJ Harvey (knee) also is eligible to be activated from IR ahead of Week 13 action. As a result, Dobbins seemingly is an afterthought in the Broncos offense.
-- **NEW — Chris Godwin Jr.** — Chris Godwin Jr. is Desperation Flex Option (2026-11-28T22:08:16Z)
+- **Chris Godwin Jr.** — Chris Godwin Jr. is Desperation Flex Option (2026-11-28T22:08:16Z)
   - Source: https://www.rotoballer.com/player-news/chris-godwin-jr-is-desperation-flex-option/2007325
-- **NEW — Emeka Egbuka** — Emeka Egbuka is Risky Flex Play for Week 12 (2026-11-28T21:55:32Z)
+- **Emeka Egbuka** — Emeka Egbuka is Risky Flex Play for Week 12 (2026-11-28T21:55:32Z)
   - Source: https://www.rotoballer.com/player-news/emeka-egbuka-is-risky-flex-play-for-week-12/2007323
 - **Roman Wilson** — Roman Wilson - Hauls in 37-yard pass vs. Denver (2026-11-28T21:54:06Z)
   - Wilson was on the field for only five of the Steelers' 47 offensive snaps Friday. The third-year wideout connected with Mason Rudolph on a 37-yard pass early in the fourth quarter to set the Steelers up in the red zone, and the drive ended four plays later with a 33-yard field goal by Chris Boswell. With Michael Pittman back from injured reserve, it looks like Wilson has been downgraded to the WR4 role behind Pittman, DK Metcalf and Germie Bernard. The Steelers will welcome in the Texans for Week 13 on Sunday, Dec. 6.
-- **NEW — Kenny Gainwell** — Kenny Gainwell has Flex Upside in PPR Formats (2026-11-28T21:48:17Z)
+- **Kenny Gainwell** — Kenny Gainwell has Flex Upside in PPR Formats (2026-11-28T21:48:17Z)
   - Source: https://www.rotoballer.com/player-news/kenny-gainwell-has-flex-upside-in-ppr-formats/2007321
 - **Pat Freiermuth** — Pat Freiermuth - Just one catch in Friday's win (2026-11-28T21:48:07Z)
   - Friday was the Steelers' first game with Mason Rudolph under center after Aaron Rodgers was waived by the team Wednesday. Rudolph completed only nine of 15 passes for 142 yards, and Freirmuth didn't see a pass from the former until early in the fourth quarter. The sixth-year tight end has a 33-310-5 receiving line on 44 targets through 11 regular-season games, but he's caught two passes or fewer in six of those contests. The Steelers will remain home for Week 13 against the Texans on Sunday, Dec. 6.
-- **NEW — Bucky Irving** — Bucky Irving has Excellent Upside for Week 12 (2026-11-28T21:36:11Z)
+- **Bucky Irving** — Bucky Irving has Excellent Upside for Week 12 (2026-11-28T21:36:11Z)
   - Source: https://www.rotoballer.com/player-news/bucky-irving-has-excellent-upside-for-week-12/2007319
-- **NEW — Baker Mayfield** — Baker Mayfield is Superflex Option for Week 12 (2026-11-28T21:27:15Z)
+- **Baker Mayfield** — Baker Mayfield is Superflex Option for Week 12 (2026-11-28T21:27:15Z)
   - Source: https://www.rotoballer.com/player-news/baker-mayfield-is-superflex-option-for-week-12/2007310
 - **A.J. Brown** — A.J. Brown - Placed on injured reserve (2026-11-28T21:12:32Z)
   - Brown had already been ruled out for Sunday's game against the Chargers due to a hamstring injury that he sustained in Week 10 against the Lions. His placement on IR means he'll be required to miss at least the next four games, so the earliest that Brown can return is Week 16 against the Jets. With Romeo Doubs (shoulder) also on IR, that leaves Mack Hollins, DeMario Douglas, Efton Chism and Kyle Williams as the Patriots' top wide receivers for Week 12.
@@ -197,17 +212,3 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Source: https://www.rotoballer.com/player-news/bears-can-re-sign-caleb-williams-after-2026-regular-season/2006747
 - **Travis Etienne Jr.** — Travis Etienne Jr. Still Searching for First Touchdown in Black and Gold (2026-11-28T10:29:15Z)
   - Source: https://www.rotoballer.com/player-news/travis-etienne-jr-still-searching-for-first-touchdown-in-black-and-gold/2006789
-- **Emeka Egbuka** — Low Production for Emeka Egbuka Continues (2026-11-28T10:19:15Z)
-  - Source: https://www.rotoballer.com/player-news/low-production-for-emeka-egbuka-continues/2006770
-- **C.J. Stroud** — C.J. Stroud A Strong Start Against Baltimore (2026-11-28T10:13:23Z)
-  - Source: https://www.rotoballer.com/player-news/c-j-stroud-a-strong-start-against-baltimore/2006751
-- **Tyler Shough** — Tyler Shough Looks to Get Back on Track Against Bengals (2026-11-28T10:07:15Z)
-  - Source: https://www.rotoballer.com/player-news/tyler-shough-looks-to-get-back-on-track-against-bengals/2006738
-- **Woody Marks** — Woody Marks Ready to Return to Timeshare (2026-11-28T10:06:16Z)
-  - Source: https://www.rotoballer.com/player-news/woody-marks-ready-to-return-to-timeshare/2006736
-- **David Montgomery** — David Montgomery a Fringe Starter in Most Leagues (2026-11-28T10:01:11Z)
-  - Source: https://www.rotoballer.com/player-news/david-montgomery-a-fringe-starter-in-most-leagues/2006729
-- **Ladd McConkey** — Ladd McConkey's Value Rising Despite Week 12 QB Concerns (2026-11-28T09:58:50Z)
-  - Source: https://www.rotoballer.com/player-news/ladd-mcconkeys-value-rising-despite-week-12-qb-concerns/2006708
-- **Xavier Hutchinson** — Xavier Hutchinson Looking To Bounce Back in Week 12 (2026-11-28T09:51:17Z)
-  - Source: https://www.rotoballer.com/player-news/xavier-hutchinson-looking-to-bounce-back-in-week-12/2006687

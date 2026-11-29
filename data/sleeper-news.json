@@ -1,16 +1,15 @@
 {
-  "last_checked_at": "2026-11-29T03:30:08Z",
+  "last_checked_at": "2026-11-29T12:27:44Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 299,
   "new_story_ids": [
-    "nfl|11584|rotoballer|229012|1795901771000",
-    "nfl|11627|rotowire|650360|1795917657000",
-    "nfl|12514|rotoballer|229014|1795902932000",
-    "nfl|13317|rotoballer|229016|1795904355000",
-    "nfl|1945|rotowire|650353|1795916913000",
-    "nfl|4037|rotoballer|229015|1795903696000",
-    "nfl|4892|rotoballer|229011|1795901235000",
-    "nfl|7567|rotoballer|229013|1795902497000"
+    "nfl|11576|rotoballer|229020|1795916771000",
+    "nfl|11646|rotoballer|229019|1795906514000",
+    "nfl|12530|rotoballer|229022|1795918585000",
+    "nfl|13305|rotoballer|229018|1795905733000",
+    "nfl|13414|rotoballer|229021|1795917685000",
+    "nfl|5859|fantasy_pros|623265|1795944040719",
+    "nfl|8111|rotoballer|229017|1795905018000"
   ],
   "schema_version": 1,
   "source": {
@@ -20,6 +19,67 @@
     "provider": "Sleeper"
   },
   "stories": [
+    {
+      "analysis": "Brown will miss at least four more games with another stint on injured reserve. ",
+      "description": "The Patriots placed WR A.J. Brown on injured reserve. ",
+      "metadata": {
+        "analysis": "Brown will miss at least four more games with another stint on injured reserve. ",
+        "description": "The Patriots placed WR A.J. Brown on injured reserve. ",
+        "title": "A.J. Brown (hamstring) placed on IR",
+        "topic_id": "1432696783527501824",
+        "url": "https://www.fantasypros.com/nfl/news/623265/aj-brown-hamstring-placed-on-ir.php"
+      },
+      "nfl_team": "NE",
+      "player_id": "5859",
+      "player_name": "A.J. Brown",
+      "position": "WR",
+      "published": 1795944040719,
+      "source": "fantasy_pros",
+      "source_key": "623265",
+      "story_id": "nfl|5859|fantasy_pros|623265|1795944040719",
+      "title": "A.J. Brown (hamstring) placed on IR",
+      "url": "https://www.fantasypros.com/nfl/news/623265/aj-brown-hamstring-placed-on-ir.php"
+    },
+    {
+      "analysis": null,
+      "description": "Jacksonville Jaguars wide receiver/defensive back Travis Hunter should be in line for a heavier offensive workload in this weekend's home tilt with the Tennessee Titans. The former second-overall pick had a standout performance in a Week 6 loss to the Texans, notching 59 yards and a touchdown on 4-of-4 receiving. Since then, though, Hunter has just five total looks while participating on no more than six snaps in a given outing (four games). The timing is strange, but he expects an increase in snap volume over the coming weeks with the news about fellow wideout Parker Washington (shoulder). As it stands, Washington is week-to-week with a shoulder injury, opening the door for Hunter to see a bump in opportunity. The second-year pro has been superb on defense thus far, so owners shouldn't expect the team to go out of their way to play him on offense. However, his athleticism and attachment to the league's sixth-highest-scoring unit (28.7 points per game) at least put him on the radar in deeper formats. Hunter is worthy of a speculative add for fantasy managers with an open bench spot.",
+      "metadata": {
+        "description": "Jacksonville Jaguars wide receiver/defensive back Travis Hunter should be in line for a heavier offensive workload in this weekend's home tilt with the Tennessee Titans. The former second-overall pick had a standout performance in a Week 6 loss to the Texans, notching 59 yards and a touchdown on 4-of-4 receiving. Since then, though, Hunter has just five total looks while participating on no more than six snaps in a given outing (four games). The timing is strange, but he expects an increase in snap volume over the coming weeks with the news about fellow wideout Parker Washington (shoulder). As it stands, Washington is week-to-week with a shoulder injury, opening the door for Hunter to see a bump in opportunity. The second-year pro has been superb on defense thus far, so owners shouldn't expect the team to go out of their way to play him on offense. However, his athleticism and attachment to the league's sixth-highest-scoring unit (28.7 points per game) at least put him on the radar in deeper formats. Hunter is worthy of a speculative add for fantasy managers with an open bench spot.",
+        "title": "Travis Hunter a Speculative Stash Following Injury to Teammate",
+        "topic_id": "1432666571913838592",
+        "url": "https://www.rotoballer.com/player-news/travis-hunter-a-speculative-stash-following-injury-to-teammate/2007362"
+      },
+      "nfl_team": "JAX",
+      "player_id": "12530",
+      "player_name": "Travis Hunter",
+      "position": "DB",
+      "published": 1795918585000,
+      "source": "rotoballer",
+      "source_key": "229022",
+      "story_id": "nfl|12530|rotoballer|229022|1795918585000",
+      "title": "Travis Hunter a Speculative Stash Following Injury to Teammate",
+      "url": "https://www.rotoballer.com/player-news/travis-hunter-a-speculative-stash-following-injury-to-teammate/2007362"
+    },
+    {
+      "analysis": null,
+      "description": "San Francisco 49ers running back Kaelon Black took a step back against a tough Minnesota Vikings defense in Week 11, but still projects as a solid fantasy asset down the season's final stretch. Black had a rough time getting anything going against Minnesota, despite the 49ers cruising to a 35-10 home victory. The rookie logged just six carries in the win and posted his lowest rushing total of the campaign (eight yards). Unfortunately, it was a step in the wrong direction, as he'd recorded at least 11 carries in three straight appearances before Sunday's stinker. Owners can take solace in the fact that Black is the primary backup and would be slated for all the work he could handle if teammate Christian McCaffrey were ever made to miss time. For now, he remains an excellent handcuff/stash candidate, though fantasy managers should temper expectations in a divisional clash with the Seattle Seahawks this weekend.",
+      "metadata": {
+        "description": "San Francisco 49ers running back Kaelon Black took a step back against a tough Minnesota Vikings defense in Week 11, but still projects as a solid fantasy asset down the season's final stretch. Black had a rough time getting anything going against Minnesota, despite the 49ers cruising to a 35-10 home victory. The rookie logged just six carries in the win and posted his lowest rushing total of the campaign (eight yards). Unfortunately, it was a step in the wrong direction, as he'd recorded at least 11 carries in three straight appearances before Sunday's stinker. Owners can take solace in the fact that Black is the primary backup and would be slated for all the work he could handle if teammate Christian McCaffrey were ever made to miss time. For now, he remains an excellent handcuff/stash candidate, though fantasy managers should temper expectations in a divisional clash with the Seattle Seahawks this weekend.",
+        "title": "Kaelon Black Remains Rosterable Despite Week 11 Dud",
+        "topic_id": "1432662797157675008",
+        "url": "https://www.rotoballer.com/player-news/kaelon-black-remains-rosterable-despite-week-11-dud/2007360"
+      },
+      "nfl_team": "SF",
+      "player_id": "13414",
+      "player_name": "Kaelon Black",
+      "position": "RB",
+      "published": 1795917685000,
+      "source": "rotoballer",
+      "source_key": "229021",
+      "story_id": "nfl|13414|rotoballer|229021|1795917685000",
+      "title": "Kaelon Black Remains Rosterable Despite Week 11 Dud",
+      "url": "https://www.rotoballer.com/player-news/kaelon-black-remains-rosterable-despite-week-11-dud/2007360"
+    },
     {
       "analysis": "The wideout logged 20 of 71 offensive snaps, playing ahead of Marvin Mims as the Broncos' WR4 behind Courtland Sutton, Jaylen Waddle and Pat Bryant. It's been a 2026 to forget for Franklin, who has just 10 catches for 101 yards and no touchdowns on 18 targets after producing a 65-709-6 receiving line during the regular season last campaign.",
       "description": "Franklin caught his lone target for one yard in Friday's loss to the Steelers.",
@@ -59,6 +119,86 @@
       "story_id": "nfl|1945|rotowire|650353|1795916913000",
       "title": "Chris Boswell - Knocks in both FG attempts Friday",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New York Jets running back Braelon Allen was productive in the team's Week 11 win against the Chargers, though he's lost considerable fantasy appeal in recent weeks. Allen stepped in admirably for teammate Breece Hall during his five-game absence, stabilizing New York's rushing attack. Over the sample, the former Wisconsin Badger averaged 100.8 rushing yards per outing on a robust 5.42 yards per carry. However, Hall has regained control of the backfield's lead since his return in Week 9, dropping Allen's workload and fantasy value in one fell swoop. Additionally, the former has taken nearly all of the receiving work, out-targeting Allen 11-4 across the three contests. The 22-year-old is still one of the league's premier handcuffs, but remains a volatile option for owners with Hall back at full strength. New York's rushing attack will benefit from a susceptible Dolphins run defense in Week 12.",
+      "metadata": {
+        "description": "New York Jets running back Braelon Allen was productive in the team's Week 11 win against the Chargers, though he's lost considerable fantasy appeal in recent weeks. Allen stepped in admirably for teammate Breece Hall during his five-game absence, stabilizing New York's rushing attack. Over the sample, the former Wisconsin Badger averaged 100.8 rushing yards per outing on a robust 5.42 yards per carry. However, Hall has regained control of the backfield's lead since his return in Week 9, dropping Allen's workload and fantasy value in one fell swoop. Additionally, the former has taken nearly all of the receiving work, out-targeting Allen 11-4 across the three contests. The 22-year-old is still one of the league's premier handcuffs, but remains a volatile option for owners with Hall back at full strength. New York's rushing attack will benefit from a susceptible Dolphins run defense in Week 12.",
+        "title": "Braelon Allen's Fantasy Upside Fading",
+        "topic_id": "1432660279941951488",
+        "url": "https://www.rotoballer.com/player-news/braelon-allens-fantasy-upside-fading/2007358"
+      },
+      "nfl_team": "NYJ",
+      "player_id": "11576",
+      "player_name": "Braelon Allen",
+      "position": "RB",
+      "published": 1795916771000,
+      "source": "rotoballer",
+      "source_key": "229020",
+      "story_id": "nfl|11576|rotoballer|229020|1795916771000",
+      "title": "Braelon Allen's Fantasy Upside Fading",
+      "url": "https://www.rotoballer.com/player-news/braelon-allens-fantasy-upside-fading/2007358"
+    },
+    {
+      "analysis": null,
+      "description": "Carolina Panthers wide receiver Jalen Coker was electric to begin the season, but he hasn't been the same player since then. Over the last five games, Coker has recorded 11 receptions for 121 receiving yards and one touchdown. It hasn't been all his fault, as the Panthers' offense has been struggling to produce points consistently lately. It probably won't get any easier for Coker against the Tampa Bay Buccaneers' defense in Week 12. The Bucs' defense is ranked 12th-best in the league in terms of passing defense. Coker might be able to offer flex value this weekend. However, fantasy managers who need a more consistent option might want to move on. Coker has been struggling for weeks and the Panthers' schedule doesn't get any easier in the coming weeks.",
+      "metadata": {
+        "description": "Carolina Panthers wide receiver Jalen Coker was electric to begin the season, but he hasn't been the same player since then. Over the last five games, Coker has recorded 11 receptions for 121 receiving yards and one touchdown. It hasn't been all his fault, as the Panthers' offense has been struggling to produce points consistently lately. It probably won't get any easier for Coker against the Tampa Bay Buccaneers' defense in Week 12. The Bucs' defense is ranked 12th-best in the league in terms of passing defense. Coker might be able to offer flex value this weekend. However, fantasy managers who need a more consistent option might want to move on. Coker has been struggling for weeks and the Panthers' schedule doesn't get any easier in the coming weeks.",
+        "title": "Jalen Coker is Drop-Candidate Due to Inconsistent Play",
+        "topic_id": "1432617494689886208",
+        "url": "https://www.rotoballer.com/player-news/jalen-coker-is-drop-candidate-due-to-inconsistent-play/2007341"
+      },
+      "nfl_team": "CAR",
+      "player_id": "11646",
+      "player_name": "Jalen Coker",
+      "position": "WR",
+      "published": 1795906514000,
+      "source": "rotoballer",
+      "source_key": "229019",
+      "story_id": "nfl|11646|rotoballer|229019|1795906514000",
+      "title": "Jalen Coker is Drop-Candidate Due to Inconsistent Play",
+      "url": "https://www.rotoballer.com/player-news/jalen-coker-is-drop-candidate-due-to-inconsistent-play/2007341"
+    },
+    {
+      "analysis": null,
+      "description": "Las Vegas Raiders running back Mike Washington Jr. saw a spike in volume in Week 8, but he hasn't seen anywhere near the same amount of usage since then. Last week, Washington carried the ball nine times for 42 yards in the loss to the Denver Broncos. Lead back Ashton Jeanty surprisingly looked good on the ground during that game. He has also been the one doing the majority of the receiving work in the backfield. Washington hasn't been the same fantasy option since his 25 rushing attempt game in Week 8. Right now, Washington cannot be trusted as a starting option in fantasy leagues while Jeanty is healthy. He's only worth holding as a handcuff, but fantasy managers in 12-team standard formats can probably feel safe letting him go.",
+      "metadata": {
+        "description": "Las Vegas Raiders running back Mike Washington Jr. saw a spike in volume in Week 8, but he hasn't seen anywhere near the same amount of usage since then. Last week, Washington carried the ball nine times for 42 yards in the loss to the Denver Broncos. Lead back Ashton Jeanty surprisingly looked good on the ground during that game. He has also been the one doing the majority of the receiving work in the backfield. Washington hasn't been the same fantasy option since his 25 rushing attempt game in Week 8. Right now, Washington cannot be trusted as a starting option in fantasy leagues while Jeanty is healthy. He's only worth holding as a handcuff, but fantasy managers in 12-team standard formats can probably feel safe letting him go.",
+        "title": "Mike Washington Jr. is Losing Steam as Streaming Option",
+        "topic_id": "1432613719048720384",
+        "url": "https://www.rotoballer.com/player-news/mike-washington-jr-is-losing-steam-as-streaming-option/2007333"
+      },
+      "nfl_team": "LV",
+      "player_id": "13305",
+      "player_name": "Mike Washington Jr.",
+      "position": "RB",
+      "published": 1795905733000,
+      "source": "rotoballer",
+      "source_key": "229018",
+      "story_id": "nfl|13305|rotoballer|229018|1795905733000",
+      "title": "Mike Washington Jr. is Losing Steam as Streaming Option",
+      "url": "https://www.rotoballer.com/player-news/mike-washington-jr-is-losing-steam-as-streaming-option/2007333"
+    },
+    {
+      "analysis": null,
+      "description": "Tampa Bay Buccaneers tight end Cade Otton hasn't been a viable fantasy option at all over the last month or so. Over the last five games, Otton has recorded six receptions for 37 yards with zero touchdowns. The 27-year-old was seeing consistent targets during the beginning of the season, but he has only seen more than four in a single game since Week 9. He'll head into a decent matchup against the Carolina Panthers in Week 12. The Panthers' defense ranks 20th against opposing tight ends this season. During their last meeting, Otton finished with zero receptions and only saw one target. He hasn't been consistent enough to trust in basically any fantasy formats right now. He'll be a desperation TE2 play for the Monday Night matchup against Carolina.",
+      "metadata": {
+        "description": "Tampa Bay Buccaneers tight end Cade Otton hasn't been a viable fantasy option at all over the last month or so. Over the last five games, Otton has recorded six receptions for 37 yards with zero touchdowns. The 27-year-old was seeing consistent targets during the beginning of the season, but he has only seen more than four in a single game since Week 9. He'll head into a decent matchup against the Carolina Panthers in Week 12. The Panthers' defense ranks 20th against opposing tight ends this season. During their last meeting, Otton finished with zero receptions and only saw one target. He hasn't been consistent enough to trust in basically any fantasy formats right now. He'll be a desperation TE2 play for the Monday Night matchup against Carolina.",
+        "title": "Cade Otton is Avoidable for Week 12",
+        "topic_id": "1432609943843799040",
+        "url": "https://www.rotoballer.com/player-news/cade-otton-is-avoidable-for-week-12/2007329"
+      },
+      "nfl_team": "TB",
+      "player_id": "8111",
+      "player_name": "Cade Otton",
+      "position": "TE",
+      "published": 1795905018000,
+      "source": "rotoballer",
+      "source_key": "229017",
+      "story_id": "nfl|8111|rotoballer|229017|1795905018000",
+      "title": "Cade Otton is Avoidable for Week 12",
+      "url": "https://www.rotoballer.com/player-news/cade-otton-is-avoidable-for-week-12/2007329"
     },
     {
       "analysis": null,
@@ -122474,633 +122614,6 @@
       "story_id": "nfl|7564|rotoballer|225879|1793363932000",
       "title": "Ja'Marr Chase will play in Week 8 vs. the Titans",
       "url": "https://www.rotoballer.com/player-news/player-news-2116203704739139650/1979394"
-    },
-    {
-      "analysis": null,
-      "description": "Tennessee Titans rookie first-round wide receiver Carnell Tate (shoulder) will not practice on Friday, and his status for the Week 8 game on Sunday against the Cincinnati Bengals is in doubt, according to Paul Kuharsky. Tate picked up a shoulder injury in the Week 7 loss to the Cleveland Browns and has been unable to practice at all this week, so he appears to be doubtful to play this weekend. It is a blow for the Titans and fantasy managers, as Tate has been the most reliable pass-catcher for Tennessee in his first year in the NFL, catching 34 of 51 targets for 413 yards (12.1 yards per catch) and one touchdown. Check back to see whether the 21-year-old is officially ruled out, but as of now, fantasy managers should prepare to be without the fourth overall pick against Cincy. If Tate is officially out, Wan'Dale Robinson will suddenly have WR2 upside and could be peppered with targets this weekend, with Elic Ayomanor also becoming a flex-worthy consideration in deeper leagues.",
-      "metadata": {
-        "description": "Tennessee Titans rookie first-round wide receiver Carnell Tate (shoulder) will not practice on Friday, and his status for the Week 8 game on Sunday against the Cincinnati Bengals is in doubt, according to Paul Kuharsky. Tate picked up a shoulder injury in the Week 7 loss to the Cleveland Browns and has been unable to practice at all this week, so he appears to be doubtful to play this weekend. It is a blow for the Titans and fantasy managers, as Tate has been the most reliable pass-catcher for Tennessee in his first year in the NFL, catching 34 of 51 targets for 413 yards (12.1 yards per catch) and one touchdown. Check back to see whether the 21-year-old is officially ruled out, but as of now, fantasy managers should prepare to be without the fourth overall pick against Cincy. If Tate is officially out, Wan'Dale Robinson will suddenly have WR2 upside and could be peppered with targets this weekend, with Elic Ayomanor also becoming a flex-worthy consideration in deeper leagues.",
-        "title": "Carnell Tate Not Practicing Friday, Status in Doubt for Week 8",
-        "topic_id": "1421926951307714560",
-        "url": "https://www.rotoballer.com/player-news/carnell-tate-not-practicing-friday-status-in-doubt-for-week-8/1979375"
-      },
-      "nfl_team": "TEN",
-      "player_id": "13279",
-      "player_name": "Carnell Tate",
-      "position": "WR",
-      "published": 1793361673000,
-      "source": "rotoballer",
-      "source_key": "225874",
-      "story_id": "nfl|13279|rotoballer|225874|1793361673000",
-      "title": "Carnell Tate Not Practicing Friday, Status in Doubt for Week 8",
-      "url": "https://www.rotoballer.com/player-news/carnell-tate-not-practicing-friday-status-in-doubt-for-week-8/1979375"
-    },
-    {
-      "analysis": null,
-      "description": "Kansas City Chiefs wide receiver Xavier Worthy followed his seven-catch, 73-yard performance against the Los Angeles Chargers in Week 6 with just three receptions for 11 yards on six targets against Seattle in Week 7. Both games came with Rashee Rice sidelined, giving Worthy an opportunity to operate as Kansas City's primary receiver. He played 87% of the offensive snaps against the Seahawks but struggled to turn that involvement into production. Through six games, Worthy has caught 24 passes for 217 yards and one touchdown, averaging 9.0 yards per reception after posting 12.7 last season. His rushing involvement has also disappeared, with no carries in 2026 after recording 11 attempts for 87 yards last year. Rice returned to limited practice Wednesday and Thursday, raising the possibility of additional target competition if he plays in Week 8. Worthy sits at WR49 in RotoBaller's Week 8 half-PPR rankings ahead of Sunday's matchup with Denver, leaving him primarily a deep-league flex consideration despite his substantial playing time.",
-      "metadata": {
-        "description": "Kansas City Chiefs wide receiver Xavier Worthy followed his seven-catch, 73-yard performance against the Los Angeles Chargers in Week 6 with just three receptions for 11 yards on six targets against Seattle in Week 7. Both games came with Rashee Rice sidelined, giving Worthy an opportunity to operate as Kansas City's primary receiver. He played 87% of the offensive snaps against the Seahawks but struggled to turn that involvement into production. Through six games, Worthy has caught 24 passes for 217 yards and one touchdown, averaging 9.0 yards per reception after posting 12.7 last season. His rushing involvement has also disappeared, with no carries in 2026 after recording 11 attempts for 87 yards last year. Rice returned to limited practice Wednesday and Thursday, raising the possibility of additional target competition if he plays in Week 8. Worthy sits at WR49 in RotoBaller's Week 8 half-PPR rankings ahead of Sunday's matchup with Denver, leaving him primarily a deep-league flex consideration despite his substantial playing time.",
-        "title": "Xavier Worthy's Expanded Role Fails to Deliver Consistent Production",
-        "topic_id": "1421926951307714561",
-        "url": "https://www.rotoballer.com/player-news/xavier-worthys-expanded-role-fails-to-deliver-consistent-production/1979373"
-      },
-      "nfl_team": "KC",
-      "player_id": "11624",
-      "player_name": "Xavier Worthy",
-      "position": "WR",
-      "published": 1793361615000,
-      "source": "rotoballer",
-      "source_key": "225875",
-      "story_id": "nfl|11624|rotoballer|225875|1793361615000",
-      "title": "Xavier Worthy's Expanded Role Fails to Deliver Consistent Production",
-      "url": "https://www.rotoballer.com/player-news/xavier-worthys-expanded-role-fails-to-deliver-consistent-production/1979373"
-    },
-    {
-      "analysis": null,
-      "description": "Cincinnati Bengals wide receiver Ja'Marr Chase (ankle) was on the practice field Friday, preparing to catch passes from quarterback Joe Burrow, according to Kelsey Conway of The Cincinnati Enquirer. Chase was seen jumping up and down during warmups, another encouraging sign for his availability ahead of Sunday's Week 8 matchup against the Tennessee Titans. The 26-year-old missed Wednesday's practice with an ankle injury and rest designation before returning as a full participant Thursday. Chase caught five of seven targets for 62 yards and a touchdown in last week's victory over the Baltimore Ravens, giving him 32 receptions for 351 yards and five touchdowns through six games. RotoBaller's Week 8 wide receiver rankings have Chase at WR3, and his latest practice activity supports his outlook as a high-end fantasy starter against Tennessee.",
-      "metadata": {
-        "description": "Cincinnati Bengals wide receiver Ja'Marr Chase (ankle) was on the practice field Friday, preparing to catch passes from quarterback Joe Burrow, according to Kelsey Conway of The Cincinnati Enquirer. Chase was seen jumping up and down during warmups, another encouraging sign for his availability ahead of Sunday's Week 8 matchup against the Tennessee Titans. The 26-year-old missed Wednesday's practice with an ankle injury and rest designation before returning as a full participant Thursday. Chase caught five of seven targets for 62 yards and a touchdown in last week's victory over the Baltimore Ravens, giving him 32 receptions for 351 yards and five touchdowns through six games. RotoBaller's Week 8 wide receiver rankings have Chase at WR3, and his latest practice activity supports his outlook as a high-end fantasy starter against Tennessee.",
-        "title": "Ja'Marr Chase Appears on Track to Play Against Titans",
-        "topic_id": "1421921917065072640",
-        "url": "https://www.rotoballer.com/player-news/player-news-2116190253207761202/1979322"
-      },
-      "nfl_team": "CIN",
-      "player_id": "7564",
-      "player_name": "Ja'Marr Chase",
-      "position": "WR",
-      "published": 1793360296000,
-      "source": "rotoballer",
-      "source_key": "225872",
-      "story_id": "nfl|7564|rotoballer|225872|1793360296000",
-      "title": "Ja'Marr Chase Appears on Track to Play Against Titans",
-      "url": "https://www.rotoballer.com/player-news/player-news-2116190253207761202/1979322"
-    },
-    {
-      "analysis": null,
-      "description": "New York Jets running back Breece Hall (quadriceps) is expected to be limited in Friday's practice and listed as questionable for Sunday's Week 8 matchup against the Las Vegas Raiders, according to ESPN's Rich Cimini. Hall was limited Wednesday and Thursday as he works toward his first appearance since suffering the injury in Week 3 against Detroit. He was also listed as questionable last week before ultimately missing his fourth consecutive game. Braelon Allen has taken advantage of Hall's absence, rushing for 357 yards over those four contests, including 104 yards on 17 carries against Miami in Week 7. Allen also caught six passes for 30 yards in that game and returned to full practice Thursday after being limited Wednesday with an ankle injury. Allen has received at least 17 carries in three straight games, making him a viable RB2 if Hall remains sidelined. Hall's return would introduce more uncertainty into the backfield's workload distribution.",
-      "metadata": {
-        "description": "New York Jets running back Breece Hall (quadriceps) is expected to be limited in Friday's practice and listed as questionable for Sunday's Week 8 matchup against the Las Vegas Raiders, according to ESPN's Rich Cimini. Hall was limited Wednesday and Thursday as he works toward his first appearance since suffering the injury in Week 3 against Detroit. He was also listed as questionable last week before ultimately missing his fourth consecutive game. Braelon Allen has taken advantage of Hall's absence, rushing for 357 yards over those four contests, including 104 yards on 17 carries against Miami in Week 7. Allen also caught six passes for 30 yards in that game and returned to full practice Thursday after being limited Wednesday with an ankle injury. Allen has received at least 17 carries in three straight games, making him a viable RB2 if Hall remains sidelined. Hall's return would introduce more uncertainty into the backfield's workload distribution.",
-        "title": "Breece Hall Will be Questionable for Week 8",
-        "topic_id": "1421913109433511936",
-        "url": "https://www.rotoballer.com/player-news/breece-hall-will-be-limited-today-and-listed-as-questionable/1979301"
-      },
-      "nfl_team": "NYJ",
-      "player_id": "8155",
-      "player_name": "Breece Hall",
-      "position": "RB",
-      "published": 1793358315000,
-      "source": "rotoballer",
-      "source_key": "225869",
-      "story_id": "nfl|8155|rotoballer|225869|1793358315000",
-      "title": "Breece Hall Will be Questionable for Week 8",
-      "url": "https://www.rotoballer.com/player-news/breece-hall-will-be-limited-today-and-listed-as-questionable/1979301"
-    },
-    {
-      "analysis": null,
-      "description": "Chicago Bears wide receiver Rome Odunze averaged 7.5 targets across 12 games last season but is down to 5.4 through seven outings in 2026. He has drawn only nine targets over his last two games combined, matching his Week 5 total by itself. That decline has come despite Odunze playing approximately 85% of Chicago's offensive snaps, suggesting the problem is where the passes are going rather than how often he is on the field. Luther Burden III leads the Bears with 47 targets, 35 catches, and 491 yards, while tight end Colston Loveland has drawn 42 targets, including 19 over the past two games. Odunze sits at 38 targets and has 24 catches for 381 yards, but has yet to score after finishing 2025 with six touchdowns. Burden's 130-yard touchdown performance against New England in Week 7 further illustrated the shifting passing-game hierarchy. At WR34 in RotoBaller's Week 8 rankings entering Monday's trip to Seattle, Odunze is a matchup-dependent flex option rather than a weekly lineup fixture.",
-      "metadata": {
-        "description": "Chicago Bears wide receiver Rome Odunze averaged 7.5 targets across 12 games last season but is down to 5.4 through seven outings in 2026. He has drawn only nine targets over his last two games combined, matching his Week 5 total by itself. That decline has come despite Odunze playing approximately 85% of Chicago's offensive snaps, suggesting the problem is where the passes are going rather than how often he is on the field. Luther Burden III leads the Bears with 47 targets, 35 catches, and 491 yards, while tight end Colston Loveland has drawn 42 targets, including 19 over the past two games. Odunze sits at 38 targets and has 24 catches for 381 yards, but has yet to score after finishing 2025 with six touchdowns. Burden's 130-yard touchdown performance against New England in Week 7 further illustrated the shifting passing-game hierarchy. At WR34 in RotoBaller's Week 8 rankings entering Monday's trip to Seattle, Odunze is a matchup-dependent flex option rather than a weekly lineup fixture.",
-        "title": "Rome Odunze's Shrinking Target Share Hurts his Fantasy Value",
-        "topic_id": "1421910591932559360",
-        "url": "https://www.rotoballer.com/player-news/rome-odunzes-shrinking-target-share-hurts-fantasy-value/1979289"
-      },
-      "nfl_team": "CHI",
-      "player_id": "11620",
-      "player_name": "Rome Odunze",
-      "position": "WR",
-      "published": 1793357538000,
-      "source": "rotoballer",
-      "source_key": "225868",
-      "story_id": "nfl|11620|rotoballer|225868|1793357538000",
-      "title": "Rome Odunze's Shrinking Target Share Hurts his Fantasy Value",
-      "url": "https://www.rotoballer.com/player-news/rome-odunzes-shrinking-target-share-hurts-fantasy-value/1979289"
-    },
-    {
-      "analysis": null,
-      "description": "Cincinnati Bengals running back Chase Brown played 75% of the team's offensive snaps in Week 7, up from 60% in Week 5, but his rushing workload remains well below its early-season level. Brown opened the year with 16 and 20 carries in his first two games before totaling just 46 attempts across his next four outings. His efficiency has also slipped, falling from 4.4 yards per carry in 2025 to 3.5 through six games this season. Brown managed only 39 rushing yards against both Miami in Week 5 and Baltimore in Week 7, while Samaje Perine outcarried him 14-13 against the Dolphins before receiving a one-yard touchdown carry against the Ravens. Brown has scored only once this season after producing 11 total touchdowns in 2025, although his 28 receptions for 143 yards have helped sustain his PPR value. He remains the Bengals' primary back and sits at RB16 in RotoBaller's Week 8 rankings, but his reduced rushing opportunities and Perine's involvement near the goal line make him a less reliable source of high-end fantasy production.",
-      "metadata": {
-        "description": "Cincinnati Bengals running back Chase Brown played 75% of the team's offensive snaps in Week 7, up from 60% in Week 5, but his rushing workload remains well below its early-season level. Brown opened the year with 16 and 20 carries in his first two games before totaling just 46 attempts across his next four outings. His efficiency has also slipped, falling from 4.4 yards per carry in 2025 to 3.5 through six games this season. Brown managed only 39 rushing yards against both Miami in Week 5 and Baltimore in Week 7, while Samaje Perine outcarried him 14-13 against the Dolphins before receiving a one-yard touchdown carry against the Ravens. Brown has scored only once this season after producing 11 total touchdowns in 2025, although his 28 receptions for 143 yards have helped sustain his PPR value. He remains the Bengals' primary back and sits at RB16 in RotoBaller's Week 8 rankings, but his reduced rushing opportunities and Perine's involvement near the goal line make him a less reliable source of high-end fantasy production.",
-        "title": "Chase Brown's Rushing Volume Continues to Decline",
-        "topic_id": "1421904298706558976",
-        "url": "https://www.rotoballer.com/player-news/chase-browns-rushing-volume-continues-to-decline/1979263"
-      },
-      "nfl_team": "CIN",
-      "player_id": "9224",
-      "player_name": "Chase Brown",
-      "position": "RB",
-      "published": 1793356033000,
-      "source": "rotoballer",
-      "source_key": "225867",
-      "story_id": "nfl|9224|rotoballer|225867|1793356033000",
-      "title": "Chase Brown's Rushing Volume Continues to Decline",
-      "url": "https://www.rotoballer.com/player-news/chase-browns-rushing-volume-continues-to-decline/1979263"
-    },
-    {
-      "analysis": null,
-      "description": "Los Angeles Chargers quarterback Justin Herbert has provided little fantasy value during the team's 0-6 start, with his passing efficiency and touchdown production both falling sharply. After throwing 26 touchdowns and 13 interceptions in 16 games last season, Herbert has five touchdown passes and eight interceptions through six games in 2026. His last three starts have produced just 514 passing yards, two touchdowns, and four interceptions, while he has been sacked 13 times across that stretch. Injuries to left tackle Rashawn Slater and center Tyler Biadasz have compounded the problems, and the Chargers rank last in offensive EPA per play (-0.190) while averaging 15 points per game. Los Angeles used its Week 7 bye to review the offense, although Mike McDaniel will remain the play-caller. Herbert has averaged 10.4 fantasy points per game this season and sits at QB25 in Nick Mariano's RotoBaller Week 8 rankings ahead of Sunday's road matchup with the Rams. His production makes him a difficult starting option in conventional one-quarterback leagues.",
-      "metadata": {
-        "description": "Los Angeles Chargers quarterback Justin Herbert has provided little fantasy value during the team's 0-6 start, with his passing efficiency and touchdown production both falling sharply. After throwing 26 touchdowns and 13 interceptions in 16 games last season, Herbert has five touchdown passes and eight interceptions through six games in 2026. His last three starts have produced just 514 passing yards, two touchdowns, and four interceptions, while he has been sacked 13 times across that stretch. Injuries to left tackle Rashawn Slater and center Tyler Biadasz have compounded the problems, and the Chargers rank last in offensive EPA per play (-0.190) while averaging 15 points per game. Los Angeles used its Week 7 bye to review the offense, although Mike McDaniel will remain the play-caller. Herbert has averaged 10.4 fantasy points per game this season and sits at QB25 in Nick Mariano's RotoBaller Week 8 rankings ahead of Sunday's road matchup with the Rams. His production makes him a difficult starting option in conventional one-quarterback leagues.",
-        "title": "Justin Herbert's Fantasy Stock Continues to Fall",
-        "topic_id": "1421900523279224832",
-        "url": "https://www.rotoballer.com/player-news/justin-herberts-fantasy-stock-continues-to-fall/1979257"
-      },
-      "nfl_team": "LAC",
-      "player_id": "6797",
-      "player_name": "Justin Herbert",
-      "position": "QB",
-      "published": 1793355252000,
-      "source": "rotoballer",
-      "source_key": "225866",
-      "story_id": "nfl|6797|rotoballer|225866|1793355252000",
-      "title": "Justin Herbert's Fantasy Stock Continues to Fall",
-      "url": "https://www.rotoballer.com/player-news/justin-herberts-fantasy-stock-continues-to-fall/1979257"
-    },
-    {
-      "analysis": null,
-      "description": "New England Patriots running back TreVeyon Henderson has continued to struggle to start his second NFL season. In six games, Henderson has 52 carries for 203 yards and one touchdown, along with five receptions for 45 yards. Henderson suffered a high-ankle sprain in Week 5. While he has yet to miss a game this season, he has clearly been affected. He has totaled just 99 scrimmage yards in three games since the injury and has played just 22% of snaps since Week 5. While the Patriots offense has hit a groove in recent weeks, they're relying more on Rhamondre Stevenson as the bellcow rather than Henderson. At the moment, Henderson will serve as a handcuff behind Stevenson and should not be in starting lineups in Week 8.",
-      "metadata": {
-        "description": "New England Patriots running back TreVeyon Henderson has continued to struggle to start his second NFL season. In six games, Henderson has 52 carries for 203 yards and one touchdown, along with five receptions for 45 yards. Henderson suffered a high-ankle sprain in Week 5. While he has yet to miss a game this season, he has clearly been affected. He has totaled just 99 scrimmage yards in three games since the injury and has played just 22% of snaps since Week 5. While the Patriots offense has hit a groove in recent weeks, they're relying more on Rhamondre Stevenson as the bellcow rather than Henderson. At the moment, Henderson will serve as a handcuff behind Stevenson and should not be in starting lineups in Week 8.",
-        "title": "TreVeyon Henderson Has Yet to Regain Form Following Ankle Injury",
-        "topic_id": "1421896749269762048",
-        "url": "https://www.rotoballer.com/player-news/treveyon-henderson-has-yet-to-regain-form-following-ankle-injury/1979246"
-      },
-      "nfl_team": "NE",
-      "player_id": "12529",
-      "player_name": "TreVeyon Henderson",
-      "position": "RB",
-      "published": 1793354353000,
-      "source": "rotoballer",
-      "source_key": "225865",
-      "story_id": "nfl|12529|rotoballer|225865|1793354353000",
-      "title": "TreVeyon Henderson Has Yet to Regain Form Following Ankle Injury",
-      "url": "https://www.rotoballer.com/player-news/treveyon-henderson-has-yet-to-regain-form-following-ankle-injury/1979246"
-    },
-    {
-      "analysis": null,
-      "description": "Tennessee Titans running back Tony Pollard is coming off one of the best games of his NFL career. After a slow start to his 2026 season, Pollard erupted in Week 7, with 25 carries for 129 yards and three touchdowns, and added three receptions for 26 yards in the 27-24 loss to the Cleveland Browns. Despite the inept Titans offense, Pollard's monster game shows he still has enough talent to produce in fantasy leagues. Over the last two games, Pollard has taken over the backfield, playing 75% of the snaps, while Tyjae Spears and Michael Carter have played around 25%. The Titans offense is still expected to hinder Pollard and his fantasy value moving forward, but if he is traded before next Tuesday's deadline, his value could increase substantially if he is moved to an improved situation.",
-      "metadata": {
-        "description": "Tennessee Titans running back Tony Pollard is coming off one of the best games of his NFL career. After a slow start to his 2026 season, Pollard erupted in Week 7, with 25 carries for 129 yards and three touchdowns, and added three receptions for 26 yards in the 27-24 loss to the Cleveland Browns. Despite the inept Titans offense, Pollard's monster game shows he still has enough talent to produce in fantasy leagues. Over the last two games, Pollard has taken over the backfield, playing 75% of the snaps, while Tyjae Spears and Michael Carter have played around 25%. The Titans offense is still expected to hinder Pollard and his fantasy value moving forward, but if he is traded before next Tuesday's deadline, his value could increase substantially if he is moved to an improved situation.",
-        "title": "Tony Pollard Taking Control of Titans' Backfield",
-        "topic_id": "1421895489560801280",
-        "url": "https://www.rotoballer.com/player-news/tony-pollard-taking-control-of-titans-backfield/1979231"
-      },
-      "nfl_team": "TEN",
-      "player_id": "5967",
-      "player_name": "Tony Pollard",
-      "position": "RB",
-      "published": 1793353873000,
-      "source": "rotoballer",
-      "source_key": "225864",
-      "story_id": "nfl|5967|rotoballer|225864|1793353873000",
-      "title": "Tony Pollard Taking Control of Titans' Backfield",
-      "url": "https://www.rotoballer.com/player-news/tony-pollard-taking-control-of-titans-backfield/1979231"
-    },
-    {
-      "analysis": null,
-      "description": "Philadelphia Eagles running back Saquon Barkley (hamstring/back) hopes to practice on Friday ahead of their Week 8 matchup against the Washington Commanders, according to NFL Network's Ian Rapoport. Barkley dealt with a hamstring strain he suffered in Week 4. He returned in Week 7 but was clearly hindered by the injury. Now, Barkley is listed with a back issue and has not practiced on Wednesday or Thursday. If he's unable to practice on Friday, he would likely be unable to play against the division rivals on Sunday. The ninth-year back has totaled 261 scrimmage yards and one touchdown in five games this season, with injuries affecting at least three of those games. If Barkley is unable to go in Week 8, both Elijah Mitchell and Jaydon Blue would handle the bulk of the work against a tough Commanders run defense.",
-      "metadata": {
-        "description": "Philadelphia Eagles running back Saquon Barkley (hamstring/back) hopes to practice on Friday ahead of their Week 8 matchup against the Washington Commanders, according to NFL Network's Ian Rapoport. Barkley dealt with a hamstring strain he suffered in Week 4. He returned in Week 7 but was clearly hindered by the injury. Now, Barkley is listed with a back issue and has not practiced on Wednesday or Thursday. If he's unable to practice on Friday, he would likely be unable to play against the division rivals on Sunday. The ninth-year back has totaled 261 scrimmage yards and one touchdown in five games this season, with injuries affecting at least three of those games. If Barkley is unable to go in Week 8, both Elijah Mitchell and Jaydon Blue would handle the bulk of the work against a tough Commanders run defense.",
-        "title": "Saquon Barkley Hoping to Practice on Friday",
-        "topic_id": "1421891714418761728",
-        "url": "https://www.rotoballer.com/player-news/saquon-barkley-hoping-to-practice-on-friday/1979220"
-      },
-      "nfl_team": "PHI",
-      "player_id": "4866",
-      "player_name": "Saquon Barkley",
-      "position": "RB",
-      "published": 1793353096000,
-      "source": "rotoballer",
-      "source_key": "225863",
-      "story_id": "nfl|4866|rotoballer|225863|1793353096000",
-      "title": "Saquon Barkley Hoping to Practice on Friday",
-      "url": "https://www.rotoballer.com/player-news/saquon-barkley-hoping-to-practice-on-friday/1979220"
-    },
-    {
-      "analysis": null,
-      "description": "Carolina Panthers wide receiver Tetairoa McMillan hauled in six of 11 targets for 58 yards in the 27-19 loss to the Green Bay Packers. While McMillan secured enough short passes to salvage his stat line, he was unproductive downfield and in the red zone in Week 8. Since his monster game in Week 4, McMillan has caught 16 passes for 184 yards and no touchdowns, averaging under nine half-PPR fantasy points per game. Panthers quarterback Bryce Young has cooled off after a hot start, and the offensive line is currently battered by injuries, leaving Young with little time to push the ball downfield. While McMillan is still the Panthers' lead receiver, his status as a must-start wide receiver in fantasy has worn off after back-to-back games of lackluster production from this passing attack.",
-      "metadata": {
-        "description": "Carolina Panthers wide receiver Tetairoa McMillan hauled in six of 11 targets for 58 yards in the 27-19 loss to the Green Bay Packers. While McMillan secured enough short passes to salvage his stat line, he was unproductive downfield and in the red zone in Week 8. Since his monster game in Week 4, McMillan has caught 16 passes for 184 yards and no touchdowns, averaging under nine half-PPR fantasy points per game. Panthers quarterback Bryce Young has cooled off after a hot start, and the offensive line is currently battered by injuries, leaving Young with little time to push the ball downfield. While McMillan is still the Panthers' lead receiver, his status as a must-start wide receiver in fantasy has worn off after back-to-back games of lackluster production from this passing attack.",
-        "title": "Tetairoa McMillan's Recent Struggles Continue Against Packers",
-        "topic_id": "1421887938668556288",
-        "url": "https://www.rotoballer.com/player-news/tetairoa-mcmillans-recent-struggles-continue-against-packers/1979215"
-      },
-      "nfl_team": "CAR",
-      "player_id": "12526",
-      "player_name": "Tetairoa McMillan",
-      "position": "WR",
-      "published": 1793352496000,
-      "source": "rotoballer",
-      "source_key": "225862",
-      "story_id": "nfl|12526|rotoballer|225862|1793352496000",
-      "title": "Tetairoa McMillan's Recent Struggles Continue Against Packers",
-      "url": "https://www.rotoballer.com/player-news/tetairoa-mcmillans-recent-struggles-continue-against-packers/1979215"
-    },
-    {
-      "analysis": null,
-      "description": "Green Bay Packers tight end Tucker Kraft hauled in all six targets for 53 yards and a touchdown in the 27-19 win over the Carolina Panthers. Kraft found the end zone on the team's second drive, hauling in a 12-yard touchdown on a perfect pass from quarterback Jordan Love. After a slow start to the 2026 season, Kraft has found a groove, scoring in the endzone in three of his last games and averaging 11.2 half-PPR fantasy points per game since Week 4. While it's a crowded situation with both Christian Watson and Matthew Golden breaking out as fantasy stars, the Packers run the third-most pass-heavy offense in the NFL. With Green Bay continuing to be a pass-driven offense, Kraft should remain a starting fantasy option.",
-      "metadata": {
-        "description": "Green Bay Packers tight end Tucker Kraft hauled in all six targets for 53 yards and a touchdown in the 27-19 win over the Carolina Panthers. Kraft found the end zone on the team's second drive, hauling in a 12-yard touchdown on a perfect pass from quarterback Jordan Love. After a slow start to the 2026 season, Kraft has found a groove, scoring in the endzone in three of his last games and averaging 11.2 half-PPR fantasy points per game since Week 4. While it's a crowded situation with both Christian Watson and Matthew Golden breaking out as fantasy stars, the Packers run the third-most pass-heavy offense in the NFL. With Green Bay continuing to be a pass-driven offense, Kraft should remain a starting fantasy option.",
-        "title": "Tucker Kraft Finds the End Zone Again in Week 8",
-        "topic_id": "1421886680603877376",
-        "url": "https://www.rotoballer.com/player-news/tucker-kraft-finds-the-endzone-again-in-week-8/1979205"
-      },
-      "nfl_team": "GB",
-      "player_id": "9484",
-      "player_name": "Tucker Kraft",
-      "position": "TE",
-      "published": 1793351953000,
-      "source": "rotoballer",
-      "source_key": "225861",
-      "story_id": "nfl|9484|rotoballer|225861|1793351953000",
-      "title": "Tucker Kraft Finds the End Zone Again in Week 8",
-      "url": "https://www.rotoballer.com/player-news/tucker-kraft-finds-the-endzone-again-in-week-8/1979205"
-    },
-    {
-      "analysis": null,
-      "description": "Carolina Panthers quarterback Bryce Young (knee) says he's fine after the 27-19 loss to the Green Bay Packers. Postgame, Young said, \"Everyone's dealing with something at this point in the year. It's football. Nothing like that is an excuse; go out there and play the game.\" Young has been playing through a Week 3 knee injury and was sacked six times and hit nine times on Thursday night. With right tackle Taylor Moton on injured reserve, Damien Lewis inactive, and Corey Bullock leaving the game early, Young will likely remain under duress this season. After a hot start by the Panthers offense, injuries have caught up, and nearly every fantasy option besides running back Chuba Hubbard is a risky play moving forward.",
-      "metadata": {
-        "description": "Carolina Panthers quarterback Bryce Young (knee) says he's fine after the 27-19 loss to the Green Bay Packers. Postgame, Young said, \"Everyone's dealing with something at this point in the year. It's football. Nothing like that is an excuse; go out there and play the game.\" Young has been playing through a Week 3 knee injury and was sacked six times and hit nine times on Thursday night. With right tackle Taylor Moton on injured reserve, Damien Lewis inactive, and Corey Bullock leaving the game early, Young will likely remain under duress this season. After a hot start by the Panthers offense, injuries have caught up, and nearly every fantasy option besides running back Chuba Hubbard is a risky play moving forward.",
-        "title": "Bryce Young Says His Knee is Fine After Loss in Week 8",
-        "topic_id": "1421884164533153792",
-        "url": "https://www.rotoballer.com/player-news/bryce-young-says-his-knee-is-fine-after-loss-in-week-8/1979190"
-      },
-      "nfl_team": "CAR",
-      "player_id": "9228",
-      "player_name": "Bryce Young",
-      "position": "QB",
-      "published": 1793351297000,
-      "source": "rotoballer",
-      "source_key": "225860",
-      "story_id": "nfl|9228|rotoballer|225860|1793351297000",
-      "title": "Bryce Young Says His Knee is Fine After Loss in Week 8",
-      "url": "https://www.rotoballer.com/player-news/bryce-young-says-his-knee-is-fine-after-loss-in-week-8/1979190"
-    },
-    {
-      "analysis": "Charbonnet remains hopeful to make his season debut on Monday against the Bears. ",
-      "description": "Zach Charbonnet was a full participant in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Charbonnet remains hopeful to make his season debut on Monday against the Bears. ",
-        "description": "Zach Charbonnet was a full participant in practice on Thursday. ",
-        "title": "Zach Charbonnet (knee) logs full practice Thursday ",
-        "topic_id": "1421784754155483136",
-        "url": "https://www.fantasypros.com/nfl/news/616508/zach-charbonnet-knee-logs-full-practice-thursday.php"
-      },
-      "nfl_team": "SEA",
-      "player_id": "9753",
-      "player_name": "Zach Charbonnet",
-      "position": "RB",
-      "published": 1793342410182,
-      "source": "fantasy_pros",
-      "source_key": "616508",
-      "story_id": "nfl|9753|fantasy_pros|616508|1793342410182",
-      "title": "Zach Charbonnet (knee) logs full practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/616508/zach-charbonnet-knee-logs-full-practice-thursday.php"
-    },
-    {
-      "analysis": "Shaheed is uncertain for Monday's game against the Bears. ",
-      "description": "Rashid Shaheed did not practice on Thursday. ",
-      "metadata": {
-        "analysis": "Shaheed is uncertain for Monday's game against the Bears. ",
-        "description": "Rashid Shaheed did not practice on Thursday. ",
-        "title": "Rashid Shaheed (knee) misses practice Thursday ",
-        "topic_id": "1421784753840910336",
-        "url": "https://www.fantasypros.com/nfl/news/616515/rashid-shaheed-knee-misses-practice-thursday.php"
-      },
-      "nfl_team": "SEA",
-      "player_id": "8676",
-      "player_name": "Rashid Shaheed",
-      "position": "WR",
-      "published": 1793342410106,
-      "source": "fantasy_pros",
-      "source_key": "616515",
-      "story_id": "nfl|8676|fantasy_pros|616515|1793342410106",
-      "title": "Rashid Shaheed (knee) misses practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/616515/rashid-shaheed-knee-misses-practice-thursday.php"
-    },
-    {
-      "analysis": "Thornton will likely remain off the fantasy radar. ",
-      "description": "The Raiders activated WR Dont'e Thornton Jr. from injured reserve. ",
-      "metadata": {
-        "analysis": "Thornton will likely remain off the fantasy radar. ",
-        "description": "The Raiders activated WR Dont'e Thornton Jr. from injured reserve. ",
-        "title": "Dont'e Thornton Jr. (hamstring) activated from IR ",
-        "topic_id": "1421782236201504768",
-        "url": "https://www.fantasypros.com/nfl/news/616502/donte-thornton-jr-hamstring-activated-from-ir.php"
-      },
-      "nfl_team": "LV",
-      "player_id": "12541",
-      "player_name": "Dont'e Thornton Jr.",
-      "position": "WR",
-      "published": 1793341809854,
-      "source": "fantasy_pros",
-      "source_key": "616502",
-      "story_id": "nfl|12541|fantasy_pros|616502|1793341809854",
-      "title": "Dont'e Thornton Jr. (hamstring) activated from IR ",
-      "url": "https://www.fantasypros.com/nfl/news/616502/donte-thornton-jr-hamstring-activated-from-ir.php"
-    },
-    {
-      "analysis": "In his second game of the season, Josh Jacobs logged a total of 27 touches, leaving precious little work for any other back. Lloyd slightly outpaced Pierre Strong by two carries, but he still logged a season low in rush attempts. With Jacobs looking fully capable of handling a workhorse role moving forward, Lloyd may be destined for similar volume to Thursday's on most weeks as long as his star teammate is available.",
-      "description": "Lloyd rushed three times for seven yards and brought in his only target for nine yards in the Packers' 27-19 win over the Panthers on Thursday.",
-      "metadata": {
-        "analysis": "In his second game of the season, Josh Jacobs logged a total of 27 touches, leaving precious little work for any other back. Lloyd slightly outpaced Pierre Strong by two carries, but he still logged a season low in rush attempts. With Jacobs looking fully capable of handling a workhorse role moving forward, Lloyd may be destined for similar volume to Thursday's on most weeks as long as his star teammate is available.",
-        "description": "Lloyd rushed three times for seven yards and brought in his only target for nine yards in the Packers' 27-19 win over the Panthers on Thursday.",
-        "title": "MarShawn Lloyd - Minimally involved in win",
-        "topic_id": "1421757063406653440"
-      },
-      "nfl_team": "GB",
-      "player_id": "11581",
-      "player_name": "MarShawn Lloyd",
-      "position": "RB",
-      "published": 1793335392000,
-      "source": "rotowire",
-      "source_key": "645058",
-      "story_id": "nfl|11581|rotowire|645058|1793335392000",
-      "title": "MarShawn Lloyd - Minimally involved in win",
-      "url": null
-    },
-    {
-      "analysis": "Coker was having a forgettable night before he used his speed to turn a short Bryce Young pass into a 26-yard touchdown with just under six minutes remaining in the contest. Coker's fumble came on the last play of the game, as he lost the handle on the ball shortly after receiving a lateral from Tetairoa McMillan at the Panthers' 26-yard line. Coker is in the midst of a two-game downturn that unsurprisingly coincides with struggles on the part of Bryce Young, as the speedy wideout has just three receptions for 45 yards and Thursday's score in that span heading into a tough Week 9 assignment at home against the Broncos on Sunday, Nov. 8.",
-      "description": "Coker secured two of five targets for 37 yards and a touchdown in the Panthers' 27-19 loss to the Packers on Thursday. He also lost a fumble.",
-      "metadata": {
-        "analysis": "Coker was having a forgettable night before he used his speed to turn a short Bryce Young pass into a 26-yard touchdown with just under six minutes remaining in the contest. Coker's fumble came on the last play of the game, as he lost the handle on the ball shortly after receiving a lateral from Tetairoa McMillan at the Panthers' 26-yard line. Coker is in the midst of a two-game downturn that unsurprisingly coincides with struggles on the part of Bryce Young, as the speedy wideout has just three receptions for 45 yards and Thursday's score in that span heading into a tough Week 9 assignment at home against the Broncos on Sunday, Nov. 8.",
-        "description": "Coker secured two of five targets for 37 yards and a touchdown in the Panthers' 27-19 loss to the Packers on Thursday. He also lost a fumble.",
-        "title": "Jalen Coker - Salvages night with TD in loss",
-        "topic_id": "1421752028685778944"
-      },
-      "nfl_team": "CAR",
-      "player_id": "11646",
-      "player_name": "Jalen Coker",
-      "position": "WR",
-      "published": 1793334196000,
-      "source": "rotowire",
-      "source_key": "645055",
-      "story_id": "nfl|11646|rotowire|645055|1793334196000",
-      "title": "Jalen Coker - Salvages night with TD in loss",
-      "url": null
-    },
-    {
-      "analysis": "Love continued his season-long trend of prolific passing yardage totals in the Packers' fifth win of the season, and Thursday's total was accomplished with Christian Watson missing almost a full quarter because of chest and rib injuries. Love connected with Tucker Kraft (12 yards), Matthew Golden (24 yards) and Josh Jacobs (four yards) for his trio of TD passes, a figure that marked a new season high. Love did throw an interception for a third straight game, but it didn't lead to any Panthers points. Love is already up to what is currently a league-high 2,246 passing yards and 16 touchdown passes on the season heading into a Week 9 road showdown against the Patriots on Sunday, Nov. 8.",
-      "description": "Love completed 30 of 41 passes for 288 yards with three touchdowns and one interception and recovered a fumble in the Packers' 27-19 win over the Panthers on Thursday.",
-      "metadata": {
-        "analysis": "Love continued his season-long trend of prolific passing yardage totals in the Packers' fifth win of the season, and Thursday's total was accomplished with Christian Watson missing almost a full quarter because of chest and rib injuries. Love connected with Tucker Kraft (12 yards), Matthew Golden (24 yards) and Josh Jacobs (four yards) for his trio of TD passes, a figure that marked a new season high. Love did throw an interception for a third straight game, but it didn't lead to any Panthers points. Love is already up to what is currently a league-high 2,246 passing yards and 16 touchdown passes on the season heading into a Week 9 road showdown against the Patriots on Sunday, Nov. 8.",
-        "description": "Love completed 30 of 41 passes for 288 yards with three touchdowns and one interception and recovered a fumble in the Packers' 27-19 win over the Panthers on Thursday.",
-        "title": "Jordan Love - Stays hot in Week 9 win",
-        "topic_id": "1421749511692292097"
-      },
-      "nfl_team": "GB",
-      "player_id": "6804",
-      "player_name": "Jordan Love",
-      "position": "QB",
-      "published": 1793333880000,
-      "source": "rotowire",
-      "source_key": "645054",
-      "story_id": "nfl|6804|rotowire|645054|1793333880000",
-      "title": "Jordan Love - Stays hot in Week 9 win",
-      "url": null
-    },
-    {
-      "analysis": "Young was under pressure all night, ultimately taking six sacks. The slumping signal-caller also averaged a season-low 5.1 yards per attempt thanks to the scant time he typically had to scan the field, a development that helped lead to Young's top two pass catchers on the night, Tetairoa McMillan and Chuba Hubbard, averaging just 9.5 and 5.4 yards per reception, respectively. Young salvaged his fantasy night to an extent with a 26-yard touchdown strike to Jalen Coker with under six minutes remaining in the game, and he'll have a tough assignment with which to try and snap out of his slump when the Broncos visit for a Week 9 matchup on Sunday, Nov. 8.",
-      "description": "Young completed 23 of 41 passes for 209 yards with one touchdown and one interception in the Panthers' 27-19 loss to the Packers on Thursday.",
-      "metadata": {
-        "analysis": "Young was under pressure all night, ultimately taking six sacks. The slumping signal-caller also averaged a season-low 5.1 yards per attempt thanks to the scant time he typically had to scan the field, a development that helped lead to Young's top two pass catchers on the night, Tetairoa McMillan and Chuba Hubbard, averaging just 9.5 and 5.4 yards per reception, respectively. Young salvaged his fantasy night to an extent with a 26-yard touchdown strike to Jalen Coker with under six minutes remaining in the game, and he'll have a tough assignment with which to try and snap out of his slump when the Broncos visit for a Week 9 matchup on Sunday, Nov. 8.",
-        "description": "Young completed 23 of 41 passes for 209 yards with one touchdown and one interception in the Panthers' 27-19 loss to the Packers on Thursday.",
-        "title": "Bryce Young - Struggles again in defeat",
-        "topic_id": "1421748254772662272"
-      },
-      "nfl_team": "CAR",
-      "player_id": "9228",
-      "player_name": "Bryce Young",
-      "position": "QB",
-      "published": 1793333423000,
-      "source": "rotowire",
-      "source_key": "645052",
-      "story_id": "nfl|9228|rotowire|645052|1793333423000",
-      "title": "Bryce Young - Struggles again in defeat",
-      "url": null
-    },
-    {
-      "analysis": "Watson took a hard fall in the second quarter after hauling in a 53-yard deep shot from Jordan Love. He landed on the football and was coughing up blood afterward, necessitating a trip to the hospital just before halftime. Scans showed a broken rib, but Watson was deemed fit to return to the game in the third quarter. He'll now have 10 days to rest up before the Packers' next game in Week 9 against the Patriots.",
-      "description": "Watson said he suffered a broken rib in Thursday night's 27-19 win over the Panthers, Rob Demovsky of ESPN.com reports.",
-      "metadata": {
-        "analysis": "Watson took a hard fall in the second quarter after hauling in a 53-yard deep shot from Jordan Love. He landed on the football and was coughing up blood afterward, necessitating a trip to the hospital just before halftime. Scans showed a broken rib, but Watson was deemed fit to return to the game in the third quarter. He'll now have 10 days to rest up before the Packers' next game in Week 9 against the Patriots.",
-        "description": "Watson said he suffered a broken rib in Thursday night's 27-19 win over the Panthers, Rob Demovsky of ESPN.com reports.",
-        "title": "Christian Watson - Suffers broken rib Thursday",
-        "topic_id": "1421746994690486272"
-      },
-      "nfl_team": "GB",
-      "player_id": "8167",
-      "player_name": "Christian Watson",
-      "position": "WR",
-      "published": 1793333161000,
-      "source": "rotowire",
-      "source_key": "645051",
-      "story_id": "nfl|8167|rotowire|645051|1793333161000",
-      "title": "Christian Watson - Suffers broken rib Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Kraft kicked off the scoring on the night for the Packers with his 12-yard TD grab in the first quarter, marking his third of the season and second in as many games. The athletic tight end also recorded the third-most catches and receiving yards on the night for Green Bay, and Kraft now has at least five receptions in four of the last five games. Kraft will take a 35-350-3 line on 49 targets into a Week 9 road matchup against the Patriots on Sunday, Nov. 8.",
-      "description": "Kraft secured all six targets for 53 yards and a touchdown in the Packers' 27-19 win over the Panthers on Thursday.",
-      "metadata": {
-        "analysis": "Kraft kicked off the scoring on the night for the Packers with his 12-yard TD grab in the first quarter, marking his third of the season and second in as many games. The athletic tight end also recorded the third-most catches and receiving yards on the night for Green Bay, and Kraft now has at least five receptions in four of the last five games. Kraft will take a 35-350-3 line on 49 targets into a Week 9 road matchup against the Patriots on Sunday, Nov. 8.",
-        "description": "Kraft secured all six targets for 53 yards and a touchdown in the Packers' 27-19 win over the Panthers on Thursday.",
-        "title": "Tucker Kraft - Back in end zone during win",
-        "topic_id": "1421746994669514752"
-      },
-      "nfl_team": "GB",
-      "player_id": "9484",
-      "player_name": "Tucker Kraft",
-      "position": "TE",
-      "published": 1793333010000,
-      "source": "rotowire",
-      "source_key": "645050",
-      "story_id": "nfl|9484|rotowire|645050|1793333010000",
-      "title": "Tucker Kraft - Back in end zone during win",
-      "url": null
-    },
-    {
-      "analysis": "Waddle was a non-participant on Wednesday due to his chest injury, but he was able to make his return to practice on Thursday and was officially a limited participant. It seems like he will have a good chance to play on Sunday, though we don't yet know his official status for that game.",
-      "description": "Jaylen Waddle (chest) returned to practice as a limited participant on Thursday.",
-      "metadata": {
-        "analysis": "Waddle was a non-participant on Wednesday due to his chest injury, but he was able to make his return to practice on Thursday and was officially a limited participant. It seems like he will have a good chance to play on Sunday, though we don't yet know his official status for that game.",
-        "description": "Jaylen Waddle (chest) returned to practice as a limited participant on Thursday.",
-        "title": "Jaylen Waddle (chest) returns to practice Thursday",
-        "topic_id": "1421744481320910848",
-        "url": "https://www.fantasypros.com/nfl/news/616489/jaylen-waddle-chest-returns-to-practice-thursday.php"
-      },
-      "nfl_team": "DEN",
-      "player_id": "7526",
-      "player_name": "Jaylen Waddle",
-      "position": "WR",
-      "published": 1793332808387,
-      "source": "fantasy_pros",
-      "source_key": "616489",
-      "story_id": "nfl|7526|fantasy_pros|616489|1793332808387",
-      "title": "Jaylen Waddle (chest) returns to practice Thursday",
-      "url": "https://www.fantasypros.com/nfl/news/616489/jaylen-waddle-chest-returns-to-practice-thursday.php"
-    },
-    {
-      "analysis": "Harvey is a new addition to Denver's injury report, being listed with a knee issue of some kind that left him limited at practice. This is a situation worth monitoring heading into the weekend, as J.K. Dobbins and rookie Jonah Coleman will both see more work if Harvey is sidelined against the Chiefs.",
-      "description": "RJ Harvey (knee) was added to the injury report as a limited participant on Thursday.",
-      "metadata": {
-        "analysis": "Harvey is a new addition to Denver's injury report, being listed with a knee issue of some kind that left him limited at practice. This is a situation worth monitoring heading into the weekend, as J.K. Dobbins and rookie Jonah Coleman will both see more work if Harvey is sidelined against the Chiefs.",
-        "description": "RJ Harvey (knee) was added to the injury report as a limited participant on Thursday.",
-        "title": "RJ Harvey (knee) added to injury report Thursday",
-        "topic_id": "1421744481262190592",
-        "url": "https://www.fantasypros.com/nfl/news/616490/rj-harvey-knee-added-to-injury-report-thursday.php"
-      },
-      "nfl_team": "DEN",
-      "player_id": "12489",
-      "player_name": "RJ Harvey",
-      "position": "RB",
-      "published": 1793332808376,
-      "source": "fantasy_pros",
-      "source_key": "616490",
-      "story_id": "nfl|12489|fantasy_pros|616490|1793332808376",
-      "title": "RJ Harvey (knee) added to injury report Thursday",
-      "url": "https://www.fantasypros.com/nfl/news/616490/rj-harvey-knee-added-to-injury-report-thursday.php"
-    },
-    {
-      "analysis": "Hubbard was able to log his usual hefty workload despite Carolina trailing for large swaths of the contest, and the veteran back added his fifth rushing touchdown of the campaign on a one-yard run on the first play of the second quarter. He also led the Panthers in receptions with a season-high figure, and he now has seven total scores in seven games. Hubbard averaged under 4.0 yards per carry for the first time this season, but he's still clocking 4.6 yards per tote heading into a Week 9 home matchup against the Broncos on Sunday, Nov. 8.",
-      "description": "Hubbard rushed 22 times for 81 yards and a touchdown and brought in seven of eight targets for 38 yards in the Panthers' 27-19 loss to the Packers on Thursday.",
-      "metadata": {
-        "analysis": "Hubbard was able to log his usual hefty workload despite Carolina trailing for large swaths of the contest, and the veteran back added his fifth rushing touchdown of the campaign on a one-yard run on the first play of the second quarter. He also led the Panthers in receptions with a season-high figure, and he now has seven total scores in seven games. Hubbard averaged under 4.0 yards per carry for the first time this season, but he's still clocking 4.6 yards per tote heading into a Week 9 home matchup against the Broncos on Sunday, Nov. 8.",
-        "description": "Hubbard rushed 22 times for 81 yards and a touchdown and brought in seven of eight targets for 38 yards in the Panthers' 27-19 loss to the Packers on Thursday.",
-        "title": "Chuba Hubbard - Garners 119 scrimmage yards in loss",
-        "topic_id": "1421745735929475072"
-      },
-      "nfl_team": "CAR",
-      "player_id": "7594",
-      "player_name": "Chuba Hubbard",
-      "position": "RB",
-      "published": 1793332785000,
-      "source": "rotowire",
-      "source_key": "645049",
-      "story_id": "nfl|7594|rotowire|645049|1793332785000",
-      "title": "Chuba Hubbard - Garners 119 scrimmage yards in loss",
-      "url": null
-    },
-    {
-      "analysis": "The second-year speedster finished second in receptions and receiving yards for the Packers on the night, while also leading the way in targets with a season-high-tying figure. Golden struck for his fourth touchdown of the season as well on a 24-yard scoring grab just after the two-minute warning in the first half, and the 2025 first-round pick now has at least six catches in four consecutive contests. He should remain busy in a Week 9 road showdown against the Patriots on Sunday, Nov. 8, one where New England shutdown cornerback Christian Gonzalez could spend the majority of his time on Christian Watson.",
-      "description": "Golden brought in seven of 13 targets for 79 yards and a touchdown in the Packers' 27-19 win over the Panthers on Thursday.",
-      "metadata": {
-        "analysis": "The second-year speedster finished second in receptions and receiving yards for the Packers on the night, while also leading the way in targets with a season-high-tying figure. Golden struck for his fourth touchdown of the season as well on a 24-yard scoring grab just after the two-minute warning in the first half, and the 2025 first-round pick now has at least six catches in four consecutive contests. He should remain busy in a Week 9 road showdown against the Patriots on Sunday, Nov. 8, one where New England shutdown cornerback Christian Gonzalez could spend the majority of his time on Christian Watson.",
-        "description": "Golden brought in seven of 13 targets for 79 yards and a touchdown in the Packers' 27-19 win over the Panthers on Thursday.",
-        "title": "Matthew Golden - Gets into end zone Thursday",
-        "topic_id": "1421743218982129664"
-      },
-      "nfl_team": "GB",
-      "player_id": "12501",
-      "player_name": "Matthew Golden",
-      "position": "WR",
-      "published": 1793332375000,
-      "source": "rotowire",
-      "source_key": "645048",
-      "story_id": "nfl|12501|rotowire|645048|1793332375000",
-      "title": "Matthew Golden - Gets into end zone Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Kelce was a full participant to start the week on Wednesday, but he was downgraded to limited on Wednesday due to his ankle issue. This may very well be nothing more than an injury management move on the part of the team, however, so fantasy managers shouldn't have any concern for his availability unless he carries an injury designation heading into the weekend.",
-      "description": "Travis Kelce (ankle) was downgraded to a limited participant at practice on Thursday.",
-      "metadata": {
-        "analysis": "Kelce was a full participant to start the week on Wednesday, but he was downgraded to limited on Wednesday due to his ankle issue. This may very well be nothing more than an injury management move on the part of the team, however, so fantasy managers shouldn't have any concern for his availability unless he carries an injury designation heading into the weekend.",
-        "description": "Travis Kelce (ankle) was downgraded to a limited participant at practice on Thursday.",
-        "title": "Travis Kelce (ankle) downgraded to limited Thursday",
-        "topic_id": "1421741964235145216",
-        "url": "https://www.fantasypros.com/nfl/news/616488/travis-kelce-ankle-downgraded-to-limited-thursday.php"
-      },
-      "nfl_team": "KC",
-      "player_id": "1466",
-      "player_name": "Travis Kelce",
-      "position": "TE",
-      "published": 1793332208269,
-      "source": "fantasy_pros",
-      "source_key": "616488",
-      "story_id": "nfl|1466|fantasy_pros|616488|1793332208269",
-      "title": "Travis Kelce (ankle) downgraded to limited Thursday",
-      "url": "https://www.fantasypros.com/nfl/news/616488/travis-kelce-ankle-downgraded-to-limited-thursday.php"
-    },
-    {
-      "analysis": "McMillan led the Panthers in receiving yards despite generating a modest total, and the second-year wideout has now fallen under 60 receiving yards in consecutive games for the first time this season. He does have at least six grabs in three of the past four games and a trio of double-digit target tallies on the season, so he continues to sport a formidable fantasy floor despite Bryce Young's current struggles. Carolina's air attack may have a tough time bouncing back in Week 9, however, as the stingy Broncos defense comes to town on Sunday, Nov. 8.",
-      "description": "McMillan brought in six of 11 targets for 57 yards in the Panthers' 27-19 loss to the Packers on Thursday.",
-      "metadata": {
-        "analysis": "McMillan led the Panthers in receiving yards despite generating a modest total, and the second-year wideout has now fallen under 60 receiving yards in consecutive games for the first time this season. He does have at least six grabs in three of the past four games and a trio of double-digit target tallies on the season, so he continues to sport a formidable fantasy floor despite Bryce Young's current struggles. Carolina's air attack may have a tough time bouncing back in Week 9, however, as the stingy Broncos defense comes to town on Sunday, Nov. 8.",
-        "description": "McMillan brought in six of 11 targets for 57 yards in the Panthers' 27-19 loss to the Packers on Thursday.",
-        "title": "Tetairoa McMillan - Paces pass catchers with modest yardage",
-        "topic_id": "1421741961857048576"
-      },
-      "nfl_team": "CAR",
-      "player_id": "12526",
-      "player_name": "Tetairoa McMillan",
-      "position": "WR",
-      "published": 1793331943000,
-      "source": "rotowire",
-      "source_key": "645047",
-      "story_id": "nfl|12526|rotowire|645047|1793331943000",
-      "title": "Tetairoa McMillan - Paces pass catchers with modest yardage",
-      "url": null
-    },
-    {
-      "analysis": "Rice was limited for a second-straight practice on Thursday. He has missed a couple of games due to a pair of injuries that he's managing, but he seems to be trending the right direction for Week 8. He will be startable if active on Sunday, though his slow start to the season makes him less than a must-start option.",
-      "description": "Rashee Rice (hamstring/knee) was limited at practice on Thursday.",
-      "metadata": {
-        "analysis": "Rice was limited for a second-straight practice on Thursday. He has missed a couple of games due to a pair of injuries that he's managing, but he seems to be trending the right direction for Week 8. He will be startable if active on Sunday, though his slow start to the season makes him less than a must-start option.",
-        "description": "Rashee Rice (hamstring/knee) was limited at practice on Thursday.",
-        "title": "Rashee Rice (hamstring/knee) limited at practice Thursday",
-        "topic_id": "1421740708842196992",
-        "url": "https://www.fantasypros.com/nfl/news/616485/rashee-rice-hamstringknee-limited-practice-thursday.php"
-      },
-      "nfl_team": "KC",
-      "player_id": "10229",
-      "player_name": "Rashee Rice",
-      "position": "WR",
-      "published": 1793331908963,
-      "source": "fantasy_pros",
-      "source_key": "616485",
-      "story_id": "nfl|10229|fantasy_pros|616485|1793331908963",
-      "title": "Rashee Rice (hamstring/knee) limited at practice Thursday",
-      "url": "https://www.fantasypros.com/nfl/news/616485/rashee-rice-hamstringknee-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Watson managed to lead the Packers in receptions and receiving yards despite missing almost a full quarter, making his numbers all the more admirable. The veteran speedster, who's on pace for a career-best season, set a new season high in catches, and he now has three 100-yard efforts on the campaign. Watson's second-quarter fumble didn't lead to any Panthers points, so he ultimately enjoyed a successful night in every sense. Watson now boasts a 42-708-6 line heading into a Week 9 road showdown against the Patriots on Sunday, Nov. 8.",
-      "description": "Watson, who was hospitalized for a portion of Thursday's 27-19 win over the Panthers on Thursday to be evaluated for chest and rib injuries, finished the contest having brought in eight of 10 targets for 113 yards. He also lost a fumble.",
-      "metadata": {
-        "analysis": "Watson managed to lead the Packers in receptions and receiving yards despite missing almost a full quarter, making his numbers all the more admirable. The veteran speedster, who's on pace for a career-best season, set a new season high in catches, and he now has three 100-yard efforts on the campaign. Watson's second-quarter fumble didn't lead to any Panthers points, so he ultimately enjoyed a successful night in every sense. Watson now boasts a 42-708-6 line heading into a Week 9 road showdown against the Patriots on Sunday, Nov. 8.",
-        "description": "Watson, who was hospitalized for a portion of Thursday's 27-19 win over the Panthers on Thursday to be evaluated for chest and rib injuries, finished the contest having brought in eight of 10 targets for 113 yards. He also lost a fumble.",
-        "title": "Christian Watson - Impressive production on eventful night",
-        "topic_id": "1421740703486148608"
-      },
-      "nfl_team": "GB",
-      "player_id": "8167",
-      "player_name": "Christian Watson",
-      "position": "WR",
-      "published": 1793331715000,
-      "source": "rotowire",
-      "source_key": "645046",
-      "story_id": "nfl|8167|rotowire|645046|1793331715000",
-      "title": "Christian Watson - Impressive production on eventful night",
-      "url": null
-    },
-    {
-      "analysis": "Jacobs saw a sizable increase in workload after making his Week 7 season debut just four days earlier, and although he couldn't crack the code of what had been a vulnerable Panthers run defense, he still put together a useful fantasy performance thanks to the pair of scores. The veteran back first went into the end zone on a one-yard run that capped off a nine-play, 90-yard march in the second quarter, and he added his four-yard touchdown grab midway through the third. Jacobs looks fully prepared to remain in a workhorse role moving forward, and he'll next take aim at the Patriots' talented front seven in a Week 9 road showdown on Sunday, Nov. 8.",
-      "description": "Jacobs rushed 21 times for 39 yards and a touchdown and brought in all six targets for 13 yards and another score in the Packers' 27-19 win over the Panthers on Thursday.",
-      "metadata": {
-        "analysis": "Jacobs saw a sizable increase in workload after making his Week 7 season debut just four days earlier, and although he couldn't crack the code of what had been a vulnerable Panthers run defense, he still put together a useful fantasy performance thanks to the pair of scores. The veteran back first went into the end zone on a one-yard run that capped off a nine-play, 90-yard march in the second quarter, and he added his four-yard touchdown grab midway through the third. Jacobs looks fully prepared to remain in a workhorse role moving forward, and he'll next take aim at the Patriots' talented front seven in a Week 9 road showdown on Sunday, Nov. 8.",
-        "description": "Jacobs rushed 21 times for 39 yards and a touchdown and brought in all six targets for 13 yards and another score in the Packers' 27-19 win over the Panthers on Thursday.",
-        "title": "Josh Jacobs - Pair of TDs in primetime win",
-        "topic_id": "1421739444532203520"
-      },
-      "nfl_team": "GB",
-      "player_id": "5850",
-      "player_name": "Josh Jacobs",
-      "position": "RB",
-      "published": 1793331227000,
-      "source": "rotowire",
-      "source_key": "645045",
-      "story_id": "nfl|5850|rotowire|645045|1793331227000",
-      "title": "Josh Jacobs - Pair of TDs in primetime win",
-      "url": null
     }
   ]
 }
