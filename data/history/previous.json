@@ -22221,7 +22221,7 @@
       "years_exp": 12
     },
     "2449": {
-      "age": 32,
+      "age": 33,
       "fantasy_positions": [
         "WR"
       ],
@@ -23391,7 +23391,7 @@
       "years_exp": 5
     },
     "7571": {
-      "age": 26,
+      "age": 27,
       "fantasy_positions": [
         "WR"
       ],
@@ -24643,8 +24643,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-11-28T22:55:43Z",
-    "source_fingerprint": "27201c7dd8cb83464736b86eef8f0f574d7b2a0949cfc04ab5be4defb9d8432d"
+    "last_changed_at": "2026-11-29T03:30:06Z",
+    "source_fingerprint": "21d953ae4d7964042b23775f9298c779ab03bcde38c660ba6749dbbbc4939c42"
   },
   "teams": [
     {
