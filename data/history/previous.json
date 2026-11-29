@@ -21296,7 +21296,7 @@
       ],
       "first_name": "Tetairoa",
       "full_name": "Tetairoa McMillan",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "McMillan",
       "nfl_team": "CAR",
       "player_id": "12526",
@@ -22242,7 +22242,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Waller",
       "nfl_team": "CAR",
       "player_id": "2505",
@@ -22842,12 +22842,12 @@
       ],
       "first_name": "A.J.",
       "full_name": "A.J. Brown",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Brown",
       "nfl_team": "NE",
       "player_id": "5859",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 7
     },
     "5870": {
@@ -24643,8 +24643,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-11-28T09:12:02Z",
-    "source_fingerprint": "c19bf9ef7ec22642b0f73c404fbba73384f60bcfecc9ab5750243736861b21a0"
+    "last_changed_at": "2026-11-28T22:55:43Z",
+    "source_fingerprint": "27201c7dd8cb83464736b86eef8f0f574d7b2a0949cfc04ab5be4defb9d8432d"
   },
   "teams": [
     {
