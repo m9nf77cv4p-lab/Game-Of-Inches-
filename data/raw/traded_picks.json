@@ -154,6 +154,13 @@
     "season": "2028"
   },
   {
+    "owner_id": 1,
+    "previous_owner_id": 3,
+    "roster_id": 3,
+    "round": 3,
+    "season": "2029"
+  },
+  {
     "owner_id": 11,
     "previous_owner_id": 1,
     "roster_id": 4,
@@ -266,8 +273,8 @@
     "season": "2026"
   },
   {
-    "owner_id": 1,
-    "previous_owner_id": 11,
+    "owner_id": 3,
+    "previous_owner_id": 1,
     "roster_id": 9,
     "round": 3,
     "season": "2027"
