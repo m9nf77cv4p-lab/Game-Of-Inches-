@@ -4,8 +4,8 @@
 - Manager: **TJS2025**
 - Roster ID: **5**
 - Players: **25**
-- Taxi: **1**
-- Reserve/IR: **2**
+- Taxi: **0**
+- Reserve/IR: **3**
 
 ## Current roster
 
@@ -13,8 +13,8 @@
 - HOU — DEF — HOU
 - Jake Bates — K — DET
 - Brock Purdy — QB — SF
-- Deshaun Watson — QB — CLE
-- Shedeur Sanders — QB — CLE — taxi
+- Deshaun Watson — QB — CLE — reserve/IR
+- Shedeur Sanders — QB — CLE
 - Brian Robinson Jr. — RB — ATL — reserve/IR
 - Chris Rodriguez Jr. — RB — JAX
 - Christian McCaffrey — RB — SF
