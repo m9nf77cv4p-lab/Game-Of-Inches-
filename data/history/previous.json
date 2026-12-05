@@ -21471,7 +21471,7 @@
       ],
       "first_name": "Chimere",
       "full_name": "Chimere Dike",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Dike",
       "nfl_team": "TEN",
       "player_id": "12540",
@@ -21591,7 +21591,7 @@
       ],
       "first_name": "Carson",
       "full_name": "Carson Beck",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "last_name": "Beck",
       "nfl_team": "ARI",
       "player_id": "13272",
@@ -22311,7 +22311,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Waller",
       "nfl_team": "CAR",
       "player_id": "2505",
@@ -23601,7 +23601,7 @@
       ],
       "first_name": "Zonovan",
       "full_name": "Zonovan Knight",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "last_name": "Knight",
       "nfl_team": "ARI",
       "player_id": "8122",
@@ -24697,8 +24697,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-04T08:58:54Z",
-    "source_fingerprint": "f722b45dfa1c49ecddefc7e3f2d70e81f4a886bcdd6cf6ad859e3940897ca064"
+    "last_changed_at": "2026-12-04T17:52:01Z",
+    "source_fingerprint": "96b4251af8aded26dd30f1cb5d692c3b599d199834a04f464bccc66aa37a261e"
   },
   "teams": [
     {

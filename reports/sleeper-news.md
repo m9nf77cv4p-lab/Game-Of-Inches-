@@ -2,224 +2,255 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6005**
-- Newly captured: **66**
+- Stored stories: **6084**
+- Newly captured: **189**
 
 ## Latest news
 
-- **NEW — Max Klare** — Max Klare finds end zone in loss Thursday (2026-12-04T17:50:15.377000Z)
-  - The rookie caught his first career pass on Thursday night and was able to take it into the end zone for a 16-yard touchdown, the team's only one of the night. He wasn't able to do anything outside of that, however, so fantasy managers shouldn't expect him to break out and emerge as a viable fantasy option over the last stretch of the season.
-  - Source: https://www.fantasypros.com/nfl/news/624394/max-klare-finds-end-zone-loss-thursday.php
-- **NEW — Darren Waller** — Darren Waller - Cleared to play (2026-12-04T17:46:48Z)
-  - Waller and Tommy Tremble (knee) have been cleared to play after limited practices Friday. Neither has seen more than 2-3 targets with any consistency, in part because fellow tight end Mitchell Evans has become a bigger part of the passing game.
-- **NEW — Tee Higgins** — Tee Higgins - Coach is optimistic about WR's status (2026-12-04T17:45:26Z)
-  - That optimism also applies to QB Joe Burrow (ankle), with the Bengals' upcoming injury report set to clarify if one or both players head into the weekend with an injury designation. Higgins was inactive for last Sunday's win over the Saints, a decision that Taylor said afterward was made in part due to the rainy conditions in Cincinnati that day.
-- **NEW — Carson Beck** — Carson Beck - Should return post-bye (2026-12-04T17:43:12Z)
-  - Kedon Slovis will make his first NFL start Sunday with Beck ruled out for a third straight game. Cardinals head coach Mike LaFleur said Friday that Beck should return after a Week 14 bye to start against the Jets in Week 15.
-- **NEW — Chimere Dike** — Chimere Dike (shoulder) to undergo season-ending surgery (2026-12-04T17:40:15.451000Z)
-  - Dike will look to rehab and prepare himself for the 2027 season, with Elic Ayomanor, Calvin Ridley, and Xavier Restrepo likely to see increased snaps opposite WR1 Carnell Tate.
-  - Source: https://www.fantasypros.com/nfl/news/624385/chimere-dike-shoulder-to-undergo-season-ending-surgery.php
-- **NEW — Konata Mumpfield** — Konata Mumpfield hauls in three passes Thursday (2026-12-04T17:40:15.435000Z)
-  - The Rams weren't able to get much going on offense on Thursday night, and Mumpfield was no exception. He caught three passes for a scoreless 33 yards on the night, which left him with a disappointing fantasy total. He shouldn't be started for the foreseeable future.
-  - Source: https://www.fantasypros.com/nfl/news/624386/konata-mumpfield-hauls-three-passes-thursday.php
-- **NEW — Tyler Higbee** — Tyler Higbee racks up 33 yards in loss Thursday (2026-12-04T17:40:15.418000Z)
-  - Higbee was tied for the most receiving yards out of anyone on the team on Thursday, but that ended up being just 33 yards, which didn't exactly leave him with a strong fantasy total. It's hard to trust starting him in any fantasy formats at this point in the season.
-  - Source: https://www.fantasypros.com/nfl/news/624387/tyler-higbee-racks-up-33-yards-loss-thursday.php
-- **NEW — James Cook III** — James Cook - Back at practice Friday (2026-12-04T17:37:17Z)
-  - After sitting out Thursday's session due to an illness, Cook's return to practice a day later puts him on track to be available for Sunday's game against New England. In any case, Friday's final injury report is destined to reveal whether Buffalo's lead back carries a designation into the weekend or is fully cleared for his team's 4:25 pm ET contest.
-- **NEW — Blake Corum** — Blake Corum leads team in rushing Thursday (2026-12-04T17:35:15.743000Z)
-  - Thursday night's game confirmed that Corum has taken over the lead running back spot on this offense. He saw 21 total touches compared to Kyren Williams' five, and he was able to make the most out of them by leading the team in rushing on great efficiency. He will be a quality starter moving forward and should continue to see a large workload on a consistent basis for the foreseeable future.
-  - Source: https://www.fantasypros.com/nfl/news/624383/blake-corum-leads-team-rushing-thursday.php
-- **NEW — Kyren Williams** — Kyren Williams takes backseat in loss Thursday (2026-12-04T17:35:15.724000Z)
-  - Thursday night's game proved that Williams has been usurped as the lead running back on the Rams. He saw just five touches compared to Blake Corum's 21 on the night, and he wasn't able to do much with his limited opportunities to demand more moving forward. He likely shouldn't be started in a tough matchup against the 49ers next week. 
-  - Source: https://www.fantasypros.com/nfl/news/624384/kyren-williams-takes-backseat-loss-thursday.php
-- **NEW — Joe Burrow** — Joe Burrow - Expected to play Sunday (2026-12-04T17:34:13Z)
-  - Burrow was limited Wednesday before logging a full practice Thursday, so Taylor's latest comment suggests the Bengals' quarterback remains on track for Week 13. His expected availability keeps Cincinnati's passing game intact heading into Sunday's divisional matchup.
-- **NEW — Bhayshul Tuten** — Bhayshul Tuten - Absent from Friday's practice (2026-12-04T17:33:26Z)
-  - With Tuten on track to log another 'DNP' on Friday, the running back's chance of playing Sunday against the Bears doesn't look promising. If he's out for a second straight game this weekend, Chris Rodriguez, Ameer Abdullah and LeQuint Allen would handle the Jaguars' backfield duties, as they did in Week 12.
-- **NEW — Matthew Stafford** — Matthew Stafford underwhelming in loss Thursday (2026-12-04T17:30:15.197000Z)
-  - Stafford wasn't able to get anything going on Thursday night. He racked up just 126 yards and one score over the course of the night, leading the Rams to just ten points in a tough loss at the hands of the Chiefs. He isn't startable at this point with both Puka Nacua (knee) and Davante Adams (hamstring) out of the lineup right now.
-  - Source: https://www.fantasypros.com/nfl/news/624382/matthew-stafford-underwhelming-loss-thursday.php
-- **NEW — Parker Washington** — Parker Washington - Absent from practice Friday (2026-12-04T17:28:09Z)
-  - The same can be said for RB Bhayshul Tuten (ankle/foot) and TE Brenton Strange (concussion), which clouds the trio's status for Sunday's game against the Bears. The Jaguars' upcoming injury report is set to determine just how shorthanded -- if at all -- the team's core of skill players will be this weekend.
-- **NEW — DeVonta Smith** — DeVonta Smith - Warms up again Friday (2026-12-04T17:25:33Z)
-  - After logging a limited practice Thursday, Smith is set to participate again. He looks to be on track for Sunday's game at Arizona.
-- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy - Stays with trainers Friday (2026-12-04T17:24:10Z)
-  - The observation suggests Tracy still isn't fully through his return-to-play process after being designated to return from injured reserve earlier this week. He was listed as a limited participant Thursday, and his status for Sunday's game against the 49ers still appears unsettled.
-- **NEW — Harold Fannin Jr.** — Harold Fannin - Practicing again Friday (2026-12-04T17:23:08Z)
-  - Fannin missed Wednesday's practice before returning to a limited session Thursday, and his presence Friday is a good sign ahead of Sunday's game against the Bengals. Cleveland's final injury report, which will arrive later Friday, will clarify whether the tight end heads into the weekend with a designation, or cleared for Sunday's 1:00 pm ET kickoff.
-- **NEW — Malik Nabers** — Malik Nabers - Only doing light work Friday (2026-12-04T17:22:38Z)
-  - Nabers didn't practice Wednesday or Thursday and will presumably either be limited or a non-participant Friday. It sounds like he still has a shot to play, though it could come down to a game-time decision.
-- **NEW — Denzel Boston** — Denzel Boston - Not practicing Friday (2026-12-04T17:17:52Z)
-  - With a third straight 'DNP' looming, Oyefusi suggests that Boston is trending toward being inactive for Sunday's game against the Bengals. If that's the case, KC Concepcion (hamstring) and Jerry Jeudy (hip) would likely be in line to pace Cleveland's wide receiver corps this week, with Malachi Corley (quad) -- if available -- and Tylan Wallace also in the mix. It's worth noting that Corley has logged consecutive 'DNPs," while Concepcion and Jeudy have been limited at practice thus far, so look for the Browns' final injury report to help decode the team's Week 13 WR situation.
-- **NEW — Xavier Worthy** — Xavier Worthy racks up 55 yards in win Thursday (2026-12-04T17:15:15.715000Z)
-  - Worthy was able to contribute well on Thursday night, finishing with 55 yards en route to a win over the Rams. He wasn't outstanding from a fantasy perspective, however, and fantasy managers shouldn't have high expectations for him moving forward.
-  - Source: https://www.fantasypros.com/nfl/news/624377/xavier-worthy-racks-up-55-yards-win-thursday.php
-- **NEW — Cyrus Allen** — Cyrus Allen underwhelming in win Thursday (2026-12-04T17:15:15.678000Z)
-  - Allen was a non-factor on Thursday night, racking up just 15 yards in the team's big win over Los Angeles. Fantasy managers shouldn't expect him to be fantasy relevant moving forward with at least four other pass catchers ahead of him in the pecking order right now.
-  - Source: https://www.fantasypros.com/nfl/news/624379/cyrus-allen-underwhelming-win-thursday.php
-- **NEW — Cam Skattebo** — Cam Skattebo - Sits out practice again Friday (2026-12-04T17:10:17Z)
-  - Skattebo appears unlikely to play Sunday against the 49ers, and it's also not clear Tyrone Tracy (hamstring) will be ready. If neither plays, Devin Singletary could be tasked with a large workload despite failing to do much with a similar opportunity a few weeks back.
-- **NEW — Emmett Johnson** — Emmett Johnson totals 30 yards in win Thursday (2026-12-04T17:05:15.409000Z)
-  - Johnson saw a sharp decrease in opportunities with Kenneth Walker III back in the lineup on Thursday night. He saw just four total touches over the course of the game and wasn't able to do much with them, leaving him with an underwhelming fantasy total. He will continue to be arguably the best handcuff running back in all of fantasy moving forward, but he isn't likely to be startable on a week-to-week basis for as long as Walker is healthy and in the lineup.
-  - Source: https://www.fantasypros.com/nfl/news/624374/emmett-johnson-totals-30-yards-win-thursday.php
-- **NEW — Travis Kelce** — Travis Kelce quiet in win Thursday (2026-12-04T17:05:15.391000Z)
-  - Kelce wasn't able to get much going on Thursday night. He finished with just 14 yards on three catches, which burned any fantasy managers who started him in this matchup after playing well for the last two weeks. He'll have a chance to bounce back in a competitive matchup against the Bengals next week.
-  - Source: https://www.fantasypros.com/nfl/news/624375/travis-kelce-quiet-win-thursday.php
-- **NEW — Josh Downs** — Josh Downs leads team in receiving Thursday (2026-12-04T17:05:15.375000Z)
-  - Downs had his best game as a Chief on Thursday night. He led the team in targets, receptions, and receiving yards over the course of the night, which made all the difference in this competitive matchup against the Rams. He may be separating himself as the WR1 on this offense, but it will be hard to trust that unless we see him do it again against the Bengals next week.
-  - Source: https://www.fantasypros.com/nfl/news/624376/josh-downs-leads-team-receiving-thursday.php
-- **NEW — Jaylen Warren** — Jaylen Warren - Back at practice Friday (2026-12-04T16:57:49Z)
-  - After missing Thursday's practice to tend to a personal matter, Warren's return to the field Friday puts him on track to be available for Sunday night's game against the Texans. In last week's 27-5 win over the Broncos, Warren logged 20 carries for 46 yards and caught one of two targets for zero yards, while fellow RB Dowdle logged 11 rushes for 71 yards. Look for the duo to continue to play a key part in Pittsburgh's game plan in Week 13 and beyond, while working in the team's Mason Rudolph-helmed offense.
-- **NEW — Marvin Harrison Jr.** — Marvin Harrison - Misses practice again Friday (2026-12-04T16:57:45Z)
-  - Harrison is coming off his best performance as a Texan, but he aggravated his hamstring this week and missed practice Thursday and Friday. He's unlikely to play Sunday night at Pittsburgh, potentially leaving more snaps for Tank Dell and Xavier Hutchinson.
-- **NEW — Rashee Rice** — Rashee Rice hauls in four catches Thursday (2026-12-04T16:55:15.308000Z)
-  - Rice was somewhat quiet on Thursday. He finished with just four catches for 52 yards on the night, which left him with an okay performance in PPR formats and a disappointing output in other formats. He hasn't been very productive lately, and fantasy managers who need more week-to-week upside should consider benching him for someone with more 'boom' potential down the stretch.
-  - Source: https://www.fantasypros.com/nfl/news/624372/rashee-rice-hauls-four-catches-thursday.php
-- **NEW — DK Metcalf** — DK Metcalf - Spotted at practice Friday (2026-12-04T16:53:19Z)
-  - After being added to Pittsburgh's Week 13 injury report in the wake of his limited participation Thursday, it's encouraging to see Metcalf on the one day later. It remains to be seen whether the wideout works fully, but either way, his official status for Sunday night's game against the Texans will arrive via the team's final practice/injury report, which will arrive later Friday.
-- **NEW — Chimere Dike** — Chimere Dike - Done for season with shoulder injury (2026-12-04T16:44:50Z)
-  - Per Jim Wyatt of the Titans' official site, Dike is slated to have season-ending surgery, and in his upcoming absence, Elic Ayomanor, Calvin Ridley and Xavier Restrepo are available to help fill the resulting pass-catching void alongside fellow WR Carnell Tate (shoulder/neck). Of the three, however, Ayomanor is the player who fantasy managers in need of WR help down the stretch will want to scoop up ahead of Week 13.
-- **NEW — Patrick Mahomes** — Patrick Mahomes II throws two picks in win Thursday (2026-12-04T16:40:15.319000Z)
-  - Mahomes had an up-and-down game on Thursday night. He was able to accumulate well over 300 passing yards through the air, but he didn't throw any touchdowns and ended up with two interceptions, which hurt his fantasy finish significantly. He should bounce back in the near future but will remain a boom-or-bust fantasy option on a game-to-game basis.
-  - Source: https://www.fantasypros.com/nfl/news/624370/patrick-mahomes-ii-throws-two-picks-win-thursday.php
-- **NEW — Kenneth Walker III** — Kenneth Walker III finds end zone in win Thursday (2026-12-04T16:40:15.302000Z)
-  - Thursday night was Walker's first game back after missing several matchups with a groin issue. He looked good in his first game back, racking up 100 total yards and getting into the end zone once in a quality win over the Rams. This game also made it abundantly clear that this is entirely his backfield, as Emmett Johnson saw just one carry on the night behind him, despite playing very well in the veteran's recent absence.
-  - Source: https://www.fantasypros.com/nfl/news/624371/kenneth-walker-iii-finds-end-zone-win-thursday.php
-- **NEW — Malik Willis** — Malik Willis - Week 14 and beyond status remains TBD (2026-12-04T16:34:44Z)
-  - Willis is slated to miss his fourth straight game this Sunday against the Broncos, but will be eligible to return to from IR as soon as Week 14, in advance of a matchup with the Bears. Before making a decision on that front, however, Hafley said that the team needs to see how the coming days go for Willis. Either way, the Dolphins currently have a 1-10 record, so it seems unlikely they'll hurry the signal caller back into game action. In the meantime, Kyle McCord is slated to handle starting duties, backed up by Brady Cook.
-- **NEW — Brandon Aiyuk** — Brandon Aiyuk - Awaits Sunday decision (2026-12-04T16:24:26Z)
-  - With Washington still weighing whether to elevate Aiyuk, his availability remains unsettled heading into Sunday. Peters' comments suggest the Commanders are balancing the need for help in a thin wide receiver room against Aiyuk's readiness after his lengthy layoff.
-- **NEW — Tee Higgins** — Tee Higgins - At practice Friday (2026-12-04T16:24:23Z)
-  - After sitting out Wednesday's practice, Higgins returned to a limited session Thursday, and the wideout's continued presence on the field Friday is a good sign in advance of Sunday's game against the Browns. The Bengals' upcoming injury report is set to reveal whether Higgins carries a designation ahead of Sunday's 1:00 pm ET kickoff, or winds up fully cleared to face Cleveland.
-- **NEW — Carson Beck** — Carson Beck Officially Ruled Out for Week 13 (2026-12-04T12:41:14Z)
-  - Source: https://www.rotoballer.com/player-news/kedon-slovis-to-start-at-qb-for-cardinals-carson-beck-ruled-out/2012278
-- **NEW — Jalen Hurts** — NFLPA and NFL Announce Investigation into Jalen Hurts' Medical Situation (2026-12-04T12:23:14Z)
-  - Source: https://www.rotoballer.com/player-news/nflpa-and-nfl-announces-investigation-into-jalen-hurts-medical-situation/2012233
-- **NEW — Brandon Aiyuk** — Commanders Have Not Made a Decision on Brandon Aiyuk's Status (2026-12-04T12:16:17Z)
-  - Source: https://www.rotoballer.com/player-news/commanders-have-not-made-a-decision-on-brandon-aiyuks-status-for-sunday/2012187
-- **NEW — Puka Nacua** — Rams Will Consider Placing Franchise Tag on Puka Nacua (2026-12-04T12:10:14Z)
-  - Source: https://www.rotoballer.com/player-news/rams-will-consider-placing-franchise-tag-on-puka-nacua-have-seen-a-ton-of-growth-from-him/2012183
-- **NEW — Austin Ekeler** — Austin Ekeler Seen at Practice Friday (2026-12-04T12:00:19Z)
-  - Source: https://www.rotoballer.com/player-news/austin-ekeler-seen-at-practice-friday/2012167
-- **NEW — Joe Burrow** — Joe Burrow Throws Before Friday's Practice (2026-12-04T11:57:13Z)
-  - Source: https://www.rotoballer.com/player-news/joe-burrow-throws-before-friday-practice/2012225
-- **NEW — Chimere Dike** — Chimere Dike Headed to Injured Reserve for the Rest of the Season (2026-12-04T11:51:44Z)
-  - Source: https://www.rotoballer.com/player-news/chimere-dike-headed-to-ir-for-the-rest-of-the-season/2012180
-- **NEW — Tee Higgins** — Tee Higgins Runs Sprints Before Friday's Practice (2026-12-04T11:45:14Z)
-  - Source: https://www.rotoballer.com/player-news/tee-higgins-joe-burrow-in-uniform-to-begin-practice-friday/2012163
-- **NEW — Jaxson Dart** — Jaxson Dart Getting Better, But Still has Long Way to Go in Recovery (2026-12-04T11:43:14Z)
-  - Source: https://www.rotoballer.com/player-news/jaxson-dart-getting-better-still-has-a-long-ways-to-go-in-recovery/2012173
-- **NEW — Malachi Fields** — Malachi Fields a Rising Asset as Production Increases (2026-12-04T11:34:12Z)
-  - Source: https://www.rotoballer.com/player-news/malachi-fields-a-rising-asset-as-production-increases/2012178
-- **NEW — Drake London** — Drake London Strengthens His WR1 Case in Loss to Vikings (2026-12-04T11:28:12Z)
-  - Source: https://www.rotoballer.com/player-news/drake-london-strengthens-his-wr1-case-in-loss-to-vikings/2012171
-- **NEW — Jake Ferguson** — Jake Ferguson Continues Losing Value as He Sits Out (2026-12-04T11:23:12Z)
-  - Source: https://www.rotoballer.com/player-news/jake-ferguson-continues-losing-value-as-he-sits-out/2012159
-- **NEW — Jaylen Wright** — Jaylen Wright Is the Back to Stash in Miami (2026-12-04T11:17:12Z)
-  - Source: https://www.rotoballer.com/player-news/jaylen-wright-is-the-back-to-stash-in-miami/2012151
-- **NEW — Devaughn Vele** — Devaughn Vele a Waiver Option as Targets Increase (2026-12-04T11:15:12Z)
-  - Source: https://www.rotoballer.com/player-news/devaughn-vele-a-waiver-option-as-targets-increase/2012148
-- **NEW — Chris Olave** — Chris Olave's Production Ceiling in Question Amid QB Uncertainty (2026-12-04T10:59:12Z)
-  - Source: https://www.rotoballer.com/player-news/chris-olaves-production-ceiling-in-question-amid-qb-uncertainty-in-new-orleans/2012140
-- **NEW — Jared Goff** — Jared Goff Heating Up Ahead of Fantasy Playoffs (2026-12-04T10:56:12Z)
-  - Source: https://www.rotoballer.com/player-news/jared-goff-heating-up-ahead-of-fantasy-playoffs/2012136
-- **NEW — Tyler Allgeier** — Tyler Allgeier Emerging as the Short-Term Workhorse in Arizona (2026-12-04T10:52:12Z)
-  - Source: https://www.rotoballer.com/player-news/tyler-allgeier-emerging-as-the-short-term-workhorse-in-arizona/2012131
-- **NEW — Josh Cameron** — Josh Cameron Earning More Opportunities in Jacksonville (2026-12-04T10:43:12Z)
-  - Source: https://www.rotoballer.com/player-news/josh-cameron-earning-more-opportunities-in-jacksonville/2012118
-- **NEW — Isaac TeSlaa** — Isaac TeSlaa Limited to Minimal Workload in Detroit (2026-12-04T10:40:20Z)
-  - Source: https://www.rotoballer.com/player-news/isaac-teslaa-limited-to-minimal-workload-in-detroit/2012115
-- **NEW — Kaelon Black** — Kaelon Black Falling Out of Flex Consideration (2026-12-04T10:33:57Z)
-  - Source: https://www.rotoballer.com/player-news/kaelon-black-falling-out-of-flex-consideration/2012110
-- **NEW — Aaron Jones Sr.** — Aaron Jones Sr. Remains a Useful Fantasy Back Despite Workload Split (2026-12-04T10:32:12Z)
-  - Source: https://www.rotoballer.com/player-news/aaron-jones-sr-remains-a-useful-fantasy-back-despite-workload-split/2012107
-- **NEW — Jadarian Price** — Jadarian Price Taking a Back Seat in Seahawks' Backfield (2026-12-04T10:28:13Z)
-  - Source: https://www.rotoballer.com/player-news/jadarian-price-taking-a-back-seat-to-charbonnet/2012105
-- **NEW — Jordyn Tyson** — Jordyn Tyson is Tough to Trust in Shaky New Orleans Offense (2026-12-04T10:23:12Z)
-  - Source: https://www.rotoballer.com/player-news/jordyn-tyson-is-tough-to-trust-in-shaky-new-orleans-offense/2012096
-- **NEW — Darius Cooper** — Darius Cooper Could See Expanded Role Against Arizona (2026-12-04T10:19:12Z)
-  - Source: https://www.rotoballer.com/player-news/darius-cooper-could-see-expanded-role-against-arizona/2012088
-- **NEW — Rico Dowdle** — Rico Dowdle Could See Increased Workload in Pittsburgh (2026-12-04T10:16:12Z)
-  - Source: https://www.rotoballer.com/player-news/rico-dowdle-could-see-increased-workload-in-pittsburgh/2012085
-- **NEW — Malik Nabers** — Malik Nabers Expected to Play Against San Francisco (2026-12-04T10:07:14Z)
-  - Source: https://www.rotoballer.com/player-news/malik-nabers-remains-expected-play-despite-injury/2012040
-- **NEW — Cam Skattebo** — "Wouldn't Be Surprised" if Cam Skattebo Sits Out on Sunday (2026-12-04T09:57:14Z)
-  - Source: https://www.rotoballer.com/player-news/wouldnt-be-surprised-if-cam-skattebo-sits-out-on-sunday/2012024
-- **NEW — Kyren Williams** — Kyren Williams Loses Starting Job, Struggles Against Kansas City (2026-12-04T09:46:32Z)
-  - Source: https://www.rotoballer.com/player-news/kyren-williams-loses-starting-job-struggles-against-kansas-city/2012069
-- **NEW — Josh Downs** — Josh Downs Has Best Game as a Chief in Week 13 (2026-12-04T09:36:12Z)
-  - Source: https://www.rotoballer.com/player-news/josh-downs-has-best-game-as-a-chief-in-week-13/2012058
-- **NEW — Matthew Stafford** — Matthew Stafford Downplays Arm Injury Suffered in Thursday's Loss to Chiefs (2026-12-04T09:27:14Z)
-  - Source: https://www.rotoballer.com/player-news/matthew-stafford-downplays-arm-injury-from-chiefs-game/2011940
-- **NEW — Kyler Murray** — Kyler Murray Accepts Benching, Cites Hamstring Injury (2026-12-04T09:07:14Z)
-  - Source: https://www.rotoballer.com/player-news/kyler-murray-accepts-benching-cites-hamstring-injury/2011934
-- **Tyler Higbee** — Tyler Higbee - Co-team-high yardage tally in loss (2026-12-04T05:28:09Z)
-  - Higbee, who'd been managing a bruised lung he'd sustained in the Thanksgiving Eve win over the Packers, tied for the team lead in receiving yards with Konata Mumpfield on Thursday. The veteran tight end's yardage total was also his highest since Week 5, the final installment of a highly productive three-game stretch where Higbee forged a combined 18-212-1 line. Higbee still has to split plenty of reps at what is a deep position for Los Angeles, so his fantasy prospects for a Week 14 road matchup against the 49ers on Sunday, Dec. 13, are difficult to prognosticate.
-- **Emmett Johnson** — Emmett Johnson - Major role reduction in Walker's return (2026-12-04T05:11:36Z)
-  - Kenneth Walker's return from a three-game absence due to a groin injury alarmingly relegated Johnson to an even smaller role on the ground than he'd typically filled prior to his teammate's injury. That may have simply been a byproduct of gameplan and the flow of Thursday's contest, and Johnson still enjoyed a solid complementary pass-catching role that yielded his fifth straight tally of more than 30 receiving yards. Johnson had recorded between three and eight carries in four of the first eight games of the season before his starting stint, so he should have a solid chance at a slightly larger workload as a runner in a Week 14 road matchup against the Bengals on Sunday, Dec. 13.
-- **Matthew Stafford** — Matthew Stafford - Appears headed for imaging (2026-12-04T05:04:47Z)
-  - Stafford completed 14 of 22 passes for 126 yards and a touchdown in Thursday's loss to the Chiefs, but he took a hard hit late in the first half, and although he did not miss a snap he appears headed for follow-up tests. Stafford had managed the absences of Puka Nacua (IR, knee/toe) and Davante Adams (IR, hamstring) very well over the previous two games, but the veteran signal-caller's lack of top-tier targets was evident in a matchup against a talented Chiefs secondary. No Rams pass catcher recorded more than 33 receiving yards, and Stafford also took three sacks while posting his second-lowest yards per attempt (5.7) of the season. Stafford did connect with rookie Max Klare from 16 yards out in the second quarter for his one touchdown pass, but he still posted a season-low yardage total for the second straight contest. Stafford's status is up in the air for the time being, but the Thursday game will afford him some extra time before his team's Week 14 road matchup against the 49ers -- and he could have Adams back in the fold for that one.
-- **Travis Kelce** — Travis Kelce - Modest production on three catches (2026-12-04T04:59:26Z)
-  - With the Chiefs' top three wide receivers -- Rashee Rice, Josh Downs and Xavier Worthy -- all playing significant roles Thursday, Kelce recorded a team- and season-low yardage figure. Kelce still drew seven targets for the third straight game, however, and despite Downs' emergence and the presence of two highly capable pass-catching backs in Kenneth Walker and Emmett Johnson, the perennial Pro Bowl tight end will remain a key figure in a Week 14 road matchup against the Bengals on Sunday, Dec. 13.
-- **Josh Downs** — Josh Downs - Season-best performance in win (2026-12-04T04:55:20Z)
-  - Downs led the Chiefs across the board in receptions, receiving yards and targets on the night, and his totals in the first two categories were also season-high figures. The trade-deadline arrival from the Colts has developed instant chemistry with Patrick Mahomes, as Downs has recorded 17 receptions for 211 yards and a touchdown over his first four games with Kansas City. Downs figures to be busy again in a Week 14 road showdown against the Bengals that will likely feature plenty of passing from both teams.
-- **Rashee Rice** — Rashee Rice - Four catches in Week 13 win (2026-12-04T04:51:21Z)
-  - Rece finished second in receptions while also tying for runner-up status in targets for the Chiefs on the night. Rice has at least Thursday's yardage total in four of the last six contests and six or more targets on five occasions in that span as well. However, trade-deadline acquisition Josh Downs, who posted a team-best 8-86-0 line on 10 targets, appears to clearly be ascending up the wide-receiver pecking order heading into a Week 14 road matchup against the Bengals on Sunday, Dec. 13.
-- **Kyren Williams** — Kyren Williams - Limited to five touches in loss (2026-12-04T04:43:43Z)
-  - Williams remained firmly in a No. 2 role behind new lead option Blake Corum, seeing 15 fewer carries than his backfield mate and logging his lowest rush-attempt total since his rookie 2022 campaign. Williams entered the game free of an injury designation after dealing with a toe issue in recent weeks, but it appears that Corum is clearly the top option under any circumstance heading into a Week 14 road matchup against the 49ers on Sunday, Dec. 13.
-- **Kenneth Walker III** — Kenneth Walker - Finds end zone in return (2026-12-04T04:37:22Z)
-  - Making his return from a three-game absence due to a groin injury, Walker walked right back into a significant role. Walker outpaced rookie backfield mate Emmett Johnson, who'd impressed in all three starts he logged in Walker's stead, by 19 carries, and he outgained him by eight receiving yards as well on the same number of receptions. Walker delivered catches of 18 and 15 yards on the Chiefs' first two drives, and he rounded out his night with a five-yard touchdown run early in the fourth quarter. Walker is now just 68 rushing yards short of his second straight 1,000-yard campaign heading into a Week 14 road matchup against the Bengals on Sunday, Dec. 13.
-- **Blake Corum** — Blake Corum - Another 100-yard effort Thursday (2026-12-04T04:29:05Z)
-  - Corum put together a career-best third straight 100-yard effort in defeat Thursday, getting there with a big lift from an explosive 45-yard run down the left side of the field on the first play from scrimmage of the second half. Corum outpaced backfield mate Kyren Williams, whom he's clearly usurped for the lead-back role, by 15 carries, and the former has now logged double-digit rush attempts in six consecutive contests. Corum will look to continue cementing his spot at the helm of the Rams' ground attack in a Week 14 divisional road showdown against the 49ers on Sunday, Dec. 13.
-- **Patrick Mahomes** — Patrick Mahomes - Works around pair of picks in win (2026-12-04T04:22:49Z)
-  - Mahomes put together his third 300-yard effort over the last four contests, albeit while failing to throw a TD for the second straight game and seeing a five-game streak of interception-free performances snapped. Mahomes' pair of picks, which came on overthrows in the first and third quarter, didn't lead to any Rams points, and he distributed the ball well while connecting with eight different targets. Mahomes sealed the Chiefs' hard-fought win with an 11-yard scramble right after the two-minute warning, and he's up to 3,198 passing yards and still sports an impressive 22:6 TD:INT heading into a Week 14 road showdown against Joe Burrow and the Bengals on Sunday, Dec. 13.
-- **Blake Corum** — Blake Corum Continues Torrid Stretch (2026-12-04T01:17:15Z)
-  - Source: https://www.rotoballer.com/player-news/blake-corum-continues-torrid-stretch/2011910
-- **Kenneth Walker III** — Kenneth Walker Reclaims Bell-Cow Role in Gritty Win (2026-12-04T01:05:15Z)
-  - Source: https://www.rotoballer.com/player-news/kenneth-walker-reclaims-bell-cow-role-in-gritty-win/2011908
-- **Davante Adams** — Davante Adams Not Yet Close to a Return (2026-12-04T00:49:16Z)
-  - Source: https://www.rotoballer.com/player-news/davante-adams-is-still-a-couple-of-weeks-away-and-will-not-be-rushed-back/2011847
-- **Jadarian Price** — Jadarian Price Listed as Limited to Start the Week (2026-12-04T00:33:59Z)
-  - Source: https://www.rotoballer.com/player-news/jadarian-price-listed-as-limited-to-start-the-week/2011905
-- **Cooper Kupp** — Cooper Kupp - Dealing with hip issue (2026-12-04T00:31:38Z)
-  - Kupp recorded four receptions for 38 yards and a touchdown during Sunday's loss at San Francisco, but it looks like he may have picked up a hip injury along the way. He'll have an extra day to hopefully work through it ahead of Monday's game versus the Cowboys, but his status will still be worth keeping an eye on as the week continues.
-- **Jerry Jeudy** — Jerry Jeudy - Logs another limited practice (2026-12-04T00:29:39Z)
-  - Jeudy remained limited a second practice in a row to open the week after picking up a hip injury in Week 12 against the Raiders. The wide receiver's ability to participate in any capacity is a positive sign, but he will have one more chance to log a full practice before Sunday's contest versus the Bengals.
-- **Keaton Mitchell** — Keaton Mitchell - Limited in practice Thursday (2026-12-04T00:28:09Z)
-  - This is an upgrade for Mitchell, who missed practice altogether Wednesday. Meanwhile, fellow RB Kimani Vidal (knee) has not practiced either day. Mitchell sat out his first game of the season last Sunday against New England, but his limited status in practice Thursday at least gives him a chance to return to action this Sunday in Tampa Bay. Vidal isn't expected to play, leaving Omarion Hampton and Jaleel McLaughlin as the lone Chargers RBs who are currently healthy.
-- **Greg Dulcich** — Greg Dulcich - Limited at practice again Thursday (2026-12-04T00:26:01Z)
-  - Dulcich popped up on the Dolphins' injury report Wednesday with a knee issue, and now his availability for Week 13 needs to be tracked. The tight end will probably need to practice in full Friday to avoid carrying an injury designation into the weekend. If for some reason he can't go Sunday against the Broncos, it would likely mean an uptick in snaps for rookie third-rounder Will Kacmarek.
-- **Mack Hollins** — Mack Hollins - Remains limited Thursday (2026-12-04T00:25:49Z)
-  - Hollins has logged back-to-back limited practices to open the week after suffering an ankle injury in Week 12 versus the Chargers. The wide receiver will have one more opportunity to register a full practice before Sunday's matchup with the Bills.
-- **Kenneth Walker III** — Kenneth Walker III officially active on Thursday night (2026-12-04T00:16:00.392000Z)
-  - Walker was taken off of the injury report ahead of Thursday's game, and is officially active. Walker should walk right back into the RB1 role, but expect Emmett Johnson to still be a decent flex-play.
-  - Source: https://www.fantasypros.com/nfl/news/624355/kenneth-walker-iii-officially-active-on-thursday-night.php
-- **Zach Charbonnet** — Zach Charbonnet Gets in Full Practice Ahead of MNF Clash (2026-12-04T00:15:17Z)
-  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-full-go-on-thursday-jadarian-price-limited-with-knee-injury/2011792
-- **Ty Simpson** — Ty Simpson - Serving as emergency QB3 once again (2026-12-04T00:09:28Z)
-  - This is a regular role for Simpson, who has yet to make his regular-season NFL debut. The rookie can enter Thursday's matchup only if both Matthew Stafford and Stetson Bennett have to exit due to injury, illness or ejection.
-- **Jadarian Price** — Jadarian Price - Limited at Thursday's practice (2026-12-03T23:50:07Z)
-  - Price is coming off a Week 12 effort in which he was on the field for 33 percent of Seattle's snaps on offense in a 20-17 loss to the 49ers. In the process, the 2026 first-rounder carried eight times for 27 yards and caught his only target for seven yards. Meanwhile, Zach Charbonnet continued to lead the team's backfield, recording a 63 percent snap share, while logging 15 carries for 58 yards and three catches (on as many targets) for 12 yards. Price has two more chances to practice fully ahead of Monday night's game against the Cowboys, and if he's available for the contest, a complementary role behind Charbonnet awaits.
-- **Jeremiyah Love** — Jeremiyah Love - Limited in return to practice (2026-12-03T23:43:47Z)
-  - After not practicing in any fashion over the past four weeks following his placement on injured reserve, Love was unsurprisingly eased back into the mix with a limited workload after the Cardinals opened his 21-day evaluation window Thursday. Head coach Mike LaFleur has already ruled Love out for this Sunday's game against the Eagles, but provided his ankle holds up well over the next handful of practices, the rookie first-round pick could be cleared to play coming out of the Cardinals' Week 14 bye.
-- **Tank Bigsby** — Tank Bigsby - Reps capped in Thursday's practice (2026-12-03T23:39:51Z)
-  - For the second day in a row, Bigsby was limited in practice after the Eagles designated him for return from injured reserve Wednesday. Though the Eagles have a 21-day window wherein Bigsby can be added back to the 53-man roster, he could be a candidate to play as soon as this Sunday versus the Cardinals. Bigsby's activation may be contingent on him turning in a full practice during the Eagles' final session of the week Friday.
-- **Mac Jones** — Mac Jones - Another limited practice (2026-12-03T23:21:53Z)
-  - For the second day in a row, both Jones and Brock Purdy (ankle) went down as limited participants on the Week 13 injury report, but Purdy looks to be the healthier of the two quarterbacks. According to Harrison Rich of the San Francisco Chronicle, Purdy and third-stringer Kurtis Rourke took the majority of the reps in the open portion of Thursday's session, while Jones did little throwing or mobility work while favoring his right ankle, per Matt Barrows of The Athletic. Jones drew the start in the Week 12 win over the Seahawks while Purdy was sidelined for the first time all season, but Purdy appears to be trending toward a return to the lineup this Sunday versus the Giants. If that's the case, it's unclear if Jones will be healthy enough to suit up as the backup. The 49ers could opt to make Jones the emergency No. 3 quarterback and turn to Rourke to serve as Purdy's top understudy.
-- **Tre' Harris** — Tre' Harris - Remains limited Thursday (2026-12-03T23:12:17Z)
-  - Harris was also limited Wednesday, which gives him one more opportunity to upgrade to full participation ahead of Sunday's game against the Buccaneers. In his last outing -- a 35-10 loss to the Patriots in Week 12 -- Harris hauled in six catches on a season-high eight targets en route to recording 57 receiving yards on a 66 percent snap share alongside fellow WRs Ladd McConkey and Quentin Johnston.
-- **Ollie Gordon II** — Ollie Gordon - Upgrades to full practice Thursday (2026-12-03T23:03:02Z)
-  - After being listed as limited in Wednesday's session, Gordon upgraded to full participation Thursday, thus paving the way for him to remain busy this weekend while continuing to pace Miami's backfield this Sunday against the Broncos. Despite a brief exit from Miami's Week 12 loss to the Jets due to a knee issue, the 2025 fifth-rounder recorded an 84 percent offensive snap share in the contest, en route to logging 16 carries for 65 yards and seven catches (on as many targets) for 48 yards.
-- **Mike Evans** — Mike Evans - Misses practice again Thursday (2026-12-03T23:01:08Z)
-  - Despite having played in both of San Francisco's last two games while managing the Achilles issue, Evans has gone down as a non-participant for the team's first two Week 13 practices. Per Matt Barrows of The Athletic, Evans was spotted taking part in the walkthrough portion of Thursday's session, which suggests that his absence from drills may have been maintenance-related more than anything else. The 49ers will post their final injury report of the week Friday, when Evans' status for Sunday's game against the Giants should gain some clarity.
-- **Brock Purdy** — Brock Purdy - Limited again Thursday (2026-12-03T22:59:18Z)
-  - After a mid-ankle sprain kept him out for the first time this season in Sunday's 20-17 win over the Seahawks, Purdy has practiced in a limited fashion for the 49ers' first two Week 13 sessions. According to Harrison Rich of the San Francisco Chronicle, Purdy and third-stringer Kurtis Rourke took the majority of the reps under center Thursday, as top backup Mac Jones -- who started against Seattle -- is also nursing an ankle injury that resulted in him being limited in practice. Purdy appears to be the healthier of the two signal-callers, and so long as he experienced no setbacks coming out of Thursday's workout and checks out fine during Friday's practice, he should have the inside track on starting this Sunday versus the Giants.
-- **Jakobi Meyers** — Jakobi Meyers - Another limited session Thursday (2026-12-03T22:49:54Z)
-  - Meyers continues to manage an ankle issue that has had him listed on the Jaguars' injury report since Week 8, but hasn't caused him to miss any game action. It's quite possible he'll work fully Friday and approach Sunday's contest against the Bears minus an injury designation, and if so, he could be busy this weekend, with fellow WR Parker Washington (shoulder), TE Brenton Strange (concussion) and RB Bhayshul Tuten (ankle/foot) all currently looking iffy to play this weekend.
-- **DeVonta Smith** — DeVonta Smith - Limited in return to practice Thursday (2026-12-03T22:45:40Z)
-  - Smith was back on the field for the Eagles' second practice session of Week 13, after he was sidelined Wednesday while tending to a pair of injuries in the aftermath of this past Thursday's 39-38 win over the Cowboys. The wideout was still operating with a cap on his reps in Thursday's practice, so he may need to upgrade to full activity Friday to avoid taking a designation into Sunday's game at Arizona.
-- **Saquon Barkley** — Saquon Barkley - Stays limited in practice (2026-12-03T22:42:16Z)
-  - While Barkley wasn't able to take a step forward in activity Thursday after he was also limited in Wednesday's session, his ability to practice in any capacity on consecutive days can be taken as a positive sign for his chances of playing Sunday versus the Cardinals. Even if Barkley heads into the Week 13 game without a designation, however, the Eagles could still look to manage his workload to some extent while he continues to contend with a stinger.
-- **Carson Beck** — Carson Beck Misses Another Practice on Thursday (2026-12-03T22:41:16Z)
-  - Source: https://www.rotoballer.com/player-news/carson-beck-did-not-practice-again-thursday/2011761
+- **NEW — Jaxson Dart** — Jaxson Dart - Progressing in recovery (2026-12-05T00:19:28Z)
+  - Dart needed surgery for an MCL injury in his left knee that he sustained against the Rams in Week 2. There's an outside chance that he's available to return toward the tail end of the regular season, but the Giants have grown their lead atop the NFC East division with J.J. McCarthy under center and Jameis Winston as the backup, so it's unclear what Dart's role would be if he's cleared to return.
+- **NEW — Jadarian Price** — Jadarian Price - No practice Friday (2026-12-05T00:17:44Z)
+  - Price kicked off Week 13 prep as limited Thursday due to a knee injury, so his downgrade to no activity one day later is concerning. The Seahawks may make a ruling on the rookie first-round pick's status for Monday's game against the Cowboys once they post Saturday's practice report. If Price ends up inhibited or even sidelined, Emanuel Wilson will be the next man up in the team's backfield behind Zach Charbonnet.
+- **NEW — Caleb Williams** — Caleb Williams - Finger injury not a concern for Week 13 (2026-12-05T00:09:17Z)
+  - Williams popped up on Wednesday's injury report, but his middle finger injury didn't prevent him from missing practice reps during Week 13 prep. He will be without tight end Colston Loveland (knee) for Sunday's game, so Williams' top targets will be Luther Burden, Rome Odunze and Kalif Raymond, and rookie third-round tight end Sam Roush is also in the mix for more work on offense. In his six outings since returning from a three-game absence due to a right hamstring injury, Williams has completed 69.1 percent of his passes for 1,665 yards, 10 touchdowns and five interceptions while adding 64 yards on 23 carries.
+- **NEW — Brock Purdy** — Brock Purdy - Now questionable for Sunday (2026-12-05T00:08:46Z)
+  - After Purdy sat out this past Sunday's win against the Seahawks due to a mid-ankle sprain, head coach Kyle Shanahan announced the quarterback as the 49ers' Week 13 starter Friday. Purdy initially avoided a designation after logging a full practice to cap the week, but the situation has changed, leaving him, Mac Jones (ankle, questionable) and Kurtis Rourke as the team's options to be under center Sunday. Ultimately, San Francisco will need to make a decision among the trio by approximately 90 minutes before a 1:00 p.m. ET kickoff.
+- **NEW — Josh Cameron** — Josh Cameron - Elevated role again for Week 13 (2026-12-05T00:05:07Z)
+  - Washington will miss a second consecutive game, and tight end Brenton Strange (concussion) will also miss Sunday's game. In Week 12, Cameron -- a sixth-round selection of the Jaguars in the 2026 NFL draft -- caught five passes on six targets for 58 yards, and the rookie out of Baylor has an 11-169-1 receiving line on 16 targets over his last three games. He'll operate as the Jaguars' WR3 for Week 13 behind Jakobi Meyers and Brian Thomas, and Travis Hunter and CJ Williams should also be in the mix for snaps on offense.
+- **NEW — Austin Ekeler** — Austin Ekeler (ankle/knee) off injury report for Week 13 (2026-12-04T22:40:12.768000Z)
+  - Ekeler will remain an RB3 play for fantasy managers in a tricky Commanders backfield. 
+  - Source: https://www.fantasypros.com/nfl/news/624509/austin-ekeler-ankleknee-off-injury-report-week-13.php
+- **NEW — Treylon Burks** — Treylon Burks (hip/foot) off injury report for Week 13 (2026-12-04T22:40:12.754000Z)
+  - Burks will be an upside WR4 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624510/treylon-burks-hipfoot-off-injury-report-week-13.php
+- **NEW — Matthew Stafford** — Matthew Stafford did not have tests on throwing arm (2026-12-04T22:35:12.631000Z)
+  - Stafford reportedly felt better on Friday. He struggled in Thursday's loss against the Chiefs and looked to be banged up. He should be good to go heading into Week 14 against the 49ers, but he will still need to be monitored in practice. 
+  - Source: https://www.fantasypros.com/nfl/news/624508/matthew-stafford-did-not-have-tests-on-throwing-arm.php
+- **NEW — Tank Dell** — Tank Dell - Late addition to injury report (2026-12-04T22:28:12Z)
+  - Dell wasn't listed at all Wednesday or Thursday, and it's unclear if he's in serious danger of missing the game. Fellow Texans wideout Kayshon Boutte (hamstring) has been ruled out, while Marvin Harrison (hamstring) is listed as questionable after upgrading to full practice participation Friday.
+- **NEW — Kayshon Boutte** — Kayshon Boutte - Won't play Sunday (2026-12-04T22:28:12Z)
+  - Boutte is thus slated to miss his second straight game and will target a potential return to action Dec. 13 against the Commanders. As for Sunday's contest, fellow WRs Nico Collins and Xavier Hutchinson will be available to face Pittsburgh, while Marvin Harrison (hamstring) and Tank Dell (shoulder) head into the weekend listed as questionable.
+- **NEW — David Montgomery** — David Montgomery - Cleared for Sunday night (2026-12-04T22:25:11Z)
+  - After opening the week with limited sessions Wednesday and Thursday, Montgomery upgraded to full participation Friday and appears set to handle his usual role in Houston's backfield. The Texans have been heavily reliant on their passing game this season, but they may try to run the ball more Sunday night if forecasts for bad weather hold up. Pittsburgh's defense leads the league with just 83.0 rushing yards allowed per game.
+- **NEW — Devin Singletary** — Devin Singletary - Headed for big workload (2026-12-04T22:22:01Z)
+  - Singletary famously flopped in a similar opportunity earlier this season, taking 23 touches for 39 yards and no touchdown in a 19-11 win over the Eagles on Nov. 8. He played 93 percent of snaps in that game, but he's logged just 11 touches in three subsequent contests. Greg Desrosiers and Phil Mafah are New York's other healthy options in the backfield for Sunday's matchup with San Francisco.
+- **NEW — Mac Jones** — Mac Jones (ankle) listed questionable for Week 13 (2026-12-04T22:20:12.953000Z)
+  - Brock Purdy is off the injury report and will return to his starting role. 
+  - Source: https://www.fantasypros.com/nfl/news/624501/mac-jones-ankle-listed-questionable-week-13.php
+- **NEW — Deebo Samuel Sr.** — Deebo Samuel Sr. (shoulder) ruled out for Week 13 (2026-12-04T22:20:12.939000Z)
+  - Samuel will miss at least one game after he injured his shoulder last week. 
+  - Source: https://www.fantasypros.com/nfl/news/624502/deebo-samuel-sr-shoulder-ruled-out-week-13.php
+- **NEW — Saquon Barkley** — Saquon Barkley (neck) off injury report for Week 13 (2026-12-04T22:20:12.921000Z)
+  - Barkley should be an RB2 play for fantasy managers in a favorable matchup. 
+  - Source: https://www.fantasypros.com/nfl/news/624503/saquon-barkley-neck-off-injury-report-week-13.php
+- **NEW — Tank Bigsby** — Tank Bigsby (core) listed doubtful for Week 13 (2026-12-04T22:20:12.890000Z)
+  - Bigsby is on track to remain sidelined at least one more week. 
+  - Source: https://www.fantasypros.com/nfl/news/624505/tank-bigsby-core-listed-doubtful-week-13.php
+- **NEW — Jeremiyah Love** — Jeremiyah Love (ankle) ruled out for Week 13 (2026-12-04T22:15:12.380000Z)
+  - Love had his practice window opened this week. He will have a chance to return in Week 15 following the Cardinals bye. 
+  - Source: https://www.fantasypros.com/nfl/news/624497/jeremiyah-love-ankle-ruled-out-week-13.php
+- **NEW — Zonovan Knight** — Bam Knight (back) ruled out for Week 13 (2026-12-04T22:15:12.370000Z)
+  - Knight will be sidelined as expected. Tyler Allgeier will be an RB2 play as the lead back in the Cardinals backfield. 
+  - Source: https://www.fantasypros.com/nfl/news/624498/bam-knight-back-ruled-out-week-13.php
+- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy - Officially doubtful for Week 13 (2026-12-04T22:13:47Z)
+  - Giants coach John Harbaugh already said earlier Friday that Tracy won't be activated from injured reserve this week. With Cam Skattebo (calf) ruled out, Devin Singletary is positioned for a sizable workload.
+- **NEW — Romeo Doubs** — Romeo Doubs - Questionable following full practice Friday (2026-12-04T22:12:50Z)
+  - Doubs -- who was designated to return from IR on Nov. 25 -- didn't play in Week 12, despite having previously logged three straight limited practices. The wideout was then limited again Wednesday and Thursday, but his full participation Friday is a good sign heading into the weekend. Lazar points out that coach Mike Vrabel noted earlier this week that Doubs (who will need to be officially activated by Saturday afternoon in order to play Sunday) was starting to come on before hurting his shoulder. The offseason free-agent signee recorded six catches for 58 yards and two touchdowns when the Patriots beat the Bills in Week 4, and overall was averaging 18.6 yards per catch through five-plus games.
+- **NEW — Ollie Gordon II** — Ollie Gordon II (ankle) off injury report for Week 13 (2026-12-04T22:10:12.843000Z)
+  - Gordon will remain an RB2 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624494/ollie-gordon-ii-ankle-off-injury-report-week-13.php
+- **NEW — Greg Dulcich** — Greg Dulcich (knee) off injury report for Week 13 (2026-12-04T22:10:12.824000Z)
+  - Dulcich will remain a TE2 play for fantasy managers. He could be a deep streamer with Malik Washington sidelined for Miami. 
+  - Source: https://www.fantasypros.com/nfl/news/624495/greg-dulcich-knee-off-injury-report-week-13.php
+- **NEW — Treylon Burks** — Treylon Burks - Cleared for Week 13 action (2026-12-04T22:08:51Z)
+  - With Antonio Williams (knee) sidelined for at least one game and likely longer, Burks has a nice opportunity to take on more playing time alongside Stefon Diggs at wide receiver. Van Jefferson and Dyami Brown (questionable - calf) are also candidates for expanded roles.
+- **NEW — Greg Dulcich** — Greg Dulcich - Good to go (2026-12-04T22:07:11Z)
+  - Dulcich upgraded to full practice participation Friday after being limited the previous two days. He'll suit up against his former team, catching passes from QB Kyle McCord in an offense that just lost WR Malik Washington to a season-ending knee injury.
+- **NEW — Tank Bigsby** — Tank Bigsby - Doubtful for Week 13 (2026-12-04T22:05:43Z)
+  - Bigsby figures to remain on injured reserve for at least one more week, but an upgrade to full practice participation Friday suggests he's not far off. Meanwhile, Saquon Barkley (neck) and Will Shipley (foot) both have been cleared to play this week.
+- **NEW — David Montgomery** — David Montgomery (foot) off injury report for Week 13 (2026-12-04T22:05:12.294000Z)
+  - Montgomery will remain a touchdown dependent RB2/flex play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624489/david-montgomery-foot-off-injury-report-week-13.php
+- **NEW — Kayshon Boutte** — Kayshon Boutte (hip) ruled out for Week 13 (2026-12-04T22:05:12.267000Z)
+  - Boutte did not practice all week. He remains off the fantasy radar when he is healthy. 
+  - Source: https://www.fantasypros.com/nfl/news/624491/kayshon-boutte-hip-ruled-out-week-13.php
+- **NEW — Tank Dell** — Tank Dell (shoulder) listed questionable for Week 13 (2026-12-04T22:05:12.249000Z)
+  - Dell was a late addition to the injury report with a shoulder issue. He is a risky flex/WR4 play when he is healthy. 
+  - Source: https://www.fantasypros.com/nfl/news/624492/tank-dell-shoulder-listed-questionable-week-13.php
+- **NEW — Chris Rodriguez Jr.** — Chris Rodriguez - Set for lead role again (2026-12-04T22:01:37Z)
+  - With Tuten out last week, Rodriguez cashed in a trio of goal-line touchdowns in a 37-20 win over the Titans. He ended up taking just 12 carries overall, with Ameer Abdullah toting the rock eight times. While Rodriguez remains a strong favorite to start, the Jaguars also figure to mix in Abdullah and LeQuint Allen.
+- **NEW — RJ Harvey** — RJ Harvey (knee) listed questionable for Week 13 (2026-12-04T22:00:12.489000Z)
+  - Harvey had his practice window opened this week. He was able to practice in full all week and should be activated by Sunday. 
+  - Source: https://www.fantasypros.com/nfl/news/624487/rj-harvey-knee-listed-questionable-week-13.php
+- **NEW — Marvin Harrison Jr.** — Marvin Harrison Jr. (hamstring) listed questionable for Week 13 (2026-12-04T22:00:12.474000Z)
+  - Harrison returned to a full practice on Friday. He should be on the favorable side of questionable heading into Sunday. 
+  - Source: https://www.fantasypros.com/nfl/news/624488/marvin-harrison-jr-hamstring-listed-questionable-week-13.php
+- **NEW — Mac Jones** — Mac Jones - Won't start, questionable (2026-12-04T21:58:58Z)
+  - Brock Purdy is cleared to return from a one-game absence due to an ankle injury, so Jones will merely be the backup QB if he avoids the inactive list this Sunday.
+- **NEW — Noah Fant** — Noah Fant - Good to go (2026-12-04T21:57:16Z)
+  - Fant avoids an injury designation, but any fantasy interest essentially dies with Johnson returning from a one-game absence.
+- **NEW — RJ Harvey** — RJ Harvey - Practices fully again, questionable for Sunday (2026-12-04T21:55:48Z)
+  - Harvey, who last saw game action in Week 7 versus Arizona, was designated to return from IR on Wednesday, and since then the running back was able to practice fully Wednesday through Friday. In order to face Miami on Sunday, the Broncos will need to officially activate Harvey ahead of Saturday's deadline to do so, and in the event that occurs, his 'questionable' designation could be removed. If he returns for Week 13 action, Harvey should immediately step back into a notable complementary role alongside lead back Jonah Coleman, with fellow RB J.K. Dobbins having been waived by Denver on Wednesday.
+- **NEW — Mack Hollins** — Mack Hollins - Avoids injury tag (2026-12-04T21:53:38Z)
+  - Hollins was a limited practice participant earlier in the week, after limping off the field during the fourth quarter of last Sunday's blowout win at Los Angeles. He and DeMario Douglas are the safest bets for snaps and targets at wide receiver, though Romeo Doubs (questionable - shoulder) has a chance to get back in action this week.
+- **NEW — Austin Ekeler** — Austin Ekeler - Set to play Sunday (2026-12-04T21:51:43Z)
+  - Ekeler followed up Wednesday's limited practice due to knee and ankle injuries with no activity Thursday, but a return to full Friday has him in the clear for Week 13 action. Despite Jacory Croskey-Merritt being back from IR the last two games, Ekeler has remained a regular out of Washington's backfield, turning 13 carries into 71 yards and gathering in four of seven targets for 12 yards during that span.
+- **NEW — DeVonta Smith** — DeVonta Smith (glute/elbow) listed questionable for Week 13 (2026-12-04T21:50:12.336000Z)
+  - Smith was limited in practice on Thursday and Friday. He should be on the favorable side of questionable heading into the weekend. 
+  - Source: https://www.fantasypros.com/nfl/news/624486/devonta-smith-gluteelbow-listed-questionable-week-13.php
+- **NEW — Tre' Harris** — Tre' Harris - Questionable for Sunday (2026-12-04T21:50:12Z)
+  - Starting quarterback Justin Herbert (concussion) is also listed as questionable, so the outlook for Harris hinges on two injuries ahead of Sunday's 1:00 p.m. ET kickoff.
+- **NEW — Keaton Mitchell** — Keaton Mitchell - Cleared to play (2026-12-04T21:47:36Z)
+  - Mitchell will return after missing one game, rejoining a backfield that's without Kimani Vidal (knee) for at least one week. Omarion Hampton is locked in as the lead runner, but he's typically ceded a lot of the passing-down snaps even when he dominates rushing work.
+- **NEW — Matthew Stafford** — Matthew Stafford - Avoids shoulder testing (2026-12-04T21:45:10Z)
+  - This is a more encouraging update after head coach Sean McVay said Thursday that Stafford would likely get imaging done Friday. It sounds like Stafford expects to play in Week 14 against the 49ers.
+- **NEW — Jake Ferguson** — Jake Ferguson - Another DNP on Friday (2026-12-04T21:44:22Z)
+  - Ferguson has yet to practice since suffering knee and ankle injuries during a Week 9 win at Indianapolis, but he has been able to get some work on the side going back to last Monday, Nov. 23's walkthrough. Saturday's practice report will determine if he has a chance to suit up Monday in Seattle, but Brevyn Spann-Ford and Luke Schoonmaker stand to benefit again in terms of snaps and targets if Ferguson is ruled out Saturday.
+- **NEW — Josh Jacobs** — Josh Jacobs (finger) officially questionable for Sunday (2026-12-04T21:40:12.639000Z)
+  - Jacobs has been out for several weeks while recovering from a finger injury, but he is progressing well and will have a chance to make his return to the lineup on Sunday. Fantasy managers should keep close tabs on all updates about his health leading up to game time, as he will have a favorable matchup against the Saints if he's able to play and see his usual workload in that matchup.
+  - Source: https://www.fantasypros.com/nfl/news/624479/josh-jacobs-finger-officially-questionable-sunday.php
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten (ankle/foot) ruled out for Week 13 (2026-12-04T21:40:12.621000Z)
+  - Tuten will remain sidelined as had been expected. Chris Rodriguez and Ameer Abdullah will continue to lead the Jaguars backfield. 
+  - Source: https://www.fantasypros.com/nfl/news/624480/bhayshul-tuten-anklefoot-ruled-out-week-13.php
+- **NEW — Parker Washington** — Parker Washington (shoulder) ruled out for Week 13 (2026-12-04T21:40:12.589000Z)
+  - Washington will remain sidelined as had been expected. Jakobi Meyers and Josh Cameron will continue to see more opportunity in the passing game for Jacksonville. 
+  - Source: https://www.fantasypros.com/nfl/news/624482/parker-washington-shoulder-ruled-out-week-13.php
+- **NEW — Brenton Strange** — Brenton Strange (concussion) ruled out for Week 13 (2026-12-04T21:40:12.561000Z)
+  - Strange remains in concussion protocol. Nate Boerkircher should see some more snaps at tight end for Jacksonville. 
+  - Source: https://www.fantasypros.com/nfl/news/624484/brenton-strange-concussion-ruled-out-week-13.php
+- **NEW — Jerry Jeudy** — Jerry Jeudy - Cleared to play (2026-12-04T21:37:21Z)
+  - Jeudy and KC Concepcion (hamstring) have been cleared to play after logging limited practices throughout the week. Boston and TE Harold Fannin (concussion) enter the weekend listed as questionable, with Boston looking less than 50/50 to play after three straight missed practices. It's a good spot for Jeudy to pick up extra target share, but Cleveland's passing game may struggle with Shedeur Sanders making his first start of the season on what's forecasted to be a rainy and windy afternoon.
+- **NEW — Dallas Goedert** — Dallas Goedert - Ruled out for Week 13 (2026-12-04T21:37:15Z)
+  - Goedert exited in the first quarter of last Thursday's victory in Dallas due to a right shoulder injury and wasn't able to return. Ian Rapoport of NFL Network reported Wednesday that Goedert is considered week-to-week and wasn't likely to play in Week 13, that latter of which has been confirmed. In Goedert's absence, Johnny Mundt, Zach Ertz, Eli Stowers and Grant Calcaterra will be the tight ends available to the Eagles offense Sunday.
+- **NEW — Jakobi Meyers** — Jakobi Meyers - Cleared to play Sunday (2026-12-04T21:36:23Z)
+  - Though Meyers was listed as limited at practice Wednesday and Thursday, the status of a trio of fellow key skill players -- WR Parker Washington (shoulder), TE Brenton Strange (concussion) and RB Bhayshul Tuten (ankle/foot) -- was more of a question mark as the team's final injury report approached. Now that all three have been ruled out versus Chicago, Meyers -- who has totaled 10 catches on 18 targets for 145 yards over his last two contests -- should remain a focal part of Jacksonville's Week 13 offensive game plan.
+- **NEW — Matthew Golden** — Matthew Golden - Status in question for Sunday (2026-12-04T21:30:52Z)
+  - Golden was listed as limited on all three of Green Bay's Week 13 injury reports due to an ankle issue, and he, along with fellow WR Christian Watson (concussion/rib), have a chance to play Sunday. Considering Watson didn't get back to a full practice this week, he still has some work to do to gain clearance from the protocol for head injuries. If that doesn't come to pass for Watson and Golden is available, the latter will serve as the unquestioned top pass-catching option for QB Jordan Love.
+- **NEW — Cam Skattebo** — Cam Skattebo (calf) ruled out for Week 13 (2026-12-04T21:30:12.709000Z)
+  - Skattebo was unable to practice all week. Devin Singletary will be an RB2 play as the lead back for the Giants. 
+  - Source: https://www.fantasypros.com/nfl/news/624474/cam-skattebo-calf-ruled-out-week-13.php
+- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy Jr. (hamstring) officially doubtful for Week 13 (2026-12-04T21:30:12.685000Z)
+  - Tracy will likely have to wait at least one more week to be activated from injured reserve. With Cam Skattebo ruled out, Devin Singletary is in line to lead the Giants backfield. 
+  - Source: https://www.fantasypros.com/nfl/news/624476/tyrone-tracy-jr-hamstring-officially-doubtful-week-13.php
+- **NEW — Darren Waller** — Darren Waller (knee) off injury report for Week 13 (2026-12-04T21:30:12.459000Z)
+  - Waller will remain a TE2 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624463/darren-waller-knee-off-injury-report-week-13.php
+- **NEW — Christian Watson** — Christian Watson (concussion) questionable to play Sunday (2026-12-04T21:30:12.448000Z)
+  - Watson still hasn't fully cleared the NFL's concussion protocols and is uncertain to play on Sunday. Matthew Golden (ankle) and Josh Jacobs (finger) are both questionable to play as well, so until we know more about the statuses of these key players, it's hard to say what Green Bay's offense will look like against the Saints this week.
+  - Source: https://www.fantasypros.com/nfl/news/624464/christian-watson-concussion-questionable-to-play-sunday.php
+- **NEW — Matthew Golden** — Matthew Golden (ankle) questionable for Sunday (2026-12-04T21:30:12.406000Z)
+  - Golden is currently listed questionable to play for Sunday's game. He's managing an ankle injury right now, and though it's not considered a serious issue, it still could cause him to miss a game or two. Christian Watson (concussion) and Tucker Kraft will both see more work if that's the case.
+  - Source: https://www.fantasypros.com/nfl/news/624467/matthew-golden-ankle-questionable-sunday.php
+- **NEW — Tre' Harris** — Tre' Harris (back) listed questionable for Week 13 (2026-12-04T21:30:12.380000Z)
+  - Harris should be on the favorable side of questionable heading into the weekend. 
+  - Source: https://www.fantasypros.com/nfl/news/624469/tre-harris-back-listed-questionable-week-13.php
+- **NEW — Malik Nabers** — Malik Nabers (heel) listed questionable for Week 13 (2026-12-04T21:30:12.332000Z)
+  - Nabers was unable to practice all week. While he hasn't been ruled out yet, he should be on the less favorable side of questionable heading into Sunday. 
+  - Source: https://www.fantasypros.com/nfl/news/624473/malik-nabers-heel-listed-questionable-week-13.php
+- **NEW — Malik Nabers** — Malik Nabers - Questionable for Week 13 (2026-12-04T21:25:42Z)
+  - Despite not practicing in any capacity during Week 13 prep due to a heel injury, Nabers has been given a chance to play this weekend. His status will be confirmed, one way or another, about 90 minutes before Sunday's 1:00 p.m. ET kickoff. Since the Giants' Week 8 bye, Nabers has accrued a 21-219-1 line on 33 targets over the last four outings.
+- **NEW — Josh Jacobs** — Josh Jacobs - Listed as questionable (2026-12-04T21:24:28Z)
+  - A limited practice participant all week, Jacobs told reporters Thursday that he felt confident in his ability to grip a football. There is risk of reduced playing time, especially in passing situations, if he does end up active for Sunday. It isn't yet clear if the Packers will make a decision soon or take Jacobs down to a game-time decision ahead of the 1:00 p.m. ET kickoff.
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten - Ruled out for Sunday's game (2026-12-04T21:23:18Z)
+  - With Tuten -- who didn't practice this week -- out for a second straight contest, Chris Rodriguez, Ameer Abdullah and LeQuint Allen are in line to handle the Jaguars' backfield work Sunday. That replicates the arrangement that existed in the Jaguars' Week 12 win over the Titans, when Rodriguez handled 12 carries for 38 yards and scored three TDs, while Ameer Abdullah rushed eight times and led the team with 43 rushing yards, and LeQuint Allen handled a total of three touches on offense. Tuten's next opportunity to see game action will arrive Monday, Dec. 14, against the Steelers.
+- **NEW — Christian Watson** — Christian Watson - Listed as questionable (2026-12-04T21:21:53Z)
+  - Watson was a limited practice participant Wednesday through Friday, after entering concussion protocol the previous Wednesday during a loss to the Rams. A mini-bye improved his odds to avoid missed time, but that's still uncertain heading into the weekend.
+- **NEW — Cam Skattebo** — Cam Skattebo - Won't play Sunday (2026-12-04T21:21:37Z)
+  - Skattebo emerged from a Week 12 win at Indianapolis with a right calf injury that didn't allow him to practice Wednesday through Friday. He thus will miss his second contest of the campaign, yielding the backfield to Devin Singletary this Sunday. Skattebo's next chance to suit up is Sunday, Dec. 13, in Seattle.
+- **NEW — Dalton Kincaid** — Dalton Kincaid (thumb/ankle) off injury report for Week 13 (2026-12-04T21:20:13.292000Z)
+  - Kincaid will be good to go. He is closer to a touchdown dependent TE2 based on his recent snap share/overall involvement. 
+  - Source: https://www.fantasypros.com/nfl/news/624460/dalton-kincaid-thumbankle-off-injury-report-week-13.php
+- **NEW — Keaton Mitchell** — Keaton Mitchell (knee) off injury report for Week 13 (2026-12-04T21:20:13.278000Z)
+  - Mitchell will figure to be the primary backup behind Omarion Hampton in the Chargers backfield. 
+  - Source: https://www.fantasypros.com/nfl/news/624461/keaton-mitchell-knee-off-injury-report-week-13.php
+- **NEW — Brenton Strange** — Brenton Strange - Ruled out for Week 13 (2026-12-04T21:19:37Z)
+  - Strange missed practice all week, leaving rookie Nate Boerkircher as Jacksonville's top tight end for Sunday.
+- **NEW — DeVonta Smith** — DeVonta Smith - Questionable for Sunday (2026-12-04T21:15:33Z)
+  - Smith landed hard on his tailbone during the fourth quarter of a Thanksgiving day win in Dallas and labored through the rest of that contest. He then was seen with a significant limp in the locker room afterward, and this week he followed a DNP/LP/LP practice regimen before getting tagged with a designation for Sunday. Smith told Brooks Kubena of The Athletic on Friday that he felt "miserable" the day after that game but is "on track" to play this weekend, which will be clarified about 90 minutes before a 4:05 p.m. ET kickoff.
+- **NEW — Parker Washington** — Parker Washington - Ruled out for Week 13 (2026-12-04T21:15:22Z)
+  - With Washington set to miss a second straight game, the Jaguars will lean on Jakobi Meyers, Josh Cameron and Brian Thomas at wide receiver. Washington still hasn't practiced since his shoulder injury was first announced last week.
+- **NEW — KC Concepcion Jr.** — KC Concepcion Jr. (hamstring) off injury report for Week 13 (2026-12-04T21:15:12.340000Z)
+  - Concepcion should be a WR3 play for fantasy managers with Denzel Boston likely to remain sidelined. 
+  - Source: https://www.fantasypros.com/nfl/news/624457/kc-concepcion-jr-hamstring-off-injury-report-week-13.php
+- **NEW — Jerry Jeudy** — Jerry Jeudy (hip) off injury report for Week 13 (2026-12-04T21:15:12.326000Z)
+  - Jeudy will be good to go for the Browns. He will be a WR4 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624458/jerry-jeudy-hip-off-injury-report-week-13.php
+- **NEW — Marvin Harrison Jr.** — Marvin Harrison - Questionable for Sunday night's game (2026-12-04T21:12:20Z)
+  - After missing practice Thursday, Harrison -- who was limited Wednesday -- was deemed a full participant in Friday's session, despite a previous report suggesting otherwise. In any case, the wideout's ability to work fully Friday bodes well for his chances of being available for Houston's 8:20 pm ET kickoff Sunday. In his last outing, Harrison recorded a 4/63/1 receiving line on four targets in a 26-23 overtime win over the Ravens in Week 12, which marked his most productive game with the Texans since arriving in a trade with the Cardinals.
+- **NEW — Deebo Samuel Sr.** — Deebo Samuel - Ruled out for Sunday's game (2026-12-04T21:12:16Z)
+  - Samuel didn't practice all week after exiting last week's game in the fourth quarter. Keenan Allen should benefit from added snaps and targets, especially if Mike Evans (questionable - Achilles) doesn't end up playing or handles limited snaps.
+- **NEW — Carnell Tate** — Carnell Tate (shoulder/neck) listed questionable for Week 13 (2026-12-04T21:10:12.566000Z)
+  - Tate was able to practice fully on Friday. He should be on the favorable side of questionable heading into the weekend. 
+  - Source: https://www.fantasypros.com/nfl/news/624450/carnell-tate-shoulderneck-listed-questionable-week-13.php
+- **NEW — Mike Evans** — Mike Evans (Achilles) listed questionable for Week 13 (2026-12-04T21:10:12.549000Z)
+  - Evans returned to practice on Friday. He will need to be monitored closer to kickoff on Sunday. 
+  - Source: https://www.fantasypros.com/nfl/news/624451/mike-evans-achilles-listed-questionable-week-13.php
+- **NEW — Brock Purdy** — Brock Purdy (ankle) off injury report for Week 13 (2026-12-04T21:10:12.530000Z)
+  - Purdy is set to return for the 49ers after missing just one game. He will be a QB1 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624452/brock-purdy-ankle-off-injury-report-week-13.php
+- **NEW — Isiah Pacheco** — Isiah Pacheco (back) listed questionable for Week 13 (2026-12-04T21:10:12.513000Z)
+  - Pacheco had his practice window opened this week. He'll remain off the fantasy radar if he is activated from injured reserve. 
+  - Source: https://www.fantasypros.com/nfl/news/624453/isiah-pacheco-back-listed-questionable-week-13.php
+- **NEW — Saquon Barkley** — Saquon Barkley - No designation for Week 13 (2026-12-04T21:08:19Z)
+  - Barkley suffered his second stinger of the season during a win at Dallas on Thanksgiving, but after logging back-to-back limited sessions to begin this week, he capped it with a full practice and thus is good to go for Sunday. Having said that, he relayed to Brooks Kubena of The Athletic on Friday that he's "continuing to play through injury" and won't be "100 percent" the rest of 2026, which could mean he yields more work to backup Will Shipley moving forward.
+- **NEW — Carnell Tate** — Carnell Tate - Listed as questionable Sunday after full practice (2026-12-04T21:03:11Z)
+  - After logging back-to-back limited practices Wednesday and Thursday, Tate's upgrade to all activity Friday bodes well for his Week 13 status, as he manages a pair of injuries. Assuming he's active for Sunday's 1:00 p.m. ET contest. Tate caught eight of his nine targets for 141 yards in a Week 12 loss to the Jaguars, and he's in line to remain a focal point in a Titans passing game that will be without Chimere Dike (shoulder), who will miss the rest of the season. That leaves Elic Ayomanor, Calvin Ridley and Xavier Restrepo to handle the bulk of the WR snaps/targets that don't go to Tate, who has compiled a 44-612-2 receiving line through nine contests to date.
+- **NEW — Zachariah Branch** — Zachariah Branch - Deemed questionable (2026-12-04T21:01:16Z)
+  - The Falcons listed Branch as a full practice participant Wednesday before downgrading him to 'limited' Thursday and Friday. He appears truly questionable ahead of a 1:00 p.m. ET kickoff, whereas fellow Falcons wideout Jahan Dotson (hamstring) has already been ruled out. Branch, Olamide Zaccheaus and Chris Blair are the top candidates for WR snaps alongside No. 1 Drake London.
+- **NEW — Mike Evans** — Mike Evans - Listed as questionable for Sunday (2026-12-04T20:59:21Z)
+  - Evans returned to practice Friday after missing the previous two sessions. He enters the weekend listed as questionable ahead of a 1:00 p.m. ET kickoff Sunday, while fellow wideout Deebo Samuel (shoulder) has been ruled out. With Brock Purdy cleared to return from an ankle injury, Evans will be in a good spot to produce if he ends up playing.
+- **NEW — Brock Purdy** — Brock Purdy - Starting Sunday (2026-12-04T20:55:10Z)
+  - After missing a Week 12 win against the Seahawks due to a mid-ankle sprain, Purdy is back in action one week later. He again will be working with a receiving corps that's less than 100 percent, as Deebo Samuel (shoulder) has been ruled out, but top option Mike Evans (Achilles) has a chance to play for a third straight contest.
+- **NEW — Juwan Johnson** — Juwan Johnson (hamstring/wrist) cleared to play Sunday (2026-12-04T20:50:12.339000Z)
+  - Johnson missed last week's game while recovering from this pair of injuries, but he seems to be close to full health once again and has been cleared to play in Sunday's matchup against the Packers. Fantasy managers shouldn't expect much out of him this week, however, especially with Spencer Rattler at the helm for the Saints right now.
+  - Source: https://www.fantasypros.com/nfl/news/624443/juwan-johnson-hamstringwrist-cleared-to-play-sunday.php
+- **NEW — Noah Fant** — Noah Fant (calf) set to play Sunday (2026-12-04T20:50:12.322000Z)
+  - Fant was upgraded to a full participant at practice on Friday and carries no injury designation heading into the weekend. His calf injury shouldn't bother him much on Sunday, but fantasy managers still shouldn't expect a lot out of him in a matchup against the Packers.
+  - Source: https://www.fantasypros.com/nfl/news/624444/noah-fant-calf-set-to-play-sunday.php
+- **NEW — Michael Pittman Jr.** — Michael Pittman - Questionable following full practice (2026-12-04T20:49:11Z)
+  - The same applies to TE Pat Freiermuth (illness), but the duo's full participation in Friday's session suggests that the two players will be available for Sunday's 8:20 pm ET kickoff. For his part, Pittman relayed via  Chris Adamski of TribLive.com that he "feels great" and that hasn't sustained an aggravation of the foot injury he previously dealt with. Moreover, Pittman declared himself good to go for Sunday's contest, per Adamski, but given the wideout's official 'questionable' designation, fantasy managers will still want to make sure he's active versus Houston, just to be safe.
+- **NEW — Isiah Pacheco** — Isiah Pacheco - Questionable for Week 13 (2026-12-04T20:48:46Z)
+  - Pacheco missed the entire preseason due to an MCL sprain, and a back injury that popped up before Week 1 forced him to injured reserve, which so far has delayed his Lions debut. He practiced fully Wednesday through Friday and now has a chance to return to action Sunday, but the team must activate him by Saturday afternoon for him to get one step closer to that end.
+- **NEW — Jahan Dotson** — Jahan Dotson - Ruled out again (2026-12-04T20:44:18Z)
+  - With Dotson out for a second straight week and Zachariah Branch (hamstring) listed as questionable, the Falcons may need Olamide Zaccheaus, Chris Blair and/or Beaux Collins to take on expanded roles. None is likely to see many targets in an offense dominated by RB Bijan Robinson and WR Drake London. It's also not clear QB Michael Penix (back) will play, as he was an end-of-week addition to the injury report, sitting out Friday's practice.
+- **NEW — Jaylen Warren** — Jaylen Warren (personal) good to go for Sunday (2026-12-04T20:40:12.060000Z)
+  - Warren missed Thursday's practice while tending to a personal issue of some kind, but it will not be an issue for him heading into the weekend and he is fully good to go ahead of Sunday night's game. He should see a full workload and will be looking to get back on track after struggling with efficiency over the past few weeks.
+  - Source: https://www.fantasypros.com/nfl/news/624439/jaylen-warren-personal-good-to-go-sunday.php
+- **NEW — Michael Pittman Jr.** — Michael Pittman Jr. (foot) officially questionable for Sunday (2026-12-04T20:40:12.042000Z)
+  - The Steelers may be without their veteran wideout on Sunday, as Pittman is officially questionable to play thanks to a foot injury that he's managing. Germie Bernard will see more work if he's ruled out ahead of game time.
+  - Source: https://www.fantasypros.com/nfl/news/624440/michael-pittman-jr-foot-officially-questionable-sunday.php
+- **NEW — DK Metcalf** — DK Metcalf (groin) off injury report for Sunday (2026-12-04T20:40:12.028000Z)
+  - Metcalf was managing a groin issue earlier in the week, but he's over it now and it won't affect his availability for Week 13. He will continue to be an unreliable week-to-week fantasy option for the foreseeable future.
+  - Source: https://www.fantasypros.com/nfl/news/624441/dk-metcalf-groin-off-injury-report-sunday.php
+- **NEW — Pat Freiermuth** — Pat Freiermuth (illness) questionable to play Sunday (2026-12-04T20:40:12.011000Z)
+  - The veteran tight end is still recovering from an illness right now and is uncertain to play on Sunday night as a result. If he's ruled out ahead of kickoff, fantasy managers should expect Darnell Washington to see more work in the passing game as a result of his absence.
+  - Source: https://www.fantasypros.com/nfl/news/624442/pat-freiermuth-illness-questionable-to-play-sunday.php
+- **NEW — Tyler Allgeier** — Tyler Allgeier - Primed for workhorse role? (2026-12-04T20:39:27Z)
+  - With Bam Knight (back) and Jeremiyah Love (ankle) officially ruled out, the Cardinals have only Allgeier, Evan Hull and Jerome Ford for their Week 13 backfield. Allgeier played 91 percent of snaps post-halftime in last week's 27-17 loss to Washington, rarely leaving the field after Knight's exit late in the second quarter. Allgeier finished with 22 touches for 96 yards and a touchdown, while Hull took just two carries for three yards on three snaps.
+- **NEW — Pat Freiermuth** — Pat Freiermuth - Deemed questionable after full practice (2026-12-04T20:39:02Z)
+  - Freiermuth was one of four key skill-position players the Steelers added to their injury report Thursday, and of that group, Freiermuth and WR Michael Pittman (foot, 'FP' on Friday) carry Week 13 designations. Given that Freiermuth upgraded from a 'DNP' on Thursday to full participation to close out the practice week, it would be a surprise if the tight end didn't suit up for Sunday's 8:20 pm ET kickoff. However, unless his status is upgraded before then, Freiermuth's availability remains worth verifying.
+- **NEW — Jalen McMillan** — Jalen McMillan - Questionable, still on IR (2026-12-04T20:38:03Z)
+  - McMillan suffered a PCL sprain in his left knee during a Week 3 loss to the Vikings and has been on injured reserve in the meantime. He practiced in full during the entirety of Week 13 prep and thus has a chance to return this weekend, but first the Buccaneers will need to activate him by Saturday afternoon for him to clear that last hurdle.
+- **NEW — Elic Ayomanor** — Elic Ayomanor - Taking on larger role again (2026-12-04T20:33:44Z)
+  - With Dike out for the rest of the season, Ayomanor and Calvin Ridley are the favorites for playing time alongside No. 1 receiver Carnell Tate (shoulder). Xavier Restrepo may also have a role, but Ayomanor figures to run a lot of routes if he stays healthy over the final month of the season.
+- **NEW — Joe Burrow** — Joe Burrow (ankle) officially questionable for Sunday (2026-12-04T20:20:12.119000Z)
+  - Burrow is officially left with a questionable tag heading into the weekend. It was previously reported that he is expected to play on Sunday, so it seems more likely than not that he will be able to play through his ankle issue against the Browns this week. In the off-chance that he's ruled out, Joe Flacco would get the start in his absence, which wouldn't necessarily be a significant step back for the fantasy outlook of Tee Higgins (hamstring) and Ja'Marr Chase in Week 13.
+  - Source: https://www.fantasypros.com/nfl/news/624434/joe-burrow-ankle-officially-questionable-sunday.php
+- **NEW — Tee Higgins** — Tee Higgins (hamstring) questionable to play Sunday (2026-12-04T20:20:12.099000Z)
+  - Higgins has been dealing with a hamstring injury for a little while and will be questionable to play in Sunday's game as a result. QB Joe Burrow (ankle) is also uncertain to play right now, so there are several significant variables for Cincinnati's offense heading into the weekend. 
+  - Source: https://www.fantasypros.com/nfl/news/624435/tee-higgins-hamstring-questionable-to-play-sunday.php
+- **NEW — KC Concepcion Jr.** — KC Concepcion - Cleared to play Sunday (2026-12-04T20:19:45Z)
+  - Though Concepcion was listed as limited at practice Wednesday through Friday, he, along with fellow WR Jerry Jeudy -- who was also limited all week -- doesn't carry a Week 13 designation. The same can't be said for Denzel Boston (quadriceps), who is listed as questionable after logging three straight 'DNPs.' Concepcion has logged eight targets in each of his last two games, and with Boston potentially out this weekend, the 2026 first-rounder figures to be busy Sunday while facing a Cincinnati defense that is allowing an average of 222.7 passing yards per game.
+- **NEW — Juwan Johnson** — Juwan Johnson - Will return in Week 13 (2026-12-04T20:19:35Z)
+  - After being inactive this past Sunday at Cincinnati due to hamstring and wrist injuries, Johnson kicked off Week 13 prep with back-to-back limited practices before Friday's full session, clearing the tight end to return. With No. 1 QB Tyler Shough (right shoulder) out for the foreseeable future, Johnson will be on the receiving end of passes from Spencer Rattler this Sunday and beyond that point.
+- **NEW — DK Metcalf** — DK Metcalf - Cleared for Sunday (2026-12-04T20:14:44Z)
+  - Metcalf returned to full practice participation Friday after being limited Thursday. He should be fine for his usual role in QB Mason Rudolph's first start of the season Sunday night.
+- **NEW — James Cook III** — James Cook III (illness) off injury report for Week 13 (2026-12-04T20:10:11.856000Z)
+  - Cook will remain an RB1 play for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624431/james-cook-iii-illness-off-injury-report-week-13.php
+- **NEW — Mack Hollins** — Mack Hollins (ankle) off injury report for Week 13 (2026-12-04T20:10:11.843000Z)
+  - Hollins will be good to go for the Patriots. He will be a WR3/WR4 for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624432/mack-hollins-ankle-off-injury-report-week-13.php
+- **NEW — Jalen McMillan** — Jalen McMillan (knee) listed questionable for Week 13 (2026-12-04T20:10:11.827000Z)
+  - McMillan will need to be monitored closer to kickoff on Sunday. 
+  - Source: https://www.fantasypros.com/nfl/news/624433/jalen-mcmillan-knee-listed-questionable-week-13.php
