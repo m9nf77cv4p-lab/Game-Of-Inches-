@@ -3,14 +3,14 @@
 - Season: **2026**
 - Status: **in_season**
 - Teams: **12**
-- Traded-pick records: **59**
+- Traded-pick records: **60**
 - Drafts attached to current league: **1**
 
 ## Teams
 
 - Roster 1: **2026 Is My Year** (Revont) — 26 players
 - Roster 2: **1st FOR RBs** (steelercrazy21) — 24 players
-- Roster 3: **Cheezy** (cheezy17) — 26 players
+- Roster 3: **Cheezy** (cheezy17) — 25 players
 - Roster 4: **Spankin Boutte** (sdgillum1) — 25 players
 - Roster 5: **It Hurts So Good** (TJS2025) — 25 players
 - Roster 6: **JTills** (JTills) — 23 players
