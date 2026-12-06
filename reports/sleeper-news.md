@@ -2,45 +2,109 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6098**
-- Newly captured: **10**
+- Stored stories: **6078**
+- Newly captured: **33**
 
 ## Latest news
 
-- **NEW — Brock Purdy** — Brock Purdy (personal) will play in Week 13 (2026-12-06T00:15:37.143000Z)
+- **NEW — Tee Higgins** — Tee Higgins - Expected to be available Sunday (2026-12-06T13:02:25Z)
+  - After missing last weekend's win over the Saints as well as Wednesday's practice, Higgins returned to a limited practice Thursday and a full session Friday before being labeled 'questionable' for Sunday's contest. Higgins reportedly tested out his hamstring with sprints on Friday, and evidently there were no concerning issues there. Official confirmation of his Week 13 status, in any case, is set to arrive about 90 minutes before Sunday's 1:00 pm ET kickoff when the Bengals' inactives are posted.
+- **NEW — Jordan Addison** — Jordan Addison - Viewed as game-time call (2026-12-06T12:52:35Z)
+  - Addison, who is bouncing back from a thumb injury which required surgery just days before the Vikings' Week 10 game versus the Packers, was limited at at practice this past week, and is considered a game-time decision for Sunday's 4:25 pm ET contest, per the report. With that in mind, those considering the wideout in Week 13 fantasy lineups will want to have pivot options in mind in case the team elects to err on the side of caution with Addison.
+- **NEW — DeVonta Smith** — DeVonta Smith - Likely to suit up Sunday (2026-12-06T12:44:04Z)
+  - Smith approached the contest with an official 'questionable' designation after logging a DNP/LP/LP practice regimen Wednesday through Friday. Though Rapoport's report suggests that the wideout will be available to face Arizona, he notes that's contingent on the Eagles' cross-country flight not having a negative effect on Smith. With that in mind, those considering Smith in Week 13 fantasy lineups will need to verify his status ahead of Sunday's 4:05 pm ET kickoff.
+- **NEW — Malik Nabers** — Malik Nabers - Trending toward playing Sunday (2026-12-06T12:34:26Z)
+  - Though Nabers didn't practice Wednesday through Friday, the wideout ended up listed as questionable for Sunday's contest. That designation aligned with a report from Connor Hughes of SNY.tv earlier this week, noting that coach John Harbaugh said Nabers would "probably" play this weekend. In any case, confirmation of Nabers' status -- either way -- will arrive once the Giants post their inactives ahead of the team's 1:00 pm ET kickoff.
+- **NEW — Michael Penix Jr.** — Michael Penix - Expected to be available Sunday (2026-12-06T12:23:58Z)
+  - After being deemed a non-participant in practice Friday, Penix headed into the weekend with a 'questionable' designation. Now, it looks like the signal caller is on track to give it a go Sunday, in the absence of any pre-game issues. Fortunately for those considering Penix in Week 13 fantasy lineups, his playing status will be officially confirmed before the first wave of games Sunday, with the Falcons kicking off at 1:00 pm ET.
+- **NEW — Jonathon Brooks** — Jonathon Brooks - Remains on track to return (2026-12-06T11:37:57Z)
+  - Head coach Dave Canales said Wednesday that Brooks would be active for Week 13 and went as far Friday -- per Mike Kaye of ESPN.com -- to say he would "absolutely" be active, so those who were planning on Brooks being available can maintain course. Canales noted that the Panthers will look to find a role for Brooks right out of the gate, but given that he has not taken the field since Week 2 and rejoins a backfield with a red-hot Chuba Hubbard, it seems unlikely it will be a significant one.
+- **NEW — Josh Jacobs** — Josh Jacobs - Expected to play Sunday (2026-12-06T11:25:11Z)
+  - Jacobs has been sidelined since fracturing a finger in his team's Week 9 victory over the Patriots, but it appears he will rejoin Green Bay's backfield Sunday. Jacobs said earlier this week that he would "truly be a game-time decision" for Week 13, so he seemingly is not a lock to play just yet. However, it appears he will not be among the names listed when the Packers release their inactives 90 minutes prior to Sunday's 1:00 p.m. ET kickoff.
+- **NEW — Matthew Golden** — Matthew Golden - 'Good to go' for Week 13 (2026-12-06T11:19:20Z)
+  - Golden was listed as questionable after practicing on a limited basis all week due to an ankle injury sustained in his team's Thanksgiving Eve loss to the Rams, but it appears he is ready to take the field. It was reported Saturday that fellow wideout Christian Watson (concussion/rib) is also expected to be available, so Green Bay should have both of its top two wideouts available for Week 13.
+- **NEW — Chimere Dike** — Chimere Dike (shoulder) placed on IR (2026-12-06T08:15:39.529000Z)
+  - Dike will be out for the season due to a shoulder injury that required surgery. 
+  - Source: https://www.fantasypros.com/nfl/news/624657/chimere-dike-shoulder-placed-on-ir.php
+- **NEW — Romeo Doubs** — Romeo Doubs (shoulder) expected to be activated by Patriots (2026-12-06T08:00:40.157000Z)
+  - Doubs has been sidelined since he suffered a shoulder injury in Week 6. He should return to the WR3/WR4 range for fantasy managers. 
+  - Source: https://www.fantasypros.com/nfl/news/624649/romeo-doubs-shoulder-expected-to-be-activated-by-patriots.php
+- **NEW — Jalen McMillan** — Jalen McMillan (knee) expected to be activated by Bucs (2026-12-06T08:00:40.127000Z)
+  - McMillan has been on injured reserve since injuring his PCL in Week 3. He will likely be eased back by Tampa Bay. 
+  - Source: https://www.fantasypros.com/nfl/news/624650/jalen-mcmillan-knee-expected-to-be-activated-by-bucs.php
+- **NEW — Brandon Aiyuk** — Brandon Aiyuk will not be elevated for Week 13 (2026-12-06T08:00:40.088000Z)
+  - Aiyuk remains on the practice squad for Washington. He will have a chance to be elevated for Week 14. 
+  - Source: https://www.fantasypros.com/nfl/news/624651/brandon-aiyuk-will-not-be-elevated-week-13.php
+- **NEW — Isiah Pacheco** — Isiah Pacheco (back) ruled out for Week 13 (2026-12-06T07:55:39.176000Z)
+  - Pacheco had his practice window opened. He will remain on injured reserve for at least one more week. 
+  - Source: https://www.fantasypros.com/nfl/news/624645/isiah-pacheco-back-ruled-out-foot-week-13.php
+- **NEW — Joe Burrow** — Joe Burrow (ankle) expected to play in Week 13 (2026-12-06T07:55:39.162000Z)
+  - Burrow remains listed as questionable. There is weather concern in his game, but he should remain a QB1 play. 
+  - Source: https://www.fantasypros.com/nfl/news/624646/joe-burrow-ankle-expected-to-play-week-13.php
+- **NEW — Tank Bigsby** — Tank Bigsby (core) ruled out for Week 13 (2026-12-06T07:55:39.151000Z)
+  - Bigsby will be sidelined as expected after being listed as doubtful. 
+  - Source: https://www.fantasypros.com/nfl/news/624647/tank-bigsby-core-ruled-out-week-13.php
+- **NEW — DeVonta Smith** — DeVonta Smith Trending to Play Sunday (2026-12-06T07:52:13Z)
+  - Source: https://www.rotoballer.com/player-news/devonta-smith-glute-elbow-likely-to-play-sunday/2013972
+- **NEW — Jake Ferguson** — Jake Ferguson (knee) ruled out for Week 13 (2026-12-06T07:50:39.090000Z)
+  - Ferguson remains week-to-week. He could have a chance to return in Week 15 after the Cowboys bye. 
+  - Source: https://www.fantasypros.com/nfl/news/624641/jake-ferguson-knee-ruled-out-week-13.php
+- **NEW — Cooper Kupp** — Cooper Kupp (hip) off injury report for Week 13 (2026-12-06T07:50:39.066000Z)
+  - Kupp returned to practice on Friday after he missed practice on Thursday. He remains off the fantasy radar in his current role. 
+  - Source: https://www.fantasypros.com/nfl/news/624643/cooper-kupp-hip-off-injury-report-week-13.php
+- **NEW — RJ Harvey** — RJ Harvey (knee) activated from IR (2026-12-06T07:50:39.055000Z)
+  - Harvey will figure to compliment Jonah Coleman in the Broncos backfield with JK Dobbins released. 
+  - Source: https://www.fantasypros.com/nfl/news/624644/rj-harvey-knee-activated-from-ir.php
+- **NEW — Malik Nabers** — Malik Nabers Likely to Play vs. 49ers (2026-12-06T07:44:30Z)
+  - Source: https://www.rotoballer.com/player-news/malik-nabers-heel-likely-to-play-vs-49ers/2013965
+- **NEW — Jonathon Brooks** — Jonathon Brooks Expected to Return Sunday (2026-12-06T07:34:13Z)
+  - Source: https://www.rotoballer.com/player-news/jonathon-brooks-groin-expected-to-return-in-week-13/2013940
+- **NEW — Matthew Golden** — Matthew Golden Expected to Play in Week 13 (2026-12-06T07:26:14Z)
+  - Source: https://www.rotoballer.com/player-news/matthew-golden-expected-to-play-in-week-13/2013968
+- **NEW — Josh Jacobs** — Josh Jacobs Good to Go for Sunday (2026-12-06T07:19:14Z)
+  - Source: https://www.rotoballer.com/player-news/josh-jacobs-matthew-golden-both-questionable-are-good-to-go-against-the-saints/2013944
+- **NEW — Shedeur Sanders** — Shedeur Sanders a Back-End Stream in 2QB Formats (2026-12-06T03:56:15Z)
+  - Source: https://www.rotoballer.com/player-news/shedeur-sanders-a-back-end-stream-in-2qb-formats/2013930
+- **NEW — Marvin Harrison Jr.** — Marvin Harrison Jr. Finding His Footing in Houston's Attack (2026-12-06T03:39:15Z)
+  - Source: https://www.rotoballer.com/player-news/marvin-harrison-jr-finding-his-footing-in-houstons-attack/2013926
+- **NEW — Brandon Aiyuk** — Brandon Aiyuk a Decent Stash Candidate (2026-12-06T03:05:12Z)
+  - Source: https://www.rotoballer.com/player-news/brandon-aiyuk-a-decent-stash-candidate/2013921
+- **NEW — Cam Ward** — Cam Ward a Solid Stream in Advantageous Matchup (2026-12-06T02:46:12Z)
+  - Source: https://www.rotoballer.com/player-news/cam-ward-a-solid-stream-in-advantageous-matchup/2013918
+- **Brock Purdy** — Brock Purdy (personal) will play in Week 13 (2026-12-06T00:15:37.143000Z)
   - Purdy originally stayed back in San Francisco for the birth of his second child, and will now rejoin a dominant San Francisco team for head coach Kyle Shanahan to direct a productive 49ers offense against the Giants Sunday.
   - Source: https://www.fantasypros.com/nfl/news/624610/brock-purdy-personal-will-play-week-13.php
-- **NEW — Brock Purdy** — Brock Purdy - Joins team in New Jersey, playing Sunday (2026-12-06T00:12:36Z)
-  - Purdy did not initially travel with the 49ers while attending to a personal matter, but the fifth-year quarterback flew to join the team Saturday and no longer has an injury designation ahead of Sunday's game, per Mike Garafolo of NFL Network. Mac Jones (ankle) is listed as questionable, but he would operate as the backup to Purdy if he's cleared to play, otherwise Kurtis Rourke would take on QB2 duties for San Francisco.
-- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy - Remains on IR (2026-12-05T23:08:41Z)
+- **Brock Purdy** — Brock Purdy - Joins team in New Jersey, playing Sunday (2026-12-06T00:12:36Z)
+  - Purdy did not initially travel with the 49ers while attending to a personal matter, but the fifth-year quarterback flew to join the team Saturday and no longer has an injury designation ahead of Sunday's game, per Mike Garafolo of NFL Network. Mac Jones (ankle) is listed as questionable, but he would operate as the backup to Purdy if the former is cleared to play; otherwise, Kurtis Rourke would take on QB2 duties for San Francisco.
+- **Tyrone Tracy Jr.** — Tyrone Tracy - Remains on IR (2026-12-05T23:08:41Z)
   - After head coach John Harbaugh said Friday that Tracy wouldn't be activated from IR for Week 13, the Giants still listed him as doubtful for Sunday's matchup. The lack of a transaction Saturday rules out Tracy, meaning his next chance to play is Sunday, Dec. 13, at Seattle. In Cam Skattebo's absence this weekend, Devin Singletary is set to lead New York's backfield, with Greg Desrosiers and Phil Mafah backing him up.
-- **NEW — Jonathon Brooks** — Jonathon Brooks is Worthy Stash for Week 13 (2026-12-05T22:38:59Z)
+- **Jonathon Brooks** — Jonathon Brooks is Worthy Stash for Week 13 (2026-12-05T22:38:59Z)
   - Source: https://www.rotoballer.com/player-news/jonathon-brooks-is-worthy-stash-for-week-13/2013908
-- **NEW — Joe Milton** — Joe Milton III is an Intriguing Pickup for Week 13 (2026-12-05T22:30:47Z)
+- **Joe Milton** — Joe Milton III is an Intriguing Pickup for Week 13 (2026-12-05T22:30:47Z)
   - Source: https://www.rotoballer.com/player-news/joe-milton-iii-is-an-intriguing-pickup-for-week-13/2013904
-- **NEW — Sean Tucker** — Sean Tucker is on Deep League Radar for Week 13 (2026-12-05T22:14:12Z)
+- **Sean Tucker** — Sean Tucker is on Deep League Radar for Week 13 (2026-12-05T22:14:12Z)
   - Source: https://www.rotoballer.com/player-news/sean-tucker-is-on-deep-league-radar-for-week-13/2013900
-- **NEW — Brock Purdy** — Brock Purdy is Cleared to Play in Week 13 (2026-12-05T22:05:13Z)
+- **Brock Purdy** — Brock Purdy is Cleared to Play in Week 13 (2026-12-05T22:05:13Z)
   - Source: https://www.rotoballer.com/player-news/brock-purdy-will-play-vs-giants-off-injury-report/2013798
 - **Cooper Kupp** — Cooper Kupp - Cleared to play Monday (2026-12-05T22:04:12Z)
   - Kupp's practice reps during Week 13 prep were limited by a hip injury that he likely picked up during the Seahawks' Week 12 loss to the 49ers, but the veteran wide receiver has been cleared by medical staff to play Monday. Kupp has caught a touchdown in three of his last four outings and has a 27-310-4 receiving line on 40 targets through 11 regular-season games.
 - **Jake Ferguson** — Jake Ferguson - Won't play against Seattle (2026-12-05T21:52:51Z)
   - Ferguson will end up missing a fourth consecutive game due to knee and ankle injuries that he sustained in Week 9 against the Colts. The Cowboys are on a bye for Week 14, so the extra rest could be enough for Ferguson to return for Week 15 against the Rams on Sunday, Dec. 20. Brevyn Spann-Ford and Luke Schoonmaker will continue to operate in elevated roles on offense in Ferguson's absence.
-- **NEW — Caleb Williams** — Caleb Williams is Primed for Massive Contract Extension (2026-12-05T21:52:16Z)
+- **Caleb Williams** — Caleb Williams is Primed for Massive Contract Extension (2026-12-05T21:52:16Z)
   - Source: https://www.rotoballer.com/player-news/massive-contract-extension-looming-for-caleb-williams/2013780
 - **Brock Purdy** — Brock Purdy (personal) traveling to New York for Week 13 (2026-12-05T21:45:35.763000Z)
   - Purdy initially stayed back in San Francisco as the signal-caller is expecting a child. The quarterback is poised to start behind center barring unforeseen circumstances after missing Week 12 for head coach Kyle Shanahan.
   - Source: https://www.fantasypros.com/nfl/news/624593/brock-purdy-personal-traveling-to-new-york-week-13.php
 - **Romeo Doubs** — Romeo Doubs - Officially activated from IR (2026-12-05T21:42:43Z)
   - Tom Pelissero of Netflix reported earlier Saturday that Doubs would be activated from IR, and that transaction was made official later in the day. He's still listed as questionable for Sunday's game against the Bills, but the activation indicates that Doubs will be available to play in Week 13. In the absence of A.J. Brown (hamstring, IR), Doubs should see plenty of playing time on offense next to fellow wide receivers DeMario Douglas and Mack Hollins.
-- **NEW — Cooper Kupp** — Cooper Kupp is Cleared for Monday's Contest (2026-12-05T21:39:16Z)
+- **Cooper Kupp** — Cooper Kupp is Cleared for Monday's Contest (2026-12-05T21:39:16Z)
   - Source: https://www.rotoballer.com/player-news/cooper-kupp-off-the-injury-report/2013777
 - **RJ Harvey** — RJ Harvey - Activated from injured reserve (2026-12-05T21:32:59Z)
   - Harvey drew the questionable tag ahead of Sunday's game against the Dolphins after logging three consecutive full practices during Week 13 prep. He still carries an injury designation, but his activation from IR indicates that the Broncos are confident that Harvey will be available to play Sunday. With J.K. Dobbins out of the picture, Harvey figures to operate as the Broncos' RB2 behind Jonah Coleman.
-- **NEW — Jake Ferguson** — Jake Ferguson is Ruled Out for Week 13 (2026-12-05T21:32:14Z)
+- **Jake Ferguson** — Jake Ferguson is Ruled Out for Week 13 (2026-12-05T21:32:14Z)
   - Source: https://www.rotoballer.com/player-news/jake-ferguson-ruled-out-for-week-13/2013728
-- **Isiah Pacheco** — Isiah Pacheco - Downgrades to out for Week 13 (2026-12-05T21:21:46Z)
-  - Pacheco thus won't make his season (and Lions) debut in Week 13, meaning his next chance to do so is Sunday, Dec. 13, against the Titans. Whenever he gets the all clear to play, he'll be among Detroit's reserve RBs with Sione Vaki and Jacob Saylors behind top option Jahmyr Gibbs.
+- **Isiah Pacheco** — Isiah Pacheco - Downgraded to out for Week 13 (2026-12-05T21:21:46Z)
+  - Pacheco thus won't make his season (and Lions) debut in Week 13, meaning his next chance to do so is Sunday, Dec. 13 against the Titans. Whenever he gets the all-clear to play, he'll be among Detroit's reserve RBs with Sione Vaki and Jacob Saylors behind top option Jahmyr Gibbs.
 - **Tank Bigsby** — Tank Bigsby - Won't return Sunday (2026-12-05T21:16:09Z)
   - Considering the Eagles listed Bigsby as doubtful for Week 13 action, it comes as no surprise that he won't be activated from IR ahead of Sunday. Having said that, he practiced fully Friday, so he's drawing closer to a return, at which point he'll be in the mix for RB reps with Will Shipley behind No. 1 option Saquon Barkley.
 - **Chimere Dike** — Chimere Dike - Moved to IR (2026-12-05T21:15:58Z)
@@ -158,57 +222,3 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Source: https://www.rotoballer.com/player-news/brandon-aiyuk-wont-debut-vs-titans-could-play-week-14-at-home/2013516
 - **Brandon Aubrey** — Brandon Aubrey Bench-Worthy For Tough Week 13 Road Matchup (2026-12-05T12:32:13Z)
   - Source: https://www.rotoballer.com/player-news/brandon-aubrey-bench-worthy-for-tough-week-13-road-matchup/2013553
-- **DJ Moore** — DJ Moore Hoping for Better Effort Against Familiar Foe (2026-12-05T12:31:13Z)
-  - Source: https://www.rotoballer.com/player-news/dj-moore-hoping-for-better-effort-against-familiar-foe/2013546
-- **Germie Bernard** — Germie Bernard Can't Be Trusted for Fantasy Against Houston (2026-12-05T12:28:17Z)
-  - Source: https://www.rotoballer.com/player-news/germie-bernard-cant-be-trusted-for-fantasy-against-houston/2013540
-- **George Pickens** — George Pickens Carries Significant Risk In Starting Lineups (2026-12-05T12:27:15Z)
-  - Source: https://www.rotoballer.com/player-news/george-pickens-cant-be-benched-but-carries-significant-risk-in-starting-lineups/2013538
-- **Hunter Henry** — Hunter Henry a Tempting Streamer in Week 13 (2026-12-05T12:25:17Z)
-  - Source: https://www.rotoballer.com/player-news/hunter-henry-a-tempting-streamer-in-week-13/2013536
-- **CeeDee Lamb** — CeeDee Lamb A Must-Start Elite WR Despite Tough Matchup (2026-12-05T12:21:12Z)
-  - Source: https://www.rotoballer.com/player-news/ceedee-lamb-a-must-start-elite-wr-despite-tough-matchup/2013528
-- **DK Metcalf** — DK Metcalf's Week 13 Outlook Clouded by Weather Concerns (2026-12-05T12:20:12Z)
-  - Source: https://www.rotoballer.com/player-news/dk-metcalfs-week-13-outlook-clouded-by-weather-concerns/2013526
-- **Dak Prescott** — Dak Prescott A Risky Start Against Elite Defense In Week 13 (2026-12-05T12:18:17Z)
-  - Source: https://www.rotoballer.com/player-news/dak-prescott-a-risky-start-against-elite-defense-in-week-13/2013524
-- **Zachariah Branch** — Zachariah Branch a Speculative Play in Deep Leagues if Active (2026-12-05T12:17:14Z)
-  - Source: https://www.rotoballer.com/player-news/zachariah-branch-a-speculative-play-in-deep-leagues-if-active/2013521
-- **Jaxon Smith-Njigba** — Jaxon Smith-Njigba Could be the Overall WR1 in Week 13 (2026-12-05T12:15:12Z)
-  - Source: https://www.rotoballer.com/player-news/jaxon-smith-njigba-could-be-wr1-in-week-13/2013514
-- **Josh Cameron** — Josh Cameron a Flex With Upside in Week 13 (2026-12-05T12:13:18Z)
-  - Source: https://www.rotoballer.com/player-news/josh-cameron-a-flex-with-upside-in-week-13/2013511
-- **James Cook III** — James Cook III Trending Towards Repeat Performance Against Division Rival (2026-12-05T12:11:12Z)
-  - Source: https://www.rotoballer.com/player-news/james-cook-trending-towards-repeat-performance-against-division-rival/2013509
-- **AJ Barner** — AJ Barner not on Fantasy Radar in Week 13 (2026-12-05T12:08:17Z)
-  - Source: https://www.rotoballer.com/player-news/aj-barner-not-on-fantasy-radar-in-week-13/2013507
-- **Zach Charbonnet** — Zach Charbonnet Has RB2 Upside in Week 13 (2026-12-05T12:05:15Z)
-  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-has-rb2-upside-in-week-13/2013503
-- **Sam Darnold** — Sam Darnold a Streaming Option in Week 13 (2026-12-05T12:04:15Z)
-  - Source: https://www.rotoballer.com/player-news/sam-darnold-a-streaming-option-in-week-13/2013500
-- **Rico Dowdle** — Rico Dowdle Has Flex Appeal Against Texans (2026-12-05T12:02:12Z)
-  - Source: https://www.rotoballer.com/player-news/rico-dowdle-has-flex-appeal-against-texans/2013496
-- **Josh Allen** — Josh Allen Has Good Chance to Break Out of Funk (2026-12-05T11:57:15Z)
-  - Source: https://www.rotoballer.com/player-news/josh-allen-has-good-chance-to-break-out-of-funk/2013490
-- **Jakobi Meyers** — Jakobi Meyers an Interesting WR2 Against Bears (2026-12-05T11:53:15Z)
-  - Source: https://www.rotoballer.com/player-news/jakobi-meyers-an-interesting-wr2-against-bears/2013487
-- **Jaylen Warren** — Jaylen Warren Primed for Heavy Workload on Sunday Night (2026-12-05T11:49:15Z)
-  - Source: https://www.rotoballer.com/player-news/jaylen-warren-primed-for-heavy-workload-on-sunday-night/2013483
-- **Cam Little** — Cam Little a Must-Start in Likely High-Scoring Week 13 (2026-12-05T11:46:45Z)
-  - Source: https://www.rotoballer.com/player-news/cam-little-a-must-start-in-likely-high-scoring-week-13/2013479
-- **Jake Bates** — Jake Bates a Top Kicker Option in Week 13 (2026-12-05T11:43:32Z)
-  - Source: https://www.rotoballer.com/player-news/jake-bates-a-top-kicker-option-in-week-13/2013472
-- **Trevor Lawrence** — Trevor Lawrence a Solid QB1 Against Bears (2026-12-05T11:41:12Z)
-  - Source: https://www.rotoballer.com/player-news/trevor-lawrence-a-solid-qb1-against-bears/2013470
-- **Sam LaPorta** — Sam LaPorta's Production Trending Up Heading into Favorable Matchup (2026-12-05T11:36:15Z)
-  - Source: https://www.rotoballer.com/player-news/sam-laportas-production-trending-up-heading-into-favorable-week-13-matchup/2013466
-- **Jameson Williams** — Jameson Williams a Quality WR2 Option in Week 13 (2026-12-05T11:31:13Z)
-  - Source: https://www.rotoballer.com/player-news/jameson-williams-a-quality-wr2-option-in-week-13/2013464
-- **Mason Rudolph** — Mason Rudolph a Last-Resort QB2 in Week 13 (2026-12-05T11:28:14Z)
-  - Source: https://www.rotoballer.com/player-news/mason-rudolph-a-last-resort-qb2-in-week-13/2013461
-- **Kyle Pitts Sr.** — Kyle Pitts Sr. Draws Highly Favorable Matchup, but Status of QB Unclear (2026-12-05T11:27:12Z)
-  - Source: https://www.rotoballer.com/player-news/kyle-pitts-sr-draws-highly-favorable-matchup-but-status-of-qb-unclear/2013459
-- **Amon-Ra St. Brown** — Amon-Ra St. Brown a Must-Start Wide Receiver in Favorable Matchup (2026-12-05T11:23:18Z)
-  - Source: https://www.rotoballer.com/player-news/amon-ra-st-brown-a-must-start-wide-receiver-in-favorable-week-13-matchup/2013447
-- **Drake London** — Drake London a WR1 if Starting Quarterback is Active (2026-12-05T11:21:12Z)
-  - Source: https://www.rotoballer.com/player-news/drake-london-a-wr1-if-starting-quarterback-is-active/2013444
