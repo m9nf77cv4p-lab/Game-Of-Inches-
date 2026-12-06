@@ -10,7 +10,7 @@
 
 - Roster 1: **2026 Is My Year** (Revont) — 27 players
 - Roster 2: **1st FOR RBs** (steelercrazy21) — 24 players
-- Roster 3: **Cheezy** (cheezy17) — 26 players
+- Roster 3: **The March for Arch** (cheezy17) — 26 players
 - Roster 4: **Spankin Boutte** (sdgillum1) — 25 players
 - Roster 5: **It Hurts So Good** (TJS2025) — 25 players
 - Roster 6: **JTills** (JTills) — 23 players
