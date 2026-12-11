@@ -21008,7 +21008,7 @@
       "years_exp": 1
     },
     "12492": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "WR"
       ],
@@ -22560,7 +22560,7 @@
       ],
       "first_name": "Matthew",
       "full_name": "Matthew Stafford",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Stafford",
       "nfl_team": "LAR",
       "player_id": "421",
@@ -23004,7 +23004,7 @@
       "years_exp": 7
     },
     "6770": {
-      "age": 29,
+      "age": 30,
       "fantasy_positions": [
         "QB"
       ],
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-09T23:36:17Z",
-    "source_fingerprint": "e7d54b21681806e391eec29677f1c00b40f0e4d238a8b4f4784b7aff54b0aac6"
+    "last_changed_at": "2026-12-10T11:32:59Z",
+    "source_fingerprint": "5b187971b7a7489cdf6b3644edf9fcf2a67202e4acd6c3a6a35f523053f88d09"
   },
   "teams": [
     {
