@@ -2,237 +2,218 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6008**
-- Newly captured: **99**
+- Stored stories: **6013**
+- Newly captured: **137**
 
 ## Latest news
 
-- **NEW — Malik Willis** — Malik Willis Is a Low-End QB2 If Available (2026-12-12T06:12:13Z)
-  - Source: https://www.rotoballer.com/player-news/malik-willis-is-a-low-end-qb2-if-available/2019276
-- **NEW — Treylon Burks** — Treylon Burks (hip) off injury report for Week 14 (2026-12-12T04:50:49.514000Z)
-  - Burks was a full participant in practice all week. He remains a WR4 for fantasy managers. 
-  - Source: https://www.fantasypros.com/nfl/news/625960/treylon-burks-hip-off-injury-report-week-14.php
-- **NEW — Jayden Daniels** — Jayden Daniels (ankle/hand/elbow) off injury report for Week 14 (2026-12-12T04:50:49.502000Z)
-  - Daniels is good to go despite leaving last week's game early. 
-  - Source: https://www.fantasypros.com/nfl/news/625962/jayden-daniels-anklehandelbow-off-injury-report-week-14.php
-- **NEW — Austin Ekeler** — Austin Ekeler (knee) off injury report for Week 14 (2026-12-12T04:50:49.489000Z)
-  - Ekeler was a full participant in practice all week. He remains off the fantasy radar. 
-  - Source: https://www.fantasypros.com/nfl/news/625963/austin-ekeler-knee-off-injury-report-week-14.php
-- **NEW — George Kittle** — George Kittle Projected for Another TE1 Finish in Week 14 (2026-12-12T04:03:16Z)
-  - Source: https://www.rotoballer.com/player-news/george-kittle-projected-for-another-te1-finish-in-week-14/2019238
-- **NEW — Keenan Allen** — Keenan Allen Could See Work Scaled Back in Week 14 (2026-12-12T04:01:14Z)
-  - Source: https://www.rotoballer.com/player-news/keenan-allen-could-see-work-scaled-back-in-week-14/2019233
-- **NEW — Deebo Samuel Sr.** — Deebo Samuel Sr. Represents Risk in Week 14 (2026-12-12T03:58:16Z)
-  - Source: https://www.rotoballer.com/player-news/deebo-samuel-sr-represents-risk-in-week-14/2019229
-- **NEW — Mike Evans** — Mike Evans Seeking Rebound Game Against Rams (2026-12-12T03:52:14Z)
-  - Source: https://www.rotoballer.com/player-news/mike-evans-seeking-rebound-game-against-rams/2019227
-- **NEW — Christian McCaffrey** — Can Christian McCaffrey Extend TD Streak Against Rams D? (2026-12-12T03:49:20Z)
-  - Source: https://www.rotoballer.com/player-news/can-christian-mccaffrey-extend-td-streak-against-rams-d/2019225
-- **NEW — Brock Purdy** — Brock Purdy Worth Starting in Rematch Against Rams (2026-12-12T03:46:12Z)
-  - Source: https://www.rotoballer.com/player-news/brock-purdy-worth-starting-in-rematch-against-rams/2019223
-- **NEW — Will Reichard** — Will Reichard - Nails long field goal against New England (2026-12-12T01:11:26Z)
-  - It was a quiet night for Reichard, but he gave the Vikings the lead for good after nailing a 57-yard field goal early in the fourth quarter. It was his eighth make from 50-plus yards in 12 attempts this season, and the third-year kicker is now 28-for-33 on field-goal attempts and 22-for-22 on point-after tries through 13 games.
-- **NEW — Mack Hollins** — Mack Hollins - Team-high nine targets in Week 14 loss (2026-12-12T01:01:14Z)
-  - Hollins tied a season high in targets Thursday, but he connected with Tommy DeVito on only two passes. Hollins has caught 10 passes (on 17 targets) for 88 yards and a touchdown in three games since the Patriots' Week 10 bye, and he'll continue to operate in an elevated role on offense in the absence of A.J. Brown (hamstring, IR). The Patriots will be on the road for their next two games, starting in Week 15 against the Chiefs on Monday, Dec. 21.
-- **NEW — Tre' Harris** — Tre' Harris (back) questionable for Sunday (2026-12-12T01:00:48.573000Z)
-  - Harris is uncertain to play on Sunday. He was downgraded to a non-participant at practice on Friday and is now considered questionable to play heading into the weekend. Quentin Johnston will see more work if he's ruled out, though that's unlikely to be enough to be fantasy relevant.
-  - Source: https://www.fantasypros.com/nfl/news/625931/tre-harris-back-questionable-sunday.php
-- **NEW — Drake London** — Can Drake London Keep his Hot Streak Going With New QB? (2026-12-12T00:14:19Z)
-  - Source: https://www.rotoballer.com/player-news/can-drake-london-keep-his-hot-streak-going-with-new-qb/2019202
-- **NEW — Zachariah Branch** — Zachariah Branch Can't be Trusted for a Big Role (2026-12-12T00:05:17Z)
-  - Source: https://www.rotoballer.com/player-news/zachariah-branch-cant-be-trusted-for-a-big-role/2019200
-- **NEW — Khalil Shakir** — Khalil Shakir Trending Up as WR3/Flex Going into Sunday Night Matchup (2026-12-11T23:58:14Z)
-  - Source: https://www.rotoballer.com/player-news/khalil-shakir-trending-up-as-wr3-flex-going-into-sunday-night-matchup/2019198
-- **NEW — Mac Jones** — Mac Jones (ankle) off injury report for Sunday (2026-12-11T23:20:47.877000Z)
-  - The veteran was limited earlier in the week with an ankle issue of some kind, but it's not serious and he is already off of the injury report heading into the weekend. He will continue to be the backup behind Brock Purdy for the foreseeable future.
-  - Source: https://www.fantasypros.com/nfl/news/625923/mac-jones-ankle-off-injury-report-sunday.php
-- **NEW — Deebo Samuel Sr.** — Deebo Samuel Sr. (shoulder) questionable for Sunday (2026-12-11T23:20:47.870000Z)
-  - The veteran is uncertain to play on Sunday, as he's currently listed as questionable to play due to his shoulder issue. Keenan Allen and Jordan Watkins will both see more work if Samuel or Mike Evans (Achilles) are ruled out against the Rams.
-  - Source: https://www.fantasypros.com/nfl/news/625924/deebo-samuel-sr-shoulder-questionable-sunday.php
-- **NEW — Sione Vaki** — Sione Vaki - Could be No. 1 RB in Week 14 (2026-12-11T23:15:09Z)
-  - Gibbs managed one limited practice (Friday) during Week 14 prep due to the low-ankle sprain he suffered this past Sunday in Atlanta, while Pacheco just completed a second straight week of full practices. The first domino can fall as soon as Saturday if Detroit doesn't activate Pacheco from injured reserve by the 4:00 p.m. ET deadline, while Gibbs' status may not be confirmed until about 90 minutes before Sunday's 1:00 p.m. ET kickoff. If neither Gibbs nor Pacheco are available this weekend, Vaki will be the top candidate to pace the Lions backfield, which could yield fruit due to his 4.4 YPC on the season and the fact Tennessee's defense has given up 13 total TDs (tied for eighth most in the NFL) to opposing RBs in 12 games in 2026.
-- **NEW — Mike Evans** — Mike Evans (Achilles) questionable to play Sunday (2026-12-11T23:10:47.967000Z)
-  - The veteran was able to return to practice as a limited participant on Friday. He's officially questionable to play heading into the weekend, and the team will make a decision about his availability closer to game time. Keenan Allen and Jordan Watkins will see more work in the event that Evans is ruled out for Sunday's game.
-  - Source: https://www.fantasypros.com/nfl/news/625922/mike-evans-achilles-questionable-to-play-sunday.php
-- **NEW — Mac Jones** — Mac Jones - Good to go (2026-12-11T23:07:38Z)
-  - Jones is cleared for the backup role behind Brock Purdy, who threw four touchdown passes in last week's 33-23 win over the Giants.
-- **NEW — Devin Singletary** — Devin Singletary - Sliding down depth chart? (2026-12-11T23:04:02Z)
-  - Skattebo doesn't have an injury designation, while Tracy is officially questionable but expected to play. Both were out last week when Singletary played 77 percent of snaps on offense in a loss to San Francisco, taking 10 touches for 32 yards and a touchdown.
-- **NEW — Kyren Williams** — Kyren Williams (toe) good to go for Sunday (2026-12-11T23:00:47.951000Z)
-  - Williams missed practice earlier in the week due to a nagging toe issue, but he carries no injury designation heading into the weekend and will be good to go for Sunday's game. It looks like Blake Corum is taking over the RB1 job on this offense, however, so fantasy managers should be wary about starting Williams in this tough matchup against the 49ers.
-  - Source: https://www.fantasypros.com/nfl/news/625919/kyren-williams-toe-good-to-go-sunday.php
-- **NEW — Jameson Williams** — Jameson Williams Should Rebound in Favorable Matchup (2026-12-11T22:58:15Z)
-  - Source: https://www.rotoballer.com/player-news/jameson-williams-should-rebound-in-favorable-matchup/2019191
-- **NEW — Darren Waller** — Darren Waller Is Risky, Touchdown-Dependent Play in Week 14 (2026-12-11T22:55:14Z)
-  - Source: https://www.rotoballer.com/player-news/darren-waller-is-risky-touchdown-dependent-play-in-week-14/2019189
-- **NEW — Matthew Stafford** — Matthew Stafford (elbow) off injury report for Sunday (2026-12-11T22:50:47.846000Z)
-  - As expected, Stafford carries no injury designation heading into the weekend and will be good to go against the 49ers. He isn't expected to be a strong fantasy option in this matchup, however.
-  - Source: https://www.fantasypros.com/nfl/news/625918/matthew-stafford-elbow-off-injury-report-sunday.php
-- **NEW — Tank Dell** — Tank Dell (shoulder) listed questionable for Sunday (2026-12-11T22:40:47.804000Z)
-  - Dell is uncertain to play on Sunday, as he's currently considered questionable due to a shoulder issue of some kind. Kayshon Boutte (hip) has already been ruled out, so the Texans may need to rely on Xavier Hutchinson and Marvin Harrison Jr. more than usual this week.
-  - Source: https://www.fantasypros.com/nfl/news/625917/tank-dell-shoulder-listed-questionable-sunday.php
-- **NEW — Jeremiyah Love** — Jeremiyah Love is Gaining Traction with Return Looming (2026-12-11T22:36:32Z)
-  - Source: https://www.rotoballer.com/player-news/jeremiyah-love-is-gaining-traction-with-return-looming/2019182
-- **NEW — Jalen Coker** — Jalen Coker is a Boom/Bust High-End WR3 In Week 14 (2026-12-11T22:34:14Z)
-  - Source: https://www.rotoballer.com/player-news/jalen-coker-is-a-boom-bust-high-end-wr3-in-week-14/2019180
-- **NEW — Tank Bigsby** — Tank Bigsby - Questionable to come off IR (2026-12-11T22:30:26Z)
-  - A full practice participant all week, Bigsby will need to be activated by Saturday afternoon to play in Sunday's game. If that happens, he may jump in as part of a committee backfield alongside Saquon Barkley and Will Shipley. With Barkley struggling to stay healthy and Philadelphia falling out of the playoff hunt, Barkley's workloads have been limited.
-- **NEW — Kyren Williams** — Kyren Williams - Practices fully Friday (2026-12-11T22:25:45Z)
-  - Blake Corum has taken over as the Rams' lead runner, but Williams still is handling snap shares above 50 percent while playing through a bone bruise in his toe, per Adam Grosbard of The Orange County Register. Williams took just four carries last week in a 17-10 loss to the Chiefs, after getting 12 rushes in each of the prior two games. He has a 17.6 percent target share in three games with both Puka Nacua (knee, IR) and Davante Adams (hamstring, IR) unavailable.
-- **NEW — Ted Hurst III** — Ted Hurst III is Lacking Consistency (2026-12-11T22:21:12Z)
-  - Source: https://www.rotoballer.com/player-news/ted-hurst-iii-is-lacking-consistency/2019176
-- **NEW — Eli Raridon** — Eli Raridon - Held without a target in Week 14 (2026-12-11T22:13:40Z)
-  - Raridon's snap share wasn't much different from in the prior two games, but he was mostly on the field for run plays and also stayed in to block on over half of his pass snaps. The goose egg snaps his hot streak after the rookie put up receiving lines of 3-69-0 (three targets) and 2-61-1 (three targets) in the last two games. Raridon should get back on the board with at least one target in Week 15 against the Chiefs.
-- **NEW — Christian Watson** — Christian Watson (rib) good to go for Sunday (2026-12-11T22:10:47.719000Z)
-  - Watson was limited at practice throughout the week due to a rib injury, but it's not a serious issue and won't leave him sidelined on Sunday night. He should play at full capacity and continue to be a great fantasy option in this big matchup against the Bills.
-  - Source: https://www.fantasypros.com/nfl/news/625905/christian-watson-rib-good-to-go-sunday.php
-- **NEW — Josh Jacobs** — Josh Jacobs (finger/ankle) questionable to play Sunday (2026-12-11T22:10:47.707000Z)
-  - Jacobs is uncertain to play on Sunday night. He's currently considered questionable due to a couple different injuries that he's managing, and the team will make a decision about his availability closer to game time. Look for Kaleb Johnson to see more work if the veteran is out, though he isn't likely to have any fantasy relevance even if that's the case.
-  - Source: https://www.fantasypros.com/nfl/news/625906/josh-jacobs-fingerankle-questionable-to-play-sunday.php
-- **NEW — Matthew Golden** — Matthew Golden (ankle) off injury report for Sunday (2026-12-11T22:10:47.696000Z)
-  - Golden is off of Green Bay's injury report heading into the weekend, despite being limited at practice all week due to an ankle injury. He should be a full go against the Bills and remains a must-start fantasy option moving forward.
-  - Source: https://www.fantasypros.com/nfl/news/625907/matthew-golden-ankle-off-injury-report-sunday.php
-- **NEW — DeMario Douglas** — DeMario Douglas - Productive despite reduced role (2026-12-11T22:08:38Z)
-  - Douglas played only 39 percent of snaps and ran a route on 57 percent of dropbacks -- drops of 10-20 percentage points relative to the prior two games. New England ran 11 personnel less often against Minnesota's defense, and that cut into the slot man's playing time. He did well with his chances, finishing second on the team in receiving yards despite running seven fewer routes than Romeo Doubs and 12 fewer than Mack Hollins. A Week 15 matchup with Kansas City could put Douglas on the field a bit more often.
-- **NEW — Deebo Samuel Sr.** — Deebo Samuel - Questionable for Week 14 (2026-12-11T22:06:56Z)
-  - Samuel logged limited practices Thursday and Friday while donning a blue non-contact jerseys, giving him a chance to miss just one game due to the shoulder injury he sustained during a Week 12 win against the Seahawks. Ultimately, his status for Week 14 will be confirmed approximately 90 minutes before Sunday's 4:25 p.m. ET kickoff.
-- **NEW — Tetairoa McMillan** — Tetairoa McMillan Back With a Vengeance as Borderline WR1 in Week 14 (2026-12-11T22:05:28Z)
-  - Source: https://www.rotoballer.com/player-news/tetairoa-mcmillan-back-with-a-vengeance-as-borderline-wr1-in-week-14-vs-saints/2019173
-- **NEW — Josh Downs** — Josh Downs is Consistently Producing (2026-12-11T22:05:22Z)
-  - Source: https://www.rotoballer.com/player-news/josh-downs-is-consistently-producing/2019171
-- **NEW — Jaxson Dart** — Jaxson Dart - Unlikely to return for playoffs (2026-12-11T22:03:23Z)
-  - There's been chatter that the recovery timeline for an MCL repair might allow Dart to be ready at some point this winter. Unlikely as it seems, Harbaugh declined to entirely shut down he idea, saying that he's "not ruling it out" even though it would "be a stretch."
-- **NEW — Mike Evans** — Mike Evans - Listed as questionable (2026-12-11T22:02:39Z)
-  - Evans logged only one practice (Friday) during Week 14 prep due to his lingering right Achilles tendinitis, and his status for Sunday won't be confirmed until about 90 minutes before a 4:25 p.m. ET kickoff. Since sitting out Weeks 7-10, he's posted a cumulative 12-202-1 line on 21 targets over the last three contests.
-- **NEW — Jakobi Meyers** — Jakobi Meyers - Logs another limited session (2026-12-11T21:54:40Z)
-  - Meyers was also limited Thursday, but so far there's nothing to suggest that his availability for Monday night's game against the Steelers is in any danger. Chances are, Meyers will approach Week 14 action without an injury designation, with the status of fellow wide receiver Parker Washington (shoulder) -- also limited Thursday and Friday -- carrying more uncertainty, given that he's missed the Jaguars' last two games.
-- **NEW — Tre' Harris** — Tre' Harris - Questionable for Week 14 (2026-12-11T21:53:08Z)
-  - Harris didn't practice Wednesday or Friday, managing only a limited session Thursday. KeAndre Lambert-Smith would be the favorite to step in as the No. 3 receiver if Harris were to be declared inactive ahead of Sunday's 4:05 p.m. ET kickoff.
-- **NEW — DeVonta Smith** — DeVonta Smith (glute/elbow) off injury report for Sunday (2026-12-11T21:50:47.532000Z)
-  - A pair of injuries left Smith limited at practice earlier in the week, but he was able to practice in full on Friday and is officially off of the injury report for Sunday's game. He remains a high-upside fantasy option on a week-to-week basis when healthy.
-  - Source: https://www.fantasypros.com/nfl/news/625900/devonta-smith-gluteelbow-off-injury-report-sunday.php
-- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy - Deemed questionable, should play (2026-12-11T21:50:31Z)
-  - Tracy was a limited practice participant Wednesday through Friday for a second straight week. Harbaugh apparently expects Tracy to return from a lengthy absence without ever making it back to full practice. Either way, Cam Skattebo's return from a calf injury means Tracy likely will be part of a committee if he plays, not to mention facing one of the league's toughest defenses on the road. The Giants have until 4:00 p.m. ET on Saturday to activate Tracy from injured reserve if he's going to play Sunday afternoon.
-- **NEW — Cam Skattebo** — Cam Skattebo - Clear for Sunday (2026-12-11T21:44:21Z)
-  - Skattebo managed limited practices Thursday and Friday on the right calf that he tweaked in his last appearance against the Colts in Week 12, and after the latter session, head coach John Harbaugh told Dan Duggan of The Athletic that the running back will play in Week 14. With Skattebo's status now confirmed for Sunday's matchup, he should retake a majority share of the backfield reps this weekend, even with Devin Singletary available and Tyrone Tracy (hamstring, questionable) potentially back from IR.
-- **NEW — Isiah Pacheco** — Isiah Pacheco - Deemed questionable for Week 14 (2026-12-11T21:43:24Z)
-  - Pacheco was a full practice participant for the second straight week, but his status at this point may depend on Gibbs' health more so than his own. Lions head coach Dan Campbell said as much Tuesday, telling reporters that Pacheco's activation from injured reserve would likely depend on Gibbs' availability. Sione Vaki projects as the lead back if Gibbs can't go, with Pacheco and Jacob Saylors in reserve. It'll be a great sign for Gibbs' chances if Pacheco isn't activated from IR on Saturday before the 4:00 p.m. ET deadline.
-- **NEW — Justice Hill** — Justice Hill is Becoming a More Consistent Option (2026-12-11T21:43:02Z)
-  - Source: https://www.rotoballer.com/player-news/justice-hill-is-becoming-a-more-consistent-option/2019159
-- **NEW — Tank Bigsby** — Tank Bigsby (abdomen) questionable for Sunday (2026-12-11T21:40:47.716000Z)
-  - Bigsby was able to log a full practice session on Friday, but he still hasn't received full clearance to play and is officially questionable heading into the weekend. His return would mean slightly less work for Will Shipley moving forward.
-  - Source: https://www.fantasypros.com/nfl/news/625892/tank-bigsby-abdomen-questionable-sunday.php
-- **NEW — Dallas Goedert** — Dallas Goedert (shoulder) ruled out for Sunday (2026-12-11T21:40:47.661000Z)
-  - The Eagles will be without their starting tight end on Sunday. Goedert is still nursing a shoulder injury, and it's unclear how much more time he will miss because of it. No Eagles tight end is expected to step up and be fantasy relevant in his absence.
-  - Source: https://www.fantasypros.com/nfl/news/625896/dallas-goedert-shoulder-ruled-out-sunday.php
-- **NEW — Malik Nabers** — Malik Nabers - Ready for Week 14 (2026-12-11T21:37:21Z)
-  - Nabers practiced in a limited capacity Wednesday and Thursday due to his lingering heel injury, but he was held out of drills entirely Friday, after which a finger issue was added to the Giants' practice report. Still, head coach John Harbaugh told Dan Duggan of The Athletic earlier Friday that Nabers will play in Week 14, which now has been confirmed. This comes on the heels of Harbaugh also relaying to Duggan on Monday that the Giants have "to get Nabers targeted more and just get the ball to him." As a result, Nabers may be due for an uptick in the 12 combined targets that he's received in the last two games moving forward.
-- **NEW — Omar Cooper Jr.** — Omar Cooper - No injury designation (2026-12-11T21:36:17Z)
-  - Cooper missed the past two games but shouldn't have any limitations after three consecutive full practices. He'll likely have a regular spot in three-wide sets alongside Garrett Wilson and Adonai Mitchell, while playing time in heavier formations is less certain.
-- **NEW — Saquon Barkley** — Saquon Barkley (neck) good to go for Sunday (2026-12-11T21:30:47.476000Z)
-  - Barkley was able to log a full practice session on Friday and is fully good to go for Sunday's game against the Colts. He will likely be efficient in that favorable matchup, so his fantasy outlook comes down to whether or not he will see the majority of snaps in the backfield as the team continues to manage his workload.
-  - Source: https://www.fantasypros.com/nfl/news/625888/saquon-barkley-neck-good-to-go-sunday.php
-- **NEW — Joe Milton** — Joe Milton III (quad) off injury report for Sunday (2026-12-11T21:30:47.464000Z)
-  - As expected, Milton's quad injury is nothing more than a minor issue and he will be good to go for Sunday's game. He will once again be the team's starter and remains a boom-or-bust streaming option for fantasy purposes.
-  - Source: https://www.fantasypros.com/nfl/news/625889/joe-milton-iii-quad-off-injury-report-sunday.php
-- **NEW — Jonathon Brooks** — Jonathon Brooks Is Only a Deep-League Handcuff for Week 14 Vs Saints (2026-12-11T21:26:31Z)
-  - Source: https://www.rotoballer.com/player-news/jonathon-brooks-is-only-a-deep-league-handcuff-for-week-14-vs-saints/2019155
-- **NEW — Keenan Allen** — Keenan Allen is Emerging as Viable Streaming Option (2026-12-11T21:22:11Z)
-  - Source: https://www.rotoballer.com/player-news/keenan-allen-is-emerging-as-viable-streaming-option/2019150
-- **Kayshon Boutte** — Kayshon Boutte - Out another week (2026-12-11T21:18:07Z)
-  - Boutte still hasn't returned to practice and will miss a third straight game. His absence has freed up more snaps for Tank Dell (shoulder) and Marvin Harrison.
-- **Tank Dell** — Tank Dell - Questionable despite full practice (2026-12-11T21:17:12Z)
-  - Dell played through the same injury last week and now has closed out Week 14 prep with a full practice. He should be fine to play, while fellow Texans wideout Kayshon Boutte (hip) is ruled out for at least one more week and still hasn't returned to practice. Dell, Xavier Hutchinson and Marvin Harrison have been splitting snaps behind entrenched No. 1 receiver Nico Collins.
-- **Jerry Jeudy** — Jerry Jeudy - Cleared for Sunday (2026-12-11T21:14:47Z)
-  - Jeudy took on extra playing time the past two weeks with Denzel Boston (quad) either absent or limited. Boston seems to be doing better this week, which means Jeudy likely will just be the Browns' No. 3 wide receiver this weekend.
-- **Parker Washington** — Parker Washington - Another limited practice Friday (2026-12-11T21:10:54Z)
-  - Washington, who sustained an AC joint sprain in his right shoulder during a Thanksgiving Day practice, has missed two straight games since then, but back-to-back limited practices have the productive wideout trending in the right direction as Monday night's game against the Steelers approaches. Saturday's final injury report is destined, in any case, to reveal whether Washington carries a Week 14 designation or is cleared for a return to the Jaguars' lineup versus Pittsburgh.
-- **Jahmyr Gibbs** — Jahmyr Gibbs (ankle) officially questionable for Sunday (2026-12-11T21:10:47.434000Z)
-  - Gibbs suffered an ankle injury last week and will be questionable to play in Week 14 as a result. The team is expected to make a decision regarding his availability on Saturday, and fantasy managers should expect Sione Vaki to see the majority of touches in Detroit's backfield if they are without their star running back this week.
-  - Source: https://www.fantasypros.com/nfl/news/625886/jahmyr-gibbs-ankle-officially-questionable-sunday.php
-- **Isiah Pacheco** — Isiah Pacheco (back) questionable to play Sunday (2026-12-11T21:10:47.420000Z)
-  - The Lions have not yet decided whether or not Pacheco will make his season debut on Sunday, as he is currently listed as questionable to play. His status will likely depend largely on the status of Jahmyr Gibbs (ankle), who is also considered questionable to play right now.
-  - Source: https://www.fantasypros.com/nfl/news/625887/isiah-pacheco-back-questionable-to-play-sunday.php
-- **NEW — Chuba Hubbard** — Chuba Hubbard Poised for Big Bounce-Back Against Saints in Week 14 (2026-12-11T21:08:16Z)
-  - Source: https://www.rotoballer.com/player-news/chuba-hubbard-poised-for-big-bounce-back-against-saints-in-week-14/2019133
-- **Bhayshul Tuten** — Bhayshul Tuten - Remains limited Friday (2026-12-11T21:08:03Z)
-  - Tuten's return to practice Thursday was followed by another limited session Friday. It's unclear at this point if the running back -- who has missed two straight games -- will get an injury designation when the Jaguars release their final injury report Saturday for Monday's matchup with Pittsburgh. In Tuten's recent absence, Ameer Abdullah and Chris Rodriguez handled the bulk of the team's carries, however it's worth noting that J.K. Dobbins was added to the mix Monday, and he could factor into the backfield equation once he's up to speed with Jacksonville's offense.
-- **Mike Evans** — Mike Evans - Returns to practice Friday (2026-12-11T21:06:12Z)
-  - Evans was held out Wednesday and Thursday, though perhaps just for rest/maintenance. The 49ers will reveal his game designation, if any, when their final injury report comes out Friday evening.
-- **Deebo Samuel Sr.** — Deebo Samuel - Practicing in no-contact jersey (2026-12-11T21:04:37Z)
-  - Samuel appears to be building on Thursday's limited session as he works back from the shoulder injury that cost him last week's game. His presence on the field is encouraging, but the no-contact jersey suggests San Francisco still is managing his activity ahead of Sunday's matchup against the Rams.
-- **Rashod Bateman** — Rashod Bateman - Doubtful for Week 14 (2026-12-11T21:04:06Z)
-  - Bateman didn't practice at all this week, and appears to be trending toward an absence Sunday. If he is indeed inactive versus Tampa Bay, Ja'Kobi Lane and Devontez Walker would be in line to see added wideout snaps alongside top pass-catcher Zay Flowers, with Elijah Sarratt and Gage Larvadain also available to mix in to a lesser degree.
-- **Jahmyr Gibbs** — Jahmyr Gibbs - Officially questionable (2026-12-11T21:03:38Z)
-  - Gibbs returned to practice Friday, and while he was listed as a limited participant, he told reporters that he ran at full speed and felt good afterward. He seems optimistic about his chances of playing, but fantasy managers will still want to track the situation ahead of a 1:00 p.m. ET kickoff Sunday.
-- **NEW — Tyler Higbee** — Tyler Higbee Remains a Risky Play with Low Volume (2026-12-11T21:03:15Z)
-  - Source: https://www.rotoballer.com/player-news/tyler-higbee-remains-a-risky-play-with-low-volume/2019129
-- **Bhayshul Tuten** — Bhayshul Tuten (ankle/foot) limited again Friday (2026-12-11T21:00:47.373000Z)
-  - Tuten has missed a couple of games while recovering from an ankle/foot injury, but he was able to log another limited practice on Friday and seems to be trending the right way for Week 14. He will reclaim the workhorse job for the Jaguars if he's available to play on Monday night.
-  - Source: https://www.fantasypros.com/nfl/news/625881/bhayshul-tuten-anklefoot-limited-again-friday.php
-- **Brenton Strange** — Brenton Strange (concussion) cleared to play Monday (2026-12-11T21:00:47.365000Z)
-  - Strange was going through the NFL's concussion protocols, but he has officially been cleared and should be available to play on Monday night. He remains a solid streaming option at this point in the season.
-  - Source: https://www.fantasypros.com/nfl/news/625882/brenton-strange-concussion-cleared-to-play-monday.php
-- **Denzel Boston** — Denzel Boston - Cleared for Week 14 action (2026-12-11T20:59:23Z)
-  - Boston was limited at practice Wednesday and Thursday, but  Scott Petrak of the Elyria Chronicle-Telegram noted earlier Friday that Browns coach Todd Monken said that the wideout "got better and better as the week progressed," while adding that he doesn't expect to manage Boston's reps this weekend. Through 11 games to date, the 2026 second-rounder has caught 34 of his 63 targets for 542 yards and three TDs in that span, while working in a Cleveland WR corps that also features KC Concepcion and Jerry Jeudy.
-- **NEW — Cooper Kupp** — Cooper Kupp's Low Volume Keeping Him Off Fantasy Radar (2026-12-11T20:57:11Z)
-  - Source: https://www.rotoballer.com/player-news/cooper-kupps-low-volume-keeping-him-off-fantasy-radar/2019125
-- **Dallas Goedert** — Dallas Goedert - Ruled out for Sunday's game (2026-12-11T20:56:18Z)
-  - Goedert hasn't practiced since injuring his shoulder and now will miss a second straight game. He was spotted doing side work with the training staff, so a return to practice could be coming next week. In the meantime, rookie Eli Stowers is the favorite to see targets in a TE committee.
-- **DeVonta Smith** — DeVonta Smith - Avoids injury designation (2026-12-11T20:54:52Z)
-  - Smith upgraded from limited participation Thursday to full Friday, putting him on track to handle his usual role for Week 14. He played through the same injuries last week and caught four passes for 60 yards and a touchdown on a team-high eight targets in the Eagles' 39-38 loss at Arizona.
-- **Josh Jacobs** — Josh Jacobs - Listed as questionable (2026-12-11T20:52:54Z)
-  - Jacobs returned from finger surgery last week to reclaim the lead role in Green Bay's backfield in a win at New Orleans. There hasn't been any indication that his ankle injury is serious, but fantasy managers may want to keep an eye on the situation ahead of Sunday's 8:20 p.m. ET kickoff. The Packers listed Jacobs as a limited practice participant Wednesday through Friday this week.
-- **KC Concepcion Jr.** — KC Concepcion - Cleared to play Sunday (2026-12-11T20:51:35Z)
-  - Concepcion was limited Wednesday and Thursday before upgrading to a full practice Friday. Meanwhile, fellow wide receivers Denzel Boston (quad), Jerry Jeudy (hip) and Malachi Corley (quad) also worked fully Friday and don't carry Week 14 injury designations after having been limited previously along with Concepcion. Through 12 games, the 2026 first-rounder has made his mark from a fantasy perspective by compiling a 48/604/2 receiving line on 74 targets in that span.
-- **Sam LaPorta** — Sam LaPorta signs four-year extension with Lions (2026-12-11T20:50:47.382000Z)
-  - LaPorta was set to become an unrestricted free agent at the end of the 2026 NFL season, but the Lions have now locked him down for another four years with this extension. The 25-year old has been a valuable fantasy asset throughout his career so far and is now primed to be a productive player long term.
-  - Source: https://www.fantasypros.com/nfl/news/625873/sam-laporta-signs-four-year-extension-with-lions.php
-- **Parker Washington** — Parker Washington (shoulder) limited again Friday (2026-12-11T20:50:47.366000Z)
-  - Washington was limited for a second-straight practice on Friday as he continues to recover from a shoulder injury. Saturday's injury report should shed some light on his official status for Monday night's game.
-  - Source: https://www.fantasypros.com/nfl/news/625874/parker-washington-shoulder-limited-again-friday.php
-- **Jakobi Meyers** — Jakobi Meyers (ankle) limited participant Friday (2026-12-11T20:50:47.353000Z)
-  - An ankle injury left the veteran limited for another practice on Friday. It doesn't look likely to leave him sidelined on Monday night, and if he's active, he will see more work in the event that Parker Washington (shoulder) is ruled out against the Steelers.
-  - Source: https://www.fantasypros.com/nfl/news/625875/jakobi-meyers-ankle-limited-participant-friday.php
-- **Matthew Golden** — Matthew Golden - Avoids injury tag Sunday (2026-12-11T20:50:00Z)
-  - With Christian Watson (rib) also cleared to play, the Packers will have both of their 1,000-yard wideouts in action Sunday night. Golden has been managing an ankle injury for a few weeks without any noticeable decline in playing time or production.
-- **Christian Watson** — Christian Watson - Will play Sunday (2026-12-11T20:48:16Z)
-  - Fellow starting wideout Matthew Golden (ankle) has also been cleared to play, while depth receiver Skyy Moore (rib) won't be available. Watson and Golden both have topped 1,000 receiving yards already, with five games left to play in the season.
-- **Sam LaPorta** — Sam LaPorta - Signs four-year extension (2026-12-11T20:43:17Z)
-  - Currently in the fourth and final season of his rookie contract, LaPorta is now locked in with the Lions long term after expressing frustration with negotiations earlier this season. He's been a disappointment for fantasy managers this year, scoring double-digit PPR points once in the past seven games.
-- **Rashod Bateman** — Rashod Bateman (illness) doubtful to play Sunday (2026-12-11T20:40:47.682000Z)
-  - Bateman is expected to be sidelined on Sunday, as he's currently recovering from an illness of some kind. Assuming he's ruled out, fantasy managers should expect rookie Ja'Kobi Lane to see more opportunities as a result of his absence.
-  - Source: https://www.fantasypros.com/nfl/news/625871/rashod-bateman-illness-doubtful-to-play-sunday.php
-- **Brock Bowers** — Brock Bowers (ankle) questionable, expected to play Sunday (2026-12-11T20:40:47.662000Z)
-  - Bowers will officially carry a questionable tag heading into the weekend, but the team is expecting him to be available to play on Sunday, barring anything unforeseen. Assuming he receives full clearance, fantasy managers shouldn't hesitate to start him in a favorable matchup against the Chargers this week.
-  - Source: https://www.fantasypros.com/nfl/news/625872/brock-bowers-ankle-questionable-expected-to-play-sunday.php
-- **Harold Fannin Jr.** — Harold Fannin - Dodges injury designation (2026-12-11T20:37:12Z)
-  - Fannin sat out Wednesday and was limited Thursday before closing out the week with a full practice Friday. He should thus be ready for his usual role come Sunday, while working in a Browns pass-catching corps that will have all its key members available this weekend, with WRs KC Concepcion (hamstring), Denzel Boston (quad), Jerry Jeudy (hip) and Malachi Corley (quad) also working fully Friday and not carrying Week 14 injury designations.
-- **Ollie Gordon II** — Ollie Gordon - Doubtful for Week 14 (2026-12-11T20:35:40Z)
-  - Gordon didn't practice all week, and barring a surprise he'll be inactive come Sunday. If that's the case,  Jaylen Wright and Kaytron Allen would be in line to combine to lead Miami's backfield in Week 14, with Carlos Washington a candidate to be elevated from the team's practice squad Saturday.
-- **Malik Willis** — Malik Willis - Questionable for Sunday's game (2026-12-11T20:29:59Z)
-  - Willis, who last saw game action in Week 9, was designated to return from IR on Wednesday and proceeded to log three straight limited practices before being deemed questionable to face Chicago. Since his return to practice, Willis has been sharing first-team quarterback reps with Kyle McCord, who has started Miami's last four games. Valuable context will arrive no later than Saturday afternoon, the deadline for the Dolphins to activate Willis from IR.
-- **Rico Dowdle** — Rico Dowdle - Practices fully Friday (2026-12-11T20:29:13Z)
-  - After opening the week as a limited participant, Dowdle didn't need long to upgrade to full participation. It remains to be seen, however, if the running back has an injury designation Saturday when the Steelers release their final injury report for Monday's game at Jacksonville.
-- **Malik Willis** — Malik Willis (groin) questionable for Sunday (2026-12-11T20:20:47.091000Z)
-  - Willis is officially listed questionable to play heading into the weekend. He was able to practice in a limited fashion all week, and his availability will depend on how he's feeling closer to game time. Not much will change in a substantial way for Miami's offense this week, however, even if he's back in the lineup.
-  - Source: https://www.fantasypros.com/nfl/news/625867/malik-willis-groin-questionable-sunday.php
-- **Brock Bowers** — Brock Bowers - Listed as questionable, should play (2026-12-11T20:09:39Z)
-  - Kubiak also suggested that Bowers worked fully Friday, but the star tight end was officially deemed limited on the team's final Week 14 injury report, matching his Wednesday and Thursday participation level. Coming out of a Week 13 bye, Bowers appears ready to return for a favorable matchup with the one-win Chargers at 4:05 p.m. ET on Sunday.
-- **Colston Loveland** — Colston Loveland - Out for Week 14 (2026-12-11T20:08:57Z)
-  - Loveland suffered an MCL sprain in his left knee during a Thanksgiving Day win at Detroit that so far has sidelined him for one game. The Bears opted not to place him on IR, but he's now poised for a second straight absence, with the expectation that he'll return at some point this season. For as long as Loveland is sidelined, though, Sam Roush and Stephen Carlson will take on the majority of the TE reps for the Bears.
-- **NEW — Tre Tucker** — Tre Tucker Doesn't Offer Standard-League Value in Week 14 (2026-12-11T20:00:16Z)
-  - Source: https://www.rotoballer.com/player-news/tre-tucker-doesnt-offer-standard-league-value-in-week-14/2019100
-- **NEW — Michael Mayer** — Michael Mayer a Deep-League Candidate in Week 14 (2026-12-11T19:58:17Z)
-  - Source: https://www.rotoballer.com/player-news/michael-mayer-a-deep-league-candidate-in-week-14/2019096
-- **NEW — Brock Bowers** — Brock Bowers Should Be Started If Active in Week 14 (2026-12-11T19:56:32Z)
-  - Source: https://www.rotoballer.com/player-news/brock-bowers-should-be-started-if-active-in-week-14/2019093
-- **NEW — Zach Charbonnet** — Zach Charbonnet Has RB1 Upside in Week 14 (2026-12-11T19:53:15Z)
-  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-has-rb1-upside-in-week-14/2019089
-- **NEW — AJ Barner** — AJ Barner Not on Fantasy Radar Despite Two-Touchdown Week 13 (2026-12-11T19:51:32Z)
-  - Source: https://www.rotoballer.com/player-news/aj-barner-not-on-fantasy-radar-despite-two-touchdown-week-13/2019087
-- **Colston Loveland** — Colston Loveland (knee) ruled out for Week 14 (2026-12-11T19:50:47.043000Z)
-  - Loveland remains week-to-week without a clear timetable to return.  
-  - Source: https://www.fantasypros.com/nfl/news/625865/colston-loveland-knee-ruled-out-week-14.php
-- **NEW — Mike Washington Jr.** — Mike Washington Jr. a Stash Candidate in Week 14 (2026-12-11T19:50:37Z)
-  - Source: https://www.rotoballer.com/player-news/mike-washington-jr-a-stash-candidate-in-week-14/2019084
+- **NEW — Malik Willis** — Malik Willis - Not activated from IR (2026-12-12T22:00:48Z)
+  - Willis thus will miss a fifth game in a row Sunday against the Bears due to the core-muscle injury that he sustained in Week 9. He strung together three straight limited listings during Week 14 prep, so he likely will need to get back to full at least one time for the team to feel comfortable activating him. In the meantime, Kyle McCord will continue to start under center for Miami.
+- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy - Activated from injured reserve (2026-12-12T21:54:41Z)
+  - Head coach John Harbaugh noted to Dan Duggan of The Athletic on Friday that he expected Tracy to return in Week 14, only for the Giants to list the running back as questionable ahead of Sunday's matchup. Tracy was capped to limited listings the last two weeks, so even if he's active this weekend, he may be the No. 3 RB behind Cam Skattebo and Devin Singletary after Greg Desrosiers was waived Saturday.
+- **NEW — Mike Evans** — Mike Evans (Achilles) likely to play Sunday (2026-12-12T21:40:55.214000Z)
+  - Evans is trending in the right direction for head coach Kyle Shanahan, offering another impactful pass-catcher to the dynamic San Francisco offense barring any pregame setbacks Sunday.
+  - Source: https://www.fantasypros.com/nfl/news/626050/mike-evans-achilles-likely-to-play-sunday.php
+- **NEW — Deebo Samuel Sr.** — Deebo Samuel Sr. (shoulder) likely to play Sunday (2026-12-12T21:40:55.203000Z)
+  - Samuel Sr. has progressed enough throughout the week in hopes of returning to the field for the NFC West divisional clash barring any setbacks, potentially boosting an already dynamic San Francisco offense for head coach Kyle Shanahan against the Rams.
+  - Source: https://www.fantasypros.com/nfl/news/626051/deebo-samuel-sr-shoulder-likely-to-play-sunday.php
+- **NEW — Jakobi Meyers** — Jakobi Meyers - Ready for Week 14 (2026-12-12T21:37:46Z)
+  - Meanwhile, fellow WR Parker Washington (shoulder) will miss a third straight game in Week 14, thereby ensuring Meyers remains a top option in the Jaguars' passing game. In the first two outings without Washington in Weeks 12 and 13, Meyers combined for 15 catches (on 23 targets) for 143 yards and no touchdowns.
+- **NEW — Rashod Bateman** — Rashod Bateman Unlikely to be Active for Week 14 (2026-12-12T21:37:17Z)
+  - Source: https://www.rotoballer.com/player-news/rashod-bateman-illness-expected-inactive-sunday/2019982
+- **NEW — Malik Willis** — Malik Willis (groin) will not be activated in Week 14 (2026-12-12T21:35:55.120000Z)
+  - Willis was able to return to limited practices this week. Kyle McCord will remain the starter behind center for at least one more week. 
+  - Source: https://www.fantasypros.com/nfl/news/626049/malik-willis-groin-will-not-be-activated-week-14.php
+- **NEW — Deebo Samuel Sr.** — Deebo Samuel - Likely to return Sunday (2026-12-12T21:32:55Z)
+  - Samuel thus seems poised to miss just one game due to the shoulder injury that he sustained during a Week 12 win against the Seahawks. Having said that, he wore a blue non-contact jersey during limited practices Thursday and Friday, so he may operate with a cap on his reps Sunday, assuming he's active about 90 minutes before a 4:25 p.m. ET kickoff.
+- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy Jr. is Activated from Injured Reserve (2026-12-12T21:31:16Z)
+  - Source: https://www.rotoballer.com/player-news/tyrone-tracy-jr-activated-from-ir/2019988
+- **NEW — Kyle McCord** — Kyle McCord will start in Week 14 for Dolphins  (2026-12-12T21:30:54.946000Z)
+  - Malik Willis returned to practice this week, but he is not ready to be activated. McCord remains off the fantasy radar. 
+  - Source: https://www.fantasypros.com/nfl/news/626048/kyle-mccord-will-start-week-14-dolphins.php
+- **NEW — Mike Evans** — Mike Evans - Likely to play in Week 14 (2026-12-12T21:29:19Z)
+  - Evans managed only one limited practice (Friday) during Week 14 prep, but it appears to be enough for him to be available for a fourth consecutive contest as he manages right Achilles tendinitis. On the first three occasions, he racked up a 12-202-1 line on 21 targets during that span.
+- **NEW — Isiah Pacheco** — Isiah Pacheco (back) activated from injured reserve (2026-12-12T21:25:55.025000Z)
+  - Pacheco is in line to make his season debut in a Week 14 contest against the Tennessee Titans, with the veteran running back potentially sharing backfield duties with Sione Vaki with star RB1 Jahmyr Gibbs (ankle) listed as questionable for Sunday for head coach Dan Campbell.
+  - Source: https://www.fantasypros.com/nfl/news/626046/isiah-pacheco-back-activated-from-injured-reserve.php
+- **NEW — Isiah Pacheco** — Isiah Pacheco - Activated from IR, remains questionable (2026-12-12T21:25:06Z)
+  - Pacheco's activation from IR may be a sign that Jahmyr Gibbs (ankle) is in danger of missing Week 14, as that duo along with Sione Vaki and Jacob Saylors now is on the active roster. If Gibbs ends up inhibited or sidelined Sunday, Vaki and Pacheco are the top candidates to fill in for him, but Vaki may get a majority share of the work considering Pacheco hasn't played since Week 17 of the 2025 season.
+- **NEW — Rico Dowdle** — Rico Dowdle (concussion) questionable for Week 14 (2026-12-12T21:20:54.966000Z)
+  - Dowdle continues to work through the league's concussion protocols in hopes of suiting up for head coach Mike McCarthy, with Jaylen Warren to handle the majority of backfield work if the running back is unable to suit up against the Jaguars.
+  - Source: https://www.fantasypros.com/nfl/news/626045/rico-dowdle-concussion-questionable-week-14.php
+- **NEW — Daniel Jones** — Daniel Jones - Elevated from practice squad (2026-12-12T21:19:58Z)
+  - This move was expected after head coach Kevin Stefanski announced Wednesday that Jones will serve as the No. 2 QB to starter Andy Dalton in Week 14, with Michael Penix (shoulder) on injured reserve until at least Week 18. Jones has spent less than two weeks with Atlanta, so he likely will need Dalton to stumble significantly or suffer an injury to get his first chance to play with his new team.
+- **NEW — Jahmyr Gibbs** — Jahmyr Gibbs Could See Reduced Usage in Week 14 (2026-12-12T21:18:13Z)
+  - Source: https://www.rotoballer.com/player-news/jahmyr-gibbs-could-see-reduced-usage-in-week-14/2020035
+- **NEW — Parker Washington** — Parker Washington (shoulder) ruled out for Week 14 (2026-12-12T21:15:55.165000Z)
+  - Washington will remain sidelined despite practicing in a limited fashion throughout the week, with Jakobi Meyers and Josh Cameron to see increased targets against the Steelers Monday night.
+  - Source: https://www.fantasypros.com/nfl/news/626043/parker-washington-shoulder-ruled-out-week-14.php
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten (ankle/foot) questionable for Week 14 (2026-12-12T21:15:55.156000Z)
+  - Tuten will need to clear through pregame activities without suffering any setbacks in hopes of returning for head coach Liam Cohen, with Chris Rodriguez Jr. and J.K. Dobbins to see the majority of backfield work if Tuten cannot go against the Steelers Monday night.
+  - Source: https://www.fantasypros.com/nfl/news/626044/bhayshul-tuten-anklefoot-questionable-week-14.php
+- **NEW — Tank Bigsby** — Tank Bigsby - Activated from IR, still questionable (2026-12-12T21:11:41Z)
+  - Bigsby thus is just one step away from his first game action since Week 4, when he suffered a core-muscle injury that required surgery. If he ends up being active Sunday, Bigsby will be in the mix for RB reps that don't go to starter Saquon Barkley, along with Will Shipley.
+- **NEW — Kyle McCord** — Kyle McCord - Starting again Sunday (2026-12-12T21:02:18Z)
+  - Malik Willis isn't quite ready to return from the core-muscle injury that has sidelined him since his last appearance in Week 9, as the Dolphins didn't activate him from IR on Saturday. In four ensuing starts, McCord has completed 71 of 130 passes (54.6 percent) for 691 yards, two touchdowns and three interceptions while rushing six times for 27 yards and one touchdown.
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten - Questionable for Week 14 (2026-12-12T20:56:26Z)
+  - Tuten has missed the last two games due to dueling ankle and foot injuries, but three consecutive limited listings during Week 14 prep potentially has him on the precipice of a return to action. Ultimately, his status for Monday's matchup may not be confirmed until about 90 minutes before an 8:15 p.m. ET kickoff, but if Tuten is inhibited or inactive, some combination of Chris Rodriguez, Ameer Abdullah, LeQuint Allen and newcomer J.K. Dobbins will handle the Jaguars backfield.
+- **NEW — Parker Washington** — Parker Washington - Ruled out for Week 14 (2026-12-12T20:50:52Z)
+  - Washington thus will miss a third consecutive contest due to the AC joint sprain he suffered in his right shoulder during a practice Thanksgiving Day. Having said that, he strung sogether three straight limited listings during Week 14 prep, so he may be inching toward a return to action. In Washington's continued absence, Jakobi Meyers (ankle), Josh Cameron and Brian Thomas will handle the bulk of the WR reps for the Jaguars.
+- **NEW — Rico Dowdle** — Rico Dowdle - Receives questionable tag (2026-12-12T19:44:54Z)
+  - Dowdle -- who has cleared concussion protocol, per Alan Saunders of SteelersNow.com -- was limited at Thursday's practice before being upgraded to a full participant Friday, but he was unable to get any work in Saturday due to an illness, and his status is left uncertain for Monday's matchup. Starting running back Jaylen Warren is good to go for Week 14, and should Dowdle wind up unavailable, some opportunities could be available for Lew Nichols and Travis Homer -- and perhaps Eli Heidenreich.
+- **NEW — Deebo Samuel Sr.** — Deebo Samuel Sr. Likely to Return Sunday (2026-12-12T18:59:17Z)
+  - Source: https://www.rotoballer.com/player-news/deebo-samuel-sr-likely-to-return-sunday/2020017
+- **NEW — Mike Evans** — Mike Evans Expected to Play Sunday (2026-12-12T18:48:16Z)
+  - Source: https://www.rotoballer.com/player-news/mike-evans-deebo-samuel-both-likely-to-play-vs-rams/2019976
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten - Uncertain about Week 14 status (2026-12-12T18:43:21Z)
+  - Tuten was not spotted during the media-viewing portion of Saturday's practice, but he did speak afterward and provided his own update on his status. The Jaguars have not yet released their injury report for Monday's contest, but they will do so later Saturday and reveal Tuten's official designation for Week 14.
+- **NEW — Isiah Pacheco** — Isiah Pacheco Activated from Injured Reserve (2026-12-12T18:36:10Z)
+  - Source: https://www.rotoballer.com/player-news/isiah-pacheco-activated-from-reserve-injured-list/2019972
+- **NEW — Tank Bigsby** — Tank Bigsby Activated from Injured Reserve (2026-12-12T18:26:35Z)
+  - Source: https://www.rotoballer.com/player-news/tank-bigsby-activated-from-injured-reserve/2019968
+- **NEW — Kyle McCord** — Kyle McCord to Start Against Bears on Sunday (2026-12-12T18:12:14Z)
+  - Source: https://www.rotoballer.com/player-news/kyle-mccord-starts-vs-bears/2019962
+- **NEW — Parker Washington** — Parker Washington - At practice again Saturday (2026-12-12T17:35:11Z)
+  - Washington, who is bouncing back from an AC joint sprain in his right shoulder that he sustained during a Thanksgiving Day practice, has since missed two straight games, but the wideout's continued presence on the field Saturday following back-to-back limited sessions bodes well for his chances of playing Monday night against the Steelers. The Jaguars' upcoming injury report will reveal whether Washington approaches the 8:15 p.m. ET contest with a designation, in any case.
+- **NEW — J.K. Dobbins** — J.K. Dobbins will be active for Jaguars' in Week 14 (2026-12-12T17:25:53.881000Z)
+  - Dobbins signed a one-year contract with Jacksonville earlier this week. His immediate role could be dependent on the status of Bhayshul Tuten. 
+  - Source: https://www.fantasypros.com/nfl/news/626027/jk-dobbins-will-be-active-jaguars-monday.php
+- **NEW — Brandon Aiyuk** — Brandon Aiyuk will not be activated in Week 14 (2026-12-12T17:25:53.839000Z)
+  - Aiyuk will have to wait at least one more week to make his debut with the Commanders. He remains off the fantasy radar for now. 
+  - Source: https://www.fantasypros.com/nfl/news/626030/brandon-aiyuk-will-not-be-activated-week-14.php
+- **NEW — J.K. Dobbins** — J.K. Dobbins - Slated to be active Monday night (2026-12-12T16:03:00Z)
+  - Dobbins joined the Jaguars at the start of this week after being let go by the Broncos, and he's already on track to suit up for his new team. To what extent he's used Monday remains to be seen, but if Bhayshul Tuten (ankle/foot) remains out this week, Dobbins, who has picked up the offense "nicely so far," per Coen, would be a candidate to log some Week 14 backfield touches alongside Ameer Abdullah and Chris Rodriguez.
+- **NEW — Brandon Aiyuk** — Brandon Aiyuk - Won't debut with Commanders this week (2026-12-12T15:34:42Z)
+  - Aiyuk officially joined Washington's practice squad Nov. 26, but the team has once again elected to delay his season debut, leaving a Week 15 matchup with the Falcons as the next chance for the wideout to play. With Aiyuk remaining on the practice squad for at least one more week, the Commanders will proceed with a wideout corps led by Stefon Diggs, Treylon Burks, Dyami Brown and Van Jefferson.
+- **NEW — Lamar Jackson** — Lamar Jackson - Door not closed on return this season (2026-12-12T14:57:43Z)
+  - Per the report, the star QB has been around the team's building of late while "staying diligent in his rehab," Pelissero notes. Any decision on whether to consider activating Jackson when he's healthy enough to play, however, figures to hinge on the Ravens' playoff prospects at that time. The 4-8 team still has a path, albeit "a slim and complicated one" to sneak into the postseason, and as long as that's the case, there's still some hope that we might see Jackson on the field before next season. In the meantime, Jacoby Brissett will continue to handle Baltimore's signal-caller duties in his place.
+- **NEW — Rico Dowdle** — Rico Dowdle Listed as Questionable for Monday Night (2026-12-12T14:44:24Z)
+  - Source: https://www.rotoballer.com/player-news/rico-dowdle-illness-questionable-for-monday-night/2019922
+- **NEW — Sione Vaki** — Sione Vaki a Flex Option with Injury-Dependent Upside in Week 14 (2026-12-12T14:36:30Z)
+  - Source: https://www.rotoballer.com/player-news/sione-vaki-a-flex-option-with-injury-dependent-upside-in-week-14/2019919
+- **NEW — Quentin Johnston** — Quentin Johnston Offers Little Fantasy Upside in Week 14 vs. Raiders (2026-12-12T14:16:28Z)
+  - Source: https://www.rotoballer.com/player-news/quentin-johnston-offers-little-fantasy-upside-in-week-14-vs-raiders/2019911
+- **NEW — Tre' Harris** — Tre' Harris Could See His Production Limited with Back Injury in Week 14 (2026-12-12T14:13:14Z)
+  - Source: https://www.rotoballer.com/player-news/tre-harris-could-see-his-production-limited-with-back-injury-in-week-14/2019904
+- **NEW — Ladd McConkey** — Ladd McConkey Projects to be a Solid WR2 in Fantasy-Friendly Matchup (2026-12-12T13:57:14Z)
+  - Source: https://www.rotoballer.com/player-news/ladd-mcconkey-projects-to-be-a-solid-wr2-in-fantasy-friendly-week-14-matchup/2019892
+- **NEW — Keaton Mitchell** — Keaton Mitchell Expected to Continue Limited Role in Week 14 vs. Raiders (2026-12-12T13:55:11Z)
+  - Source: https://www.rotoballer.com/player-news/keaton-mitchell-expected-to-continue-limited-role-in-week-14-vs-raiders/2019890
+- **NEW — Omarion Hampton** — Omarion Hampton Looks to Bounce Back in Favorable Week 14 Matchup (2026-12-12T13:52:15Z)
+  - Source: https://www.rotoballer.com/player-news/omarion-hampton-looks-to-bounce-back-in-favorable-week-14-matchup-vs-raiders/2019885
+- **NEW — Justin Herbert** — Justin Herbert Hopes to Jump-Start His Season in Week 14 (2026-12-12T13:48:42Z)
+  - Source: https://www.rotoballer.com/player-news/justin-herbert-hopes-to-jump-start-his-season-with-new-offensive-coordinator-in-week-14-vs-raiders/2019876
+- **NEW — Pat Freiermuth** — Pat Freiermuth a Risky Fantasy Option Against Jaguars (2026-12-12T13:28:14Z)
+  - Source: https://www.rotoballer.com/player-news/pat-freiermuth-a-risky-fantasy-option-against-jaguars/2019824
+- **NEW — Germie Bernard** — Germie Bernard Offers Limited Appeal Against Jacksonville (2026-12-12T13:16:29Z)
+  - Source: https://www.rotoballer.com/player-news/germie-bernard-offers-limited-appeal-against-jacksonville/2019815
+- **NEW — DK Metcalf** — DK Metcalf Has Capped Ceiling in Week 14 (2026-12-12T13:02:12Z)
+  - Source: https://www.rotoballer.com/player-news/dk-metcalf-has-capped-ceiling-in-week-14/2019797
+- **NEW — Tyler Bass** — Tyler Bass a Top-Three Option Entering Non-Conference Matchup (2026-12-12T12:58:14Z)
+  - Source: https://www.rotoballer.com/player-news/tyler-bass-a-top-three-option-entering-non-conference-matchup/2019792
+- **NEW — Jaylen Warren** — Jaylen Warren a Volume-Based RB2 in Week 14 (2026-12-12T12:46:57Z)
+  - Source: https://www.rotoballer.com/player-news/jaylen-warren-a-volume-based-rb2-in-week-14/2019779
+- **NEW — Zachariah Branch** — Zachariah Branch a Zero-Floor Lottery Ticket in Week 14 (2026-12-12T12:36:10Z)
+  - Source: https://www.rotoballer.com/player-news/zachariah-branch-a-zero-floor-lottery-ticket-in-week-14/2019771
+- **NEW — Dalton Kincaid** — Dalton Kincaid a Questionable Play in Week 14 (2026-12-12T12:36:04Z)
+  - Source: https://www.rotoballer.com/player-news/dalton-kincaid-a-questionable-play-in-week-14/2019769
+- **NEW — Mason Rudolph** — Mason Rudolph Can't Be Trusted Against Jaguars (2026-12-12T12:30:15Z)
+  - Source: https://www.rotoballer.com/player-news/mason-rudolph-cant-be-trusted-against-jaguars/2019761
+- **NEW — Khalil Shakir** — Khalil Shakir Hoping to Keep it Rolling in Showdown With Packers (2026-12-12T12:28:18Z)
+  - Source: https://www.rotoballer.com/player-news/khalil-shakir-hoping-to-keep-it-rolling-despite-showdown-with-impressive-pass-defense/2019757
+- **NEW — Jahan Dotson** — Jahan Dotson a Boom/Bust Flex Play in Deep Leagues (2026-12-12T12:22:12Z)
+  - Source: https://www.rotoballer.com/player-news/jahan-dotson-a-boom-bust-flex-play-in-deep-leagues/2019750
+- **NEW — Drew Stevens** — Drew Stevens A Strong Kicker Option Against Houston in Week 14 (2026-12-12T12:18:13Z)
+  - Source: https://www.rotoballer.com/player-news/drew-stevens-a-strong-kicker-option-against-houston-in-week-14/2019747
+- **NEW — Chig Okonkwo** — Chig Okonkwo a Borderline TE1 Against Texans (2026-12-12T12:16:29Z)
+  - Source: https://www.rotoballer.com/player-news/chig-okonkwo-a-borderline-te1-against-texans/2019746
+- **NEW — DJ Moore** — DJ Moore Faces Top-Notch Packers Pass Defense in Week 14 (2026-12-12T12:15:12Z)
+  - Source: https://www.rotoballer.com/player-news/dj-moore-faces-top-notch-packers-pass-defense-in-week-14/2019743
+- **NEW — Stefon Diggs** — Stefon Diggs A Solid WR2/WR3 Against Houston in Week 14 (2026-12-12T12:13:29Z)
+  - Source: https://www.rotoballer.com/player-news/stefon-diggs-a-solid-wr2-wr3-against-houston-in-week-14/2019739
+- **NEW — Treylon Burks** — Treylon Burks Projects as Upside Flex Option Against Texans (2026-12-12T12:11:13Z)
+  - Source: https://www.rotoballer.com/player-news/treylon-burks-projects-as-upside-flex-option-against-texans/2019734
+- **NEW — Austin Ekeler** — Austin Ekeler A Deep-League Option Against Texans in Week 14 (2026-12-12T12:11:12Z)
+  - Source: https://www.rotoballer.com/player-news/austin-ekeler-a-deep-league-option-against-texans-in-week-14/2019733
+- **NEW — Jacory Croskey-Merritt** — Jacory Croskey-Merritt A Viable RB2/RB3 Against Texans (2026-12-12T12:08:15Z)
+  - Source: https://www.rotoballer.com/player-news/jacory-croskey-merritt-a-viable-rb2-rb3-against-texans/2019730
+- **NEW — James Cook III** — James Cook III Has Tasty Matchup Against Leaky Green Bay Run Defense (2026-12-12T12:07:15Z)
+  - Source: https://www.rotoballer.com/player-news/james-cook-has-tasty-matchup-against-leaky-green-bay-run-defense/2019728
+- **NEW — Jayden Daniels** — Jayden Daniels A Low-End QB1 Against Houston in Week 14 (2026-12-12T12:05:20Z)
+  - Source: https://www.rotoballer.com/player-news/jayden-daniels-a-low-end-qb1-against-houston-in-week-14/2019723
+- **NEW — Josh Allen** — Josh Allen at a Crossroads Entering Matchup with Tough Packers Pass D (2026-12-12T11:58:14Z)
+  - Source: https://www.rotoballer.com/player-news/josh-allen-at-a-crossroads-entering-matchup-with-tough-packers-pass-d/2019717
+- **NEW — Lamar Jackson** — Ravens Not Closing the Door on a Lamar Jackson Return (2026-12-12T11:48:46Z)
+  - Source: https://www.rotoballer.com/player-news/ravens-still-not-closing-the-door-on-lamar-jackson-returning-this-year/2019599
+- **NEW — Noah Fant** — Noah Fant Remains Off the Fantasy Radar Against Panthers (2026-12-12T11:44:17Z)
+  - Source: https://www.rotoballer.com/player-news/noah-fant-remains-off-the-fantasy-radar-against-panthers/2019682
+- **NEW — Kyle Pitts Sr.** — Kyle Pitts Sr. a Risky Play if Active Despite Favorable Matchup (2026-12-12T11:43:08Z)
+  - Source: https://www.rotoballer.com/player-news/kyle-pitts-sr-a-risky-play-if-active-despite-favorable-matchup/2019672
+- **NEW — Juwan Johnson** — Juwan Johnson Has Little Fantasy Appeal Against Panthers (2026-12-12T11:38:15Z)
+  - Source: https://www.rotoballer.com/player-news/juwan-johnson-has-little-fantasy-appeal-against-panthers/2019648
+- **NEW — Mark Andrews** — Avoid Mark Andrews in Week 14 Despite Ravens' Offensive Shift (2026-12-12T11:34:06Z)
+  - Source: https://www.rotoballer.com/player-news/avoid-mark-andrews-in-week-14-despite-ravens-offensive-shift/2019635
+- **NEW — Zay Flowers** — Zay Flowers Thriving Despite Baltimore's Three-Game Slide (2026-12-12T11:33:14Z)
+  - Source: https://www.rotoballer.com/player-news/zay-flowers-thriving-despite-baltimores-three-game-slide/2019632
+- **NEW — Justice Hill** — Justice Hill Emerging as a Sneaky Fantasy Flex Option (2026-12-12T11:31:16Z)
+  - Source: https://www.rotoballer.com/player-news/justice-hill-emerging-as-a-sneaky-fantasy-flex-option/2019630
+- **NEW — Derrick Henry** — Derrick Henry Faces Tough Matchup Amid Shrinking Workload (2026-12-12T11:30:11Z)
+  - Source: https://www.rotoballer.com/player-news/derrick-henry-faces-tough-matchup-amid-shrinking-workload/2019628
+- **NEW — Jacoby Brissett** — Jacoby Brissett Faces Tough Task in Week 14 (2026-12-12T11:28:16Z)
+  - Source: https://www.rotoballer.com/player-news/jacoby-brissett-faces-tough-task-in-week-14/2019624
+- **NEW — Devaughn Vele** — Devaughn Vele Offers Some Flex Value Against Panthers (2026-12-12T11:26:33Z)
+  - Source: https://www.rotoballer.com/player-news/devaughn-vele-offers-some-flex-value-against-panthers/2019622
+- **NEW — Andy Dalton** — Andy Dalton Outside of QB2 Range for Matchup in Cleveland (2026-12-12T11:23:14Z)
+  - Source: https://www.rotoballer.com/player-news/andy-dalton-outside-of-qb2-range-for-matchup-in-cleveland/2019619
+- **NEW — J.K. Dobbins** — J.K. Dobbins Will Be Active for Jaguars on Monday Night Vs. Steelers (2026-12-12T11:18:18Z)
+  - Source: https://www.rotoballer.com/player-news/j-k-dobbins-will-be-active-monday-night/2019557
+- **NEW — Daniel Jones** — Daniel Jones Will Be Falcons Backup on Sunday (2026-12-12T11:13:18Z)
+  - Source: https://www.rotoballer.com/player-news/daniel-jones-to-be-falcons-backup-sunday/2019561
+- **NEW — Jordyn Tyson** — Jordyn Tyson Remains a Boom-or-Bust Fantasy Option Against Panthers (2026-12-12T11:12:12Z)
+  - Source: https://www.rotoballer.com/player-news/jordyn-tyson-remains-a-boom-or-bust-fantasy-option-against-panthers/2019604
+- **NEW — Drake London** — Drake London a Low-End WR1 with Backup QB Under Center (2026-12-12T11:11:12Z)
+  - Source: https://www.rotoballer.com/player-news/drake-london-a-low-end-wr1-with-backup-qb-under-center/2019602
+- **NEW — Bijan Robinson** — Bijan Robinson a Mid-Range RB1 in Likely Low-Scoring Game (2026-12-12T11:03:14Z)
+  - Source: https://www.rotoballer.com/player-news/bijan-robinson-a-mid-range-rb1-in-likely-low-scoring-game/2019591
+- **NEW — Chris Olave** — Chris Olave Looks to Bounce Back After Disappointing Week 13 (2026-12-12T11:01:18Z)
+  - Source: https://www.rotoballer.com/player-news/chris-olave-looks-to-bounce-back-after-disappointing-week-13/2019587
+- **NEW — Brandon Aiyuk** — Brandon Aiyuk Not Activated Off Practice Squad for Sunday vs. Texans (2026-12-12T10:58:19Z)
+  - Source: https://www.rotoballer.com/player-news/brandon-aiyuk-not-activated-off-practice-squad-for-sunday-vs-texans/2019529
+- **NEW — Jake Bates** — Jake Bates Could Be Poised for Huge Day in Week 14 (2026-12-12T10:49:13Z)
+  - Source: https://www.rotoballer.com/player-news/jake-bates-could-be-poised-for-huge-day-in-week-14/2019579
+- **NEW — Audric Estime** — Audric Estime Looks to Build on Career-Best Performance Against Panthers (2026-12-12T10:48:14Z)
+  - Source: https://www.rotoballer.com/player-news/audric-estime-looks-to-build-on-career-best-performance-against-panthers/2019575
+- **NEW — Michael Penix Jr.** — Falcons Haven't Made Any Decisions About Michael Penix Jr.'s Future (2026-12-12T10:46:20Z)
+  - Source: https://www.rotoballer.com/player-news/the-falcons-havent-made-any-decisions-about-michael-penix-jr-s-future-but-all-options-are/2019473
+- **NEW — Sam LaPorta** — Sam LaPorta a Must-Start Tight End in Week 14 (2026-12-12T10:45:12Z)
+  - Source: https://www.rotoballer.com/player-news/sam-laporta-a-must-start-tight-end-in-week-14/2019567
+- **NEW — Amon-Ra St. Brown** — Amon-Ra St. Brown Carries High-End Upside in Week 14 (2026-12-12T10:38:35Z)
+  - Source: https://www.rotoballer.com/player-news/amon-ra-st-brown-carries-high-end-upside-in-week-14/2019547
+- **NEW — Travis Etienne Jr.** — Travis Etienne Jr. Looks to Keep Momentum Going Against Panthers (2026-12-12T10:36:37Z)
+  - Source: https://www.rotoballer.com/player-news/travis-etienne-jr-looks-to-keep-momentum-going-against-panthers/2019542
+- **NEW — Spencer Rattler** — Spencer Rattler Remains Difficult to Trust Against Panthers (2026-12-12T10:36:32Z)
+  - Source: https://www.rotoballer.com/player-news/spencer-rattler-remains-difficult-to-trust-against-panthers/2019540
+- **NEW — Cairo Santos** — Cairo Santos Remains Reliable in Week 14 (2026-12-12T10:33:15Z)
+  - Source: https://www.rotoballer.com/player-news/cairo-santos-remains-reliable-in-week-14/2019535
+- **NEW — Jameson Williams** — Jameson Williams Well-Positioned to Rebound in Week 14 (2026-12-12T10:32:13Z)
+  - Source: https://www.rotoballer.com/player-news/jameson-williams-well-positioned-to-rebound-in-week-14/2019528
+- **NEW — Jahmyr Gibbs** — Jahmyr Gibbs a Must-Start Running Back if Active in Week 14 (2026-12-12T10:28:17Z)
+  - Source: https://www.rotoballer.com/player-news/jahmyr-gibbs-a-must-start-running-back-if-active-in-week-14/2019521
+- **NEW — Jared Goff** — Jared Goff Could Be Poised for Big Game in Week 14 (2026-12-12T10:26:34Z)
+  - Source: https://www.rotoballer.com/player-news/jared-goff-could-be-poised-for-big-game-in-week-14/2019517
+- **NEW — Kalif Raymond** — Kalif Raymond a Desperation Deep-League Play (2026-12-12T10:18:14Z)
+  - Source: https://www.rotoballer.com/player-news/kalif-raymond-a-desperation-deep-league-play/2019502
+- **NEW — Omar Cooper Jr.** — Omar Cooper Jr. Hard to Trust in First Game Back (2026-12-12T10:16:29Z)
+  - Source: https://www.rotoballer.com/player-news/omar-cooper-jr-hard-to-trust-in-first-game-back/2019500
+- **NEW — Adonai Mitchell** — Adonai Mitchell a Boom-or-Bust Flex Coming Off the Bye (2026-12-12T10:15:17Z)
+  - Source: https://www.rotoballer.com/player-news/adonai-mitchell-a-boom-or-bust-flex-coming-off-the-bye/2019498
+- **NEW — Garrett Wilson** — Garrett Wilson a WR2 Despite His Struggles Against Denver (2026-12-12T10:15:12Z)
+  - Source: https://www.rotoballer.com/player-news/garrett-wilson-a-wr2-despite-his-struggles-against-denver/2019496
+- **NEW — Braelon Allen** — Braelon Allen Earns Flex Consideration Against Denver (2026-12-12T10:11:15Z)
+  - Source: https://www.rotoballer.com/player-news/braelon-allen-earns-flex-consideration-against-denver/2019489
+- **NEW — Justin Herbert** — Other NFL Teams Watching Closely if Chargers Consider Trading Justin Herbert (2026-12-12T10:08:18Z)
+  - Source: https://www.rotoballer.com/player-news/other-nfl-teams-watching-closely-if-chargers-consider-trading-justin-herbert/2019445
+- **NEW — Breece Hall** — Breece Hall Still Has RB2 Value in PPR Leagues (2026-12-12T10:07:12Z)
+  - Source: https://www.rotoballer.com/player-news/breece-hall-still-has-rb2-value-in-ppr-leagues/2019483
+- **NEW — Geno Smith** — Geno Smith Tough to Trust as a Week 14 Streamer (2026-12-12T10:05:22Z)
+  - Source: https://www.rotoballer.com/player-news/geno-smith-tough-to-trust-as-a-week-14-streamer/2019481
