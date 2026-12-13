@@ -20548,7 +20548,7 @@
       "years_exp": 2
     },
     "11604": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "TE"
       ],
@@ -20809,12 +20809,12 @@
       ],
       "first_name": "Tyrone",
       "full_name": "Tyrone Tracy Jr.",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Tracy Jr.",
       "nfl_team": "NYG",
       "player_id": "11655",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 2
     },
     "1166": {
@@ -21238,7 +21238,7 @@
       "years_exp": 1
     },
     "12510": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "QB"
       ],
@@ -22985,7 +22985,7 @@
       ],
       "first_name": "Jakobi",
       "full_name": "Jakobi Meyers",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Meyers",
       "nfl_team": "JAX",
       "player_id": "5947",
@@ -23975,12 +23975,12 @@
       ],
       "first_name": "Isiah",
       "full_name": "Isiah Pacheco",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Pacheco",
       "nfl_team": "DET",
       "player_id": "8205",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 4
     },
     "8210": {
@@ -24110,12 +24110,12 @@
       ],
       "first_name": "Tank",
       "full_name": "Tank Bigsby",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Bigsby",
       "nfl_team": "PHI",
       "player_id": "9225",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 3
     },
     "9226": {
@@ -24230,7 +24230,7 @@
       ],
       "first_name": "Parker",
       "full_name": "Parker Washington",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Washington",
       "nfl_team": "JAX",
       "player_id": "9487",
@@ -24726,8 +24726,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-12T11:25:05Z",
-    "source_fingerprint": "cfc42f930af98d1fda0a40850e2c5f0a11fb1ba38267dbc669bb834ebfb57271"
+    "last_changed_at": "2026-12-13T03:06:07Z",
+    "source_fingerprint": "8397b2e1b91361e137b390a08cb477e57e67de2b17c1b67580492bc5064eb70c"
   },
   "teams": [
     {
