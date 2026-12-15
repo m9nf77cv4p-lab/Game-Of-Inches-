@@ -3,7 +3,7 @@
 - Team: **It Hurts So Good**
 - Manager: **TJS2025**
 - Roster ID: **5**
-- Players: **25**
+- Players: **24**
 - Taxi: **0**
 - Reserve/IR: **3**
 
@@ -24,7 +24,6 @@
 - Cade Otton — TE — TB
 - Hunter Henry — TE — NE
 - Noah Fant — TE — NO
-- Travis Kelce — TE — KC
 - Davante Adams — WR — LAR — reserve/IR
 - Deebo Samuel Sr. — WR — SF
 - Demarcus Robinson — WR — SF
@@ -40,3 +39,4 @@
 - 2026 Round 3 (original roster 4)
 - 2026 Round 4 (original roster 5)
 - 2026 Round 4 (original roster 10)
+- 2027 Round 2 (original roster 2)
