@@ -3415,7 +3415,7 @@
         "starters": [
           "3163",
           "8228",
-          "8116",
+          "0",
           "9487",
           "5947",
           "7569",
@@ -7684,9 +7684,9 @@
           "11624",
           "11625",
           "11635",
+          "11648",
           "11786",
           "12474",
-          "12540",
           "12718",
           "13405",
           "4984",
@@ -7712,9 +7712,9 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
+          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
-          "12540": 0.0,
           "12718": 0.0,
           "13405": 0.0,
           "4984": 0.0,
@@ -8209,8 +8209,8 @@
           "8150",
           "8676",
           "9511",
-          "CAR",
           "GB",
+          "KC",
           "LAR"
         ],
         "players_points": {
@@ -8236,8 +8236,8 @@
           "8150": 0.0,
           "8676": 0.0,
           "9511": 0.0,
-          "CAR": 0.0,
           "GB": 0.0,
+          "KC": 0.0,
           "LAR": 0.0
         },
         "points": 0.0,
@@ -8253,7 +8253,7 @@
           "8150",
           "12522",
           "11792",
-          "GB"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -8501,15 +8501,15 @@
         "points": 0.0,
         "roster_id": 10,
         "starters": [
-          "9229",
+          "6797",
           "12507",
           "8136",
-          "8146",
+          "4983",
           "12526",
           "8144",
           "11604",
-          "4983",
-          "6797",
+          "8146",
+          "9229",
           "3451",
           "PHI"
         ],
@@ -8716,9 +8716,9 @@
           "11624",
           "11625",
           "11635",
+          "11648",
           "11786",
           "12474",
-          "12540",
           "12718",
           "13405",
           "4984",
@@ -8744,9 +8744,9 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
+          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
-          "12540": 0.0,
           "12718": 0.0,
           "13405": 0.0,
           "4984": 0.0,
@@ -9241,8 +9241,8 @@
           "8150",
           "8676",
           "9511",
-          "CAR",
           "GB",
+          "KC",
           "LAR"
         ],
         "players_points": {
@@ -9268,8 +9268,8 @@
           "8150": 0.0,
           "8676": 0.0,
           "9511": 0.0,
-          "CAR": 0.0,
           "GB": 0.0,
+          "KC": 0.0,
           "LAR": 0.0
         },
         "points": 0.0,
@@ -9280,12 +9280,12 @@
           "11586",
           "6794",
           "7525",
-          "13394",
-          "7694",
+          "13274",
+          "8130",
           "8150",
           "12522",
           "11792",
-          "CAR"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -9533,15 +9533,15 @@
         "points": 0.0,
         "roster_id": 10,
         "starters": [
-          "9229",
+          "6797",
           "12507",
           "8136",
-          "8146",
+          "4983",
           "12526",
           "8144",
           "11604",
-          "4983",
-          "6797",
+          "8146",
+          "9229",
           "3451",
           "PHI"
         ],
@@ -9748,9 +9748,9 @@
           "11624",
           "11625",
           "11635",
+          "11648",
           "11786",
           "12474",
-          "12540",
           "12718",
           "13405",
           "4984",
@@ -9776,9 +9776,9 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
+          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
-          "12540": 0.0,
           "12718": 0.0,
           "13405": 0.0,
           "4984": 0.0,
@@ -10273,8 +10273,8 @@
           "8150",
           "8676",
           "9511",
-          "CAR",
           "GB",
+          "KC",
           "LAR"
         ],
         "players_points": {
@@ -10300,8 +10300,8 @@
           "8150": 0.0,
           "8676": 0.0,
           "9511": 0.0,
-          "CAR": 0.0,
           "GB": 0.0,
+          "KC": 0.0,
           "LAR": 0.0
         },
         "points": 0.0,
@@ -10312,12 +10312,12 @@
           "11586",
           "6794",
           "7525",
-          "13394",
-          "7694",
+          "13274",
+          "8130",
           "8150",
           "12522",
           "11792",
-          "CAR"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -10565,15 +10565,15 @@
         "points": 0.0,
         "roster_id": 10,
         "starters": [
-          "9229",
+          "6797",
           "12507",
           "8136",
-          "8146",
+          "4983",
           "12526",
           "8144",
           "11604",
-          "4983",
-          "6797",
+          "8146",
+          "9229",
           "3451",
           "PHI"
         ],
@@ -10780,9 +10780,9 @@
           "11624",
           "11625",
           "11635",
+          "11648",
           "11786",
           "12474",
-          "12540",
           "12718",
           "13405",
           "4984",
@@ -10808,9 +10808,9 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
+          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
-          "12540": 0.0,
           "12718": 0.0,
           "13405": 0.0,
           "4984": 0.0,
@@ -11305,8 +11305,8 @@
           "8150",
           "8676",
           "9511",
-          "CAR",
           "GB",
+          "KC",
           "LAR"
         ],
         "players_points": {
@@ -11332,8 +11332,8 @@
           "8150": 0.0,
           "8676": 0.0,
           "9511": 0.0,
-          "CAR": 0.0,
           "GB": 0.0,
+          "KC": 0.0,
           "LAR": 0.0
         },
         "points": 0.0,
@@ -11344,12 +11344,12 @@
           "11586",
           "6794",
           "7525",
-          "13394",
-          "7694",
+          "13274",
+          "8130",
           "8150",
           "12522",
           "11792",
-          "CAR"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -11597,15 +11597,15 @@
         "points": 0.0,
         "roster_id": 10,
         "starters": [
-          "9229",
+          "6797",
           "12507",
           "8136",
-          "8146",
+          "4983",
           "12526",
           "8144",
           "11604",
-          "4983",
-          "6797",
+          "8146",
+          "9229",
           "3451",
           "PHI"
         ],
@@ -20455,7 +20455,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Irving",
       "nfl_team": "TB",
       "player_id": "11584",
@@ -20760,6 +20760,21 @@
       "nfl_team": "LAC",
       "player_id": "11647",
       "position": "RB",
+      "status": "Active",
+      "years_exp": 2
+    },
+    "11648": {
+      "age": 25,
+      "fantasy_positions": [
+        "QB"
+      ],
+      "first_name": "Kedon",
+      "full_name": "Kedon Slovis",
+      "injury_status": null,
+      "last_name": "Slovis",
+      "nfl_team": "ARI",
+      "player_id": "11648",
+      "position": "QB",
       "status": "Active",
       "years_exp": 2
     },
@@ -21085,7 +21100,7 @@
       ],
       "first_name": "Ollie",
       "full_name": "Ollie Gordon II",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "last_name": "Gordon II",
       "nfl_team": "MIA",
       "player_id": "12495",
@@ -21450,21 +21465,6 @@
       "last_name": "Noel",
       "nfl_team": "HOU",
       "player_id": "12536",
-      "position": "WR",
-      "status": "Inactive",
-      "years_exp": 1
-    },
-    "12540": {
-      "age": 25,
-      "fantasy_positions": [
-        "WR"
-      ],
-      "first_name": "Chimere",
-      "full_name": "Chimere Dike",
-      "injury_status": "IR",
-      "last_name": "Dike",
-      "nfl_team": "TEN",
-      "player_id": "12540",
       "position": "WR",
       "status": "Inactive",
       "years_exp": 1
@@ -22496,7 +22496,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Godwin Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Godwin Jr.",
       "nfl_team": "TB",
       "player_id": "4037",
@@ -22781,7 +22781,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Hockenson",
       "nfl_team": "MIN",
       "player_id": "5844",
@@ -24439,21 +24439,6 @@
       "status": null,
       "years_exp": null
     },
-    "CAR": {
-      "age": null,
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "first_name": "Carolina",
-      "full_name": null,
-      "injury_status": null,
-      "last_name": "Panthers",
-      "nfl_team": "CAR",
-      "player_id": "CAR",
-      "position": "DEF",
-      "status": null,
-      "years_exp": null
-    },
     "CHI": {
       "age": null,
       "fantasy_positions": [
@@ -24559,6 +24544,21 @@
       "status": null,
       "years_exp": null
     },
+    "KC": {
+      "age": null,
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "first_name": "Kansas City",
+      "full_name": null,
+      "injury_status": null,
+      "last_name": "Chiefs",
+      "nfl_team": "KC",
+      "player_id": "KC",
+      "position": "DEF",
+      "status": null,
+      "years_exp": null
+    },
     "LAR": {
       "age": null,
       "fantasy_positions": [
@@ -24657,8 +24657,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-16T10:19:28Z",
-    "source_fingerprint": "4b3baf1add3d7dde3dbee4e8df7a7835d88e91668e79ba0de9e8847bdb4494a8"
+    "last_changed_at": "2026-12-16T19:57:55Z",
+    "source_fingerprint": "be400aeee3fc6fa773252f9bf1595a1a363bb3b5c6815c22ed1404fb065bc1e1"
   },
   "teams": [
     {
@@ -24680,9 +24680,9 @@
         "11624",
         "11625",
         "11635",
+        "11648",
         "11786",
         "12474",
-        "12540",
         "12718",
         "13405",
         "4984",
@@ -25130,8 +25130,8 @@
         "8150",
         "8676",
         "9511",
-        "CAR",
         "GB",
+        "KC",
         "LAR"
       ],
       "reserve_ids": [
@@ -25161,12 +25161,12 @@
         "11586",
         "6794",
         "7525",
-        "13394",
-        "7694",
+        "13274",
+        "8130",
         "8150",
         "12522",
         "11792",
-        "CAR"
+        "KC"
       ],
       "taxi_ids": [],
       "team_name": "We Fly High"
@@ -25376,15 +25376,15 @@
         "wins": 5
       },
       "starter_ids": [
-        "9229",
+        "6797",
         "12507",
         "8136",
-        "8146",
+        "4983",
         "12526",
         "8144",
         "11604",
-        "4983",
-        "6797",
+        "8146",
+        "9229",
         "3451",
         "PHI"
       ],
@@ -31987,6 +31987,56 @@
       }
     ],
     "15": [
+      {
+        "adds": {
+          "11648": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1797447580720,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": {
+          "12540": 1
+        },
+        "leg": 15,
+        "metadata": null,
+        "roster_ids": [
+          1
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797447580720,
+        "transaction_id": "1439003087393001472",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "KC": 7
+        },
+        "consenter_ids": [
+          7
+        ],
+        "created": 1797439304216,
+        "creator": "473364581066993664",
+        "draft_picks": [],
+        "drops": {
+          "CAR": 7
+        },
+        "leg": 15,
+        "metadata": null,
+        "roster_ids": [
+          7
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797439304216,
+        "transaction_id": "1438968373219172352",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
