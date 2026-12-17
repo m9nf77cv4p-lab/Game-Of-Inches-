@@ -3415,7 +3415,7 @@
         "starters": [
           "3163",
           "8228",
-          "0",
+          "8116",
           "9487",
           "5947",
           "7569",
@@ -23861,7 +23861,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Watson",
       "nfl_team": "GB",
       "player_id": "8167",
@@ -24657,8 +24657,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-17T14:32:27Z",
-    "source_fingerprint": "966a27acc0959fd31ae2a8bc8082d892b2b3cd1c617c55c6dd9e72c7c3bcefca"
+    "last_changed_at": "2026-12-17T19:15:53Z",
+    "source_fingerprint": "2253560090cfa0e5a713d181cd14803c0bd02b2b17a6ce416b10e644d1318a52"
   },
   "teams": [
     {
