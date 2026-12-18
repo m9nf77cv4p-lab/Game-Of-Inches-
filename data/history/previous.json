@@ -20455,7 +20455,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Irving",
       "nfl_team": "TB",
       "player_id": "11584",
@@ -21250,7 +21250,7 @@
       ],
       "first_name": "Quinshon",
       "full_name": "Quinshon Judkins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Judkins",
       "nfl_team": "CLE",
       "player_id": "12512",
@@ -21896,7 +21896,7 @@
       ],
       "first_name": "Zachariah",
       "full_name": "Zachariah Branch",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Branch",
       "nfl_team": "ATL",
       "player_id": "13320",
@@ -23006,7 +23006,7 @@
       ],
       "first_name": "Joe",
       "full_name": "Joe Burrow",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Burrow",
       "nfl_team": "CIN",
       "player_id": "6770",
@@ -23111,7 +23111,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -23246,7 +23246,7 @@
       ],
       "first_name": "Trevor",
       "full_name": "Trevor Lawrence",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Lawrence",
       "nfl_team": "JAX",
       "player_id": "7523",
@@ -23336,7 +23336,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -24657,8 +24657,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-18T07:33:46Z",
-    "source_fingerprint": "dab60a297c3e6c9dcc7a310e2941f7e9c8e41856b1cca04dd6691cdf80604fb9"
+    "last_changed_at": "2026-12-18T19:04:34Z",
+    "source_fingerprint": "e32edf08b92d0134976e1c94bf27fb16aa7ae5edec6a956d2882402a641b5e12"
   },
   "teams": [
     {
