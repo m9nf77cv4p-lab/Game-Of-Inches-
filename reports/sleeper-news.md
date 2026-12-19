@@ -2,68 +2,110 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6192**
-- Newly captured: **34**
+- Stored stories: **6161**
+- Newly captured: **21**
 
 ## Latest news
 
-- **NEW — TreVeyon Henderson** — TreVeyon Henderson - Listed as questionable Monday (2026-12-19T20:16:00Z)
+- **NEW — Bucky Irving** — Bucky Irving - 'Positive communication' between team, player (2026-12-19T23:14:55Z)
+  - Jay Glazer of Fox Sports reported earlier Saturday that Irving has return to the Buccaneers' facility, and Garofolo's words back up head coach Todd Bowles' statement from Friday in which he said that the organization has "taken steps to ensure that [Irving] has been provided all the available resources." With Irving sidelined Sunday against the Saints, Sean Tucker and Josh Williams are set to split Tampa Bay's backfield.
+- **NEW — Bucky Irving** — Bucky Irving - Back at Tampa Bay facility (2026-12-19T22:39:22Z)
+  - Irving has been excused from Sunday's matchup with the Saints after a week in which he didn't practice following concerning social-media posts made Tuesday and Wednesday. Head coach Todd Bowles added Friday that the organization has "taken steps to ensure that [Irving] has been provided all the available resources." In Week 15 with Irving sidelined, Sean Tucker and Josh Williams will man the Buccaneers backfield.
+- **NEW — Samaje Perine** — Samaje Perine - May be trending toward playing Sunday (2026-12-19T22:20:54Z)
+  - Perine popped up on the injury report Thursday with a limited session due to a hip issue. He didn't practice at all Friday and entered the weekend deemed questionable to suit up. However, if Perine was trending toward not playing Sunday, the Bengals would have likely elevated a running back from the practice squad. With that in mind, fantasy managers who roster Perine have reason for optimism about his likelihood of suiting up, though he may not be at 100 percent if he does play and would presumably remain the backup to Chase Brown.
+- **NEW — Daniel Jones** — Daniel Jones - Elevated again ahead of Week 15 matchup (2026-12-19T22:12:17Z)
+  - It's the second straight week that Jones has been moved up to the active roster. He didn't play last Sunday against Cleveland, as Andy Dalton got the starting nod in the absence of Michael Penix (shoulder, IR). Head coach Kevin Stefanski has named Dalton the starter for this Sunday versus Washington, so Jones will watch the game from the sideline again unless Dalton is injured or pulled.
+- **NEW — Brian Robinson Jr.** — Brian Robinson - Activated from IR, clear for Sunday (2026-12-19T21:26:20Z)
+  - Ian Rapoport of NFL Network reported earlier Saturday that Atlanta was expected to make such a move, but the fact the running back now is in the clear for Week 15 action means he's good to go as the No. 2 RB behind Bijan Robinson on Sunday. Prior to landing on IR after Week 6 due to a hamstring injury, Brian Robinson had 53 carries for 211 yards and four touchdowns and five catches (on six targets) for 30 yards in six appearances.
+- **NEW — Jeremiyah Love** — Jeremiyah Love - Not activated from IR (2026-12-19T21:06:30Z)
+  - As Arizona emerged from its Week 14 bye, there was an expectation that Love would return to action in Week 15, but the tone from head coach Mike LaFleur became less optimistic as the week went on. Indeed, Love hasn't been cleared for game action and thus will set his sights on the team's next outing Sunday, Dec. 27, at New Orleans. Tyler Allgeier will continue to pace the Cardinals backfield this Sunday, with Bam Knight backing him up.
+- **NEW — Zach Charbonnet** — Zach Charbonnet - Active Saturday, as expected (2026-12-19T20:35:24Z)
+  - Charbonnet opened Week 15 prep with a rest day Tuesday before a knee issue was tacked on to the injury report midweek, which left him limited Wednesday and Thursday and questionable for Saturday's matchup. Head coach Mike Macdonald told Gregg Bell of Sports Radio 93.3 KJR Seattle on Thursday that Charbonnet was expected to play despite the injury, which now has been confirmed. Charbonnet should continue to lead the Seahawks backfield for a sixth straight game, which amounted to 100 touches for 464 yards from scrimmage and three total TDs in the previous five.
+- **NEW — DeMario Douglas** — DeMario Douglas - Questionable to play Kansas City (2026-12-19T20:29:31Z)
+  - Douglas' practice reps were limited during Week 15 prep due to ankle and hip injuries, and his official status may not be known until the Patriots announce their list of inactive players approximately 90 minutes before Monday's 8:15 p.m. ET kickoff. The Monday game will put fantasy managers in a tight spot, and if Douglas cannot play, then more snaps would be available for Mack Hollins, Efton Chism and Kyle Williams.
+- **TreVeyon Henderson** — TreVeyon Henderson - Listed as questionable Monday (2026-12-19T20:16:00Z)
   - Henderson opened Week 15 prep with back-to-back limited practices, but his full session Saturday opens the door for the second-year running back to be activated from injured reserve. Offensive coordinator Josh McDaniels noted Saturday that he is "eager to have [Henderson] back involved in the actual game," which hints at Henderson being available Monday, per Mike Reiss of ESPN.com. If cleared to return, Henderson would likely eat into some of Rhamondre Stevenson's snaps and touches on offense.
-- **NEW — Patrick Mahomes** — Patrick Mahomes II (hamstring) off injury report for Monday night (2026-12-19T20:15:39.909000Z)
+- **Patrick Mahomes** — Patrick Mahomes II (hamstring) off injury report for Monday night (2026-12-19T20:15:39.909000Z)
   - Source: https://www.fantasypros.com/nfl/news/627832/patrick-mahomes-ii-hamstring-off-injury-report-monday-night.php
-- **NEW — Rhamondre Stevenson** — Rhamondre Stevenson - Good to go for MNF (2026-12-19T20:06:37Z)
+- **Rhamondre Stevenson** — Rhamondre Stevenson - Good to go for MNF (2026-12-19T20:06:37Z)
   - Stevenson's practice reps were limited Thursday and Friday due to a knee injury, but his full session Saturday was enough for him to avoid an injury tag ahead of Monday night's game. He's operated as the Patriots' RB1 for most of the season, although his usage could take a hit if TreVeyon Henderson (illness) is activated from injured reserve ahead of Monday's contest.
-- **NEW — Brian Robinson Jr.** — Brian Robinson - Slated to return for Week 15 (2026-12-19T19:29:35Z)
+- **Brian Robinson Jr.** — Brian Robinson - Slated to return for Week 15 (2026-12-19T19:29:35Z)
   - Robinson is on the cusp from returning from a seven-game absence due to a hamstring injury and face the team that selected him in the third round of the 2022 NFL Draft. His return gives Atlanta another return option on kickoffs, and he should also reclaim his RB2 role behind Bijan Robinson.
-- **NEW — Patrick Mahomes** — Patrick Mahomes - No restrictions expected Monday (2026-12-19T19:16:18Z)
+- **Patrick Mahomes** — Patrick Mahomes - No restrictions expected Monday (2026-12-19T19:16:18Z)
   - Mahomes tweaked his left hamstring and knee during the Chiefs' 30-20 loss to the Bengals in Week 14. He was able to play through the injury and was a full participant in practice during Week 15 prep, and the expectation is that he won't have any restrictions for Monday's contest. Mahomes has completed 65.2 percent of his passes for 3,441 yards, 24 touchdowns and eight interceptions while turning 37 carries into 150 yards and a score through 13 games this season.
-- **NEW — Denzel Boston** — Denzel Boston - Clears protocol, still questionable (2026-12-19T19:07:56Z)
+- **Denzel Boston** — Denzel Boston - Clears protocol, still questionable (2026-12-19T19:07:56Z)
   - Boston drew the questionable tag after stringing together a DNP-DNP-LP practice log during Week 15 prep. The good news for the rookie second-rounder is that he's out of concussion protocol after passing an evaluation from an independent neurological consultant, but whether he plays Sunday may come down to how his quad feels after pregame warmups. Jerry Jeudy, Tylan Wallace and Malachi Corley would all be in line for more work on offense behind KC Concepcion if Boston cannot play against the Giants.
-- **NEW — Tommy DeVito** — Tommy DeVito (chest) listed questionable for Week 15 (2026-12-19T18:40:39.406000Z)
+- **Tommy DeVito** — Tommy DeVito (chest) listed questionable for Week 15 (2026-12-19T18:40:39.406000Z)
   - DeVito has been limited in practice with a chest injury. Patriots coach Mike Vrabel said the team expects DeVito to play. 
   - Source: https://www.fantasypros.com/nfl/news/627830/tommy-devito-chest-listed-questionable-week-15.php
-- **NEW — Kyle McCord** — Kyle McCord - Returning to backup duties for Week 15 (2026-12-19T18:40:00Z)
+- **Kyle McCord** — Kyle McCord - Returning to backup duties for Week 15 (2026-12-19T18:40:00Z)
   - McCord was the Dolphins' starter in each of the team's last five games while Willis was on IR recovering from a groin injury. In that five-game span, McCord completed 54.6 percent of his passes for 1,006 yards and a 3:3 TD:INT. Now that Willis is back in the fold, McCord will revert to backup duties while Brady Cook slides to the QB3 role.
-- **NEW — Malik Willis** — Malik Willis - Officially off IR, starting Sunday (2026-12-19T18:20:04Z)
+- **Malik Willis** — Malik Willis - Officially off IR, starting Sunday (2026-12-19T18:20:04Z)
   - Now that Willis is officially activated from IR, he will be available to start Sunday against the Packers, per Ian Rapoport of NFL Network. Willis appeared in 11 regular-season games for the Packers between 2024 and 2025 (including three starts). Kyle McCord will revert to backup duties now that Willis is back at the helm for the Dolphins.
-- **NEW — Tommy DeVito** — Tommy DeVito - Questionable to face Kansas City (2026-12-19T18:15:42Z)
+- **Tommy DeVito** — Tommy DeVito - Questionable to face Kansas City (2026-12-19T18:15:42Z)
   - DeVito's practice reps were limited during Week 15 prep due to rib and chest injuries that he sustained in Week 14 against Minnesota, and head coach Mike Vrabel told reporters Saturday that the Patriots are "hopeful" that there will be no setbacks for DeVito. If he is unable to play Monday, then the Patriots would have to turn the keys to the offense to rookie seventh-rounder Behren Morton.
-- **NEW — Malik Willis** — Malik Willis - Expected to face former team (2026-12-19T18:05:56Z)
+- **NEW — Sean Tucker** — Bucs to Dress Only Sean Tucker, Josh Williams vs. Saints (2026-12-19T18:11:22Z)
+  - Source: https://www.rotoballer.com/player-news/bucs-dress-only-sean-tucker-josh-williams-at-rb-vs-saints/2026405
+- **Malik Willis** — Malik Willis - Expected to face former team (2026-12-19T18:05:56Z)
   - The Dolphins have until 4:00 p.m. ET to activate players from injured reserve, but it appears as though Willis will be activated and take the field Sunday, which would result in Kyle McCord reverting to backup duties. Willis spent the last five games on IR while recovering from a groin injury, and he's progressed enough in his recovery to return and face the team he played for in 2024 and 2025. Prior to his injury, Willis completed 58.2 percent of his passes for 1,396 yards, six touchdowns and six interceptions and turned 38 carries into 232 yards (6.1 YPC) and three scores.
-- **NEW — Malik Willis** — Malik Willis (groin) activated from injured reserve  (2026-12-19T18:05:38.970000Z)
+- **Malik Willis** — Malik Willis (groin) activated from injured reserve  (2026-12-19T18:05:38.970000Z)
   - Willis is expected to start behind center after being sidelined since Week 9, offering dual-threat potential against the Green Bay Packers Sunday.
   - Source: https://www.fantasypros.com/nfl/news/627829/malik-willis-groin-activated-from-injured-reserve.php
 - **Trevor Lawrence** — Trevor Lawrence - Hopeful to return for Week 16 (2026-12-19T17:17:31Z)
   - Lawrence entered the league's concussion protocol following the Jaguars' 27-9 win over the Steelers on Monday. He was unable to practice in any capacity during Week 15 prep, which led to him being ruled out and Quinn Ewers named as the starter for Sunday's AFC South showdown. A return to practice, even as a limited participant, would indicate that Lawrence is progressing through the five-step concussion protocol.
 - **Spencer Shrader** — Spencer Shrader - Gets contract extension with Indianapolis (2026-12-19T17:05:25Z)
   - Per James Boyd of The Athletic, Shrader's extension means he'll be with the Colts through the 2029 season. He's gone 29-for-35 on field-goal attempts and 25-for-26 on extra-point tries through 13 games this season, and his 29 made field goals are tied for second most in the NFL behind Jason Sanders (35).
+- **NEW — Jeremiyah Love** — Jeremiyah Love to Miss Sixth Straight Game (2026-12-19T17:01:14Z)
+  - Source: https://www.rotoballer.com/player-news/jeremiyah-love-not-activated-ahead-of-jets-game/2026408
 - **Tommy DeVito** — Tommy DeVito - Practicing again Saturday (2026-12-19T16:59:55Z)
   - DeVito continues to work through rib and chest injuries that he sustained against the Vikings in Week 14. He was limited in the first two practices of Week 15 prep, and his status for Monday's game against the Chiefs should become more clear once the Patriots announce their injury designations Saturday. If DeVito is unable to play, then rookie seventh-rounder Behren Morton would be under center for the Patriots.
-- **NEW — George Pickens** — George Pickens Carries Risk In Week 15 Due To Tough Matchup (2026-12-19T15:20:15Z)
+- **NEW — Zach Charbonnet** — Zach Charbonnet Active Against Eagles (2026-12-19T16:18:30Z)
+  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-active-vs-eagles/2026327
+- **NEW — Rhamondre Stevenson** — Rhamondre Stevenson Good to Go for Monday Night Football (2026-12-19T16:01:16Z)
+  - Source: https://www.rotoballer.com/player-news/rhamondre-stevenson-good-to-go-for-monday-night-football/2026383
+- **NEW — J.K. Dobbins** — J.K. Dobbins a Touchdown-Dependent Flex in Week 15 (2026-12-19T15:57:15Z)
+  - Source: https://www.rotoballer.com/player-news/j-k-dobbins-a-touchdown-dependent-flex-in-week-15/2026372
+- **NEW — DeMario Douglas** — DeMario Douglas Questionable for Week 15 Against Chiefs (2026-12-19T15:49:23Z)
+  - Source: https://www.rotoballer.com/player-news/demario-douglas-questionable-for-week-15-against-chiefs/2026347
+- **NEW — TreVeyon Henderson** — TreVeyon Henderson Questionable to Return Monday Night (2026-12-19T15:38:31Z)
+  - Source: https://www.rotoballer.com/player-news/treveyon-henderson-tommy-devito-demario-douglas-questionable-for-mnf-rhamondre-stevenson/2026287
+- **NEW — Jake Ferguson** — Jake Ferguson Not Worth Starting In Week 15 (2026-12-19T15:38:26Z)
+  - Source: https://www.rotoballer.com/player-news/injury-riddled-jake-ferguson-not-worth-starting-in-week-15/2026331
+- **NEW — Brandon Aubrey** — Brandon Aubrey A Mid-Tier Kicker For Week 15 Matchup With Rams (2026-12-19T15:34:08Z)
+  - Source: https://www.rotoballer.com/player-news/brandon-aubrey-a-mid-tier-k1-for-week-15-matchup-with-rams/2026325
+- **NEW — Ryan Flournoy** — Ryan Flournoy Better Off Benched For Fantasy Football In Week 15 (2026-12-19T15:30:20Z)
+  - Source: https://www.rotoballer.com/player-news/ryan-flournoy-better-off-benched-for-fantasy-football-in-week-15/2026323
+- **NEW — Cam Little** — Cam Little Remains Among Top Kickers Despite Missing QB (2026-12-19T15:26:15Z)
+  - Source: https://www.rotoballer.com/player-news/cam-little-remains-among-top-kickers-despite-missing-qb/2026319
+- **NEW — Patrick Mahomes** — Patrick Mahomes Set to Face Patriots on Monday Night (2026-12-19T15:24:19Z)
+  - Source: https://www.rotoballer.com/player-news/patrick-mahomes-off-the-injury-report-vs-patriots/2026282
+- **NEW — Javonte Williams** — Javonte Williams Could See Huge Workload, Faces Tough Defense In Week 15 (2026-12-19T15:23:17Z)
+  - Source: https://www.rotoballer.com/player-news/javonte-williams-could-see-huge-workload-faces-tough-defense-in-week-15/2026316
+- **George Pickens** — George Pickens Carries Risk In Week 15 Due To Tough Matchup (2026-12-19T15:20:15Z)
   - Source: https://www.rotoballer.com/player-news/george-pickens-carries-risk-in-week-15-due-to-tough-matchup/2026314
-- **NEW — CeeDee Lamb** — CeeDee Lamb Faces Tough Defense, Still Must-Start Elite WR1 (2026-12-19T15:17:15Z)
+- **CeeDee Lamb** — CeeDee Lamb Faces Tough Defense, Still a Must-Start Elite WR1 (2026-12-19T15:17:15Z)
   - Source: https://www.rotoballer.com/player-news/ceedee-lamb-faces-tough-defense-still-must-start-elite-wr1/2026310
-- **NEW — Rashee Rice** — Rashee Rice Tough To Trust Against Patriots (2026-12-19T15:15:16Z)
+- **Rashee Rice** — Rashee Rice Tough To Trust Against Patriots (2026-12-19T15:15:16Z)
   - Source: https://www.rotoballer.com/player-news/rashee-rice-tough-to-trust-against-patriots/2026306
-- **NEW — Jameson Williams** — Jameson Williams Still Expected to Play Sunday Night (2026-12-19T15:14:21Z)
+- **Jameson Williams** — Jameson Williams Still Expected to Play Sunday Night (2026-12-19T15:14:21Z)
   - Source: https://www.rotoballer.com/player-news/jameson-williams-traveling-separately-for-personal-reasons-remains-available-sunday/2026276
-- **NEW — Josh Downs** — Josh Downs Looking To Bounce Back Against New England (2026-12-19T15:12:30Z)
+- **Josh Downs** — Josh Downs Looking To Bounce Back Against New England (2026-12-19T15:12:30Z)
   - Source: https://www.rotoballer.com/player-news/josh-downs-looking-to-bounce-back-against-new-england/2026303
-- **NEW — Travis Kelce** — Travis Kelce With A Tough Matchup To Start Fantasy Playoffs (2026-12-19T15:11:15Z)
+- **Travis Kelce** — Travis Kelce has A Tough Matchup To Start Fantasy Playoffs (2026-12-19T15:11:15Z)
   - Source: https://www.rotoballer.com/player-news/travis-kelce-with-a-tough-matchup-to-start-fantasy-playoffs/2026301
-- **NEW — Emmett Johnson** — Emmett Johnson Could Be Limited To Backup Duties Against Patriots (2026-12-19T15:10:15Z)
+- **Emmett Johnson** — Emmett Johnson Could Be Limited To Backup Duties Against Patriots (2026-12-19T15:10:15Z)
   - Source: https://www.rotoballer.com/player-news/emmett-johnson-could-be-limited-to-backup-duties-against-patriots/2026299
-- **NEW — Kenneth Walker III** — Kenneth Walker Could Gash Patriots Defense In Week 15 (2026-12-19T15:08:30Z)
+- **Kenneth Walker III** — Kenneth Walker Could Gash Patriots Defense In Week 15 (2026-12-19T15:08:30Z)
   - Source: https://www.rotoballer.com/player-news/kenneth-walker-could-gash-patriots-defense-in-week-15/2026297
-- **NEW — Dak Prescott** — Dak Prescott A Mid-To-Low-End QB1 For Week 15 (2026-12-19T15:03:21Z)
+- **Dak Prescott** — Dak Prescott A Mid-To-Low-End QB1 For Week 15 (2026-12-19T15:03:21Z)
   - Source: https://www.rotoballer.com/player-news/dak-prescott-a-mid-to-low-end-qb1-for-week-15/2026290
-- **NEW — Caleb Douglas** — Caleb Douglas a Week 15 Waiver Target With Flex Appeal (2026-12-19T15:01:19Z)
+- **Caleb Douglas** — Caleb Douglas a Week 15 Waiver Target With Flex Appeal (2026-12-19T15:01:19Z)
   - Source: https://www.rotoballer.com/player-news/caleb-douglas-a-week-15-waiver-target-with-flex-appeal/2026285
-- **NEW — Brian Robinson Jr.** — Brian Robinson Jr. Expected to Return Against Commanders (2026-12-19T14:52:16Z)
+- **Brian Robinson Jr.** — Brian Robinson Jr. Expected to Return Against Commanders (2026-12-19T14:52:16Z)
   - Source: https://www.rotoballer.com/player-news/brian-robinson-jr-activated-from-injured-reserve-set-to-play-sunday-vs-commanders/2026262
-- **NEW — Spencer Shrader** — Spencer Shrader An Elite K1 For Fantasy Football In Week 15 (2026-12-19T14:37:20Z)
+- **Spencer Shrader** — Spencer Shrader An Elite K1 For Fantasy Football In Week 15 (2026-12-19T14:37:20Z)
   - Source: https://www.rotoballer.com/player-news/spencer-shrader-an-elite-k1-for-fantasy-football-in-week-15/2026265
-- **NEW — Cade Otton** — Cade Otton Worth a Waiver Claim in 12-Team PPR Leagues (2026-12-19T14:31:15Z)
+- **Cade Otton** — Cade Otton Worth a Waiver Claim in 12-Team PPR Leagues (2026-12-19T14:31:15Z)
   - Source: https://www.rotoballer.com/player-news/cade-otton-worth-a-waiver-claim-in-12-team-ppr-leagues/2026260
 - **Zach Charbonnet** — Zach Charbonnet (knee) will play Saturday (2026-12-19T14:30:37.845000Z)
   - Charbonnet entered the weekend carrying a questionable designation, but progressed enough to be cleared to take the field. The running back will likely lead the Seattle backfield attack against an inconsistent Philadelphia Eagles defense Saturday.
@@ -71,23 +113,23 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Patrick Mahomes** — Patrick Mahomes II (knee/hamstring) expected to play Monday (2026-12-19T14:30:37.833000Z)
   - Mahomes II received multiple opinions on a Grade 1 hamstring strain suffered in a loss to the Cincinnati Bengals according to Pelissero, with the superstar quarterback poised to be behind center barring any setbacks against the Patriots Monday night.
   - Source: https://www.fantasypros.com/nfl/news/627798/patrick-mahomes-ii-kneehamstring-expected-to-play-monday.php
-- **NEW — Tyler Warren** — Tyler Warren A Mid-Tier TE2 With Upside For Week 15 Fantasy Football (2026-12-19T14:25:15Z)
+- **Tyler Warren** — Tyler Warren A Mid-Tier TE2 With Upside For Week 15 Fantasy Football (2026-12-19T14:25:15Z)
   - Source: https://www.rotoballer.com/player-news/tyler-warren-a-mid-tier-te2-with-upside-for-week-15-fantasy-football/2026257
-- **NEW — Denzel Boston** — Denzel Boston Clears Concussion Protocol, Remains Questionable (2026-12-19T14:22:17Z)
+- **Denzel Boston** — Denzel Boston Clears Concussion Protocol, Remains Questionable (2026-12-19T14:22:17Z)
   - Source: https://www.rotoballer.com/player-news/denzel-boston-cleared-concussion-protocol-remains-questionable/2026238
-- **NEW — Jonathan Taylor** — Jonathan Taylor An Elite RB1 In Solid Week 15 Matchup (2026-12-19T14:09:14Z)
+- **Jonathan Taylor** — Jonathan Taylor An Elite RB1 In Solid Week 15 Matchup (2026-12-19T14:09:14Z)
   - Source: https://www.rotoballer.com/player-news/jonathan-taylor-an-elite-rb1-in-solid-week-15-matchup/2026242
-- **NEW — Tre Tucker** — Tre Tucker a Last-Minute Waiver Option for Fantasy Managers Chasing Upside (2026-12-19T14:01:12Z)
+- **Tre Tucker** — Tre Tucker a Last-Minute Waiver Option for Fantasy Managers Chasing Upside (2026-12-19T14:01:12Z)
   - Source: https://www.rotoballer.com/player-news/tre-tucker-a-last-minute-waiver-option-for-fantasy-managers-chasing-upside/2026236
-- **NEW — Zachariah Branch** — Zachariah Branch's Volume Trending Up but Still a Risky Option at WR (2026-12-19T13:56:14Z)
+- **Zachariah Branch** — Zachariah Branch's Volume Trending Up but Still a Risky Option at WR (2026-12-19T13:56:14Z)
   - Source: https://www.rotoballer.com/player-news/zachariah-branchs-volume-trending-up-but-still-a-risky-option-at-wr/2026231
-- **NEW — TreVeyon Henderson** — TreVeyon Henderson Activation Decision Expected Sunday (2026-12-19T13:50:49Z)
+- **TreVeyon Henderson** — TreVeyon Henderson Activation Decision Expected Sunday (2026-12-19T13:50:49Z)
   - Source: https://www.rotoballer.com/player-news/treveyon-henderson-activation-decision-coming-sunday/2026207
-- **NEW — Brenton Strange** — Brenton Strange a Low-End TE2 With Backup QB (2026-12-19T13:40:15Z)
+- **Brenton Strange** — Brenton Strange a Low-End TE2 With Backup QB (2026-12-19T13:40:15Z)
   - Source: https://www.rotoballer.com/player-news/brenton-strange-a-low-end-te2-with-backup-qb/2026215
-- **NEW — De'Zhaun Stribling** — De'Zhaun Stribling a Look-Ahead Waiver Consideration (2026-12-19T13:38:15Z)
+- **De'Zhaun Stribling** — De'Zhaun Stribling a Look-Ahead Waiver Consideration (2026-12-19T13:38:15Z)
   - Source: https://www.rotoballer.com/player-news/dezhaun-stribling-a-look-ahead-waiver-consideration/2026212
-- **NEW — Harrison Wallace III** — Harrison Wallace III a Priority Stash for the Fantasy Playoffs (2026-12-19T13:37:15Z)
+- **Harrison Wallace III** — Harrison Wallace III a Priority Stash for the Fantasy Playoffs (2026-12-19T13:37:15Z)
   - Source: https://www.rotoballer.com/player-news/harrison-wallace-iii-a-priority-stash-for-the-fantasy-playoffs/2026210
 - **Jahan Dotson** — Jahan Dotson a Low-Ceiling Flex Play in Deep Leagues for Week 15 (2026-12-19T12:22:15Z)
   - Source: https://www.rotoballer.com/player-news/jahan-dotson-a-low-ceiling-flex-play-in-deep-leagues-for-week-15/2026158
@@ -169,45 +211,3 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Source: https://www.rotoballer.com/player-news/justice-hill-has-been-productive-in-limited-opportunities/2025991
 - **Jared Goff** — Jared Goff a Player to Avoid in Tough Week 15 Matchup (2026-12-19T10:53:17Z)
   - Source: https://www.rotoballer.com/player-news/jared-goff-a-player-to-avoid-in-tough-week-15-matchup/2025980
-- **Shedeur Sanders** — Shedeur Sanders Has Tough Matchup In Week 15 (2026-12-19T10:51:15Z)
-  - Source: https://www.rotoballer.com/player-news/shedeur-sanders-has-tough-matchup-in-week-15/2025974
-- **Konata Mumpfield** — Konata Mumpfield Continues to Operate as No. 1 Wideout for Rams (2026-12-19T10:45:30Z)
-  - Source: https://www.rotoballer.com/player-news/konata-mumpfield-continues-to-operate-as-no-1-wideout-for-rams/2025961
-- **Travis Etienne Jr.** — Travis Etienne Jr. Looks to Get More Involved Against Buccaneers (2026-12-19T10:39:44Z)
-  - Source: https://www.rotoballer.com/player-news/travis-etienne-jr-looks-to-get-more-involved-against-buccaneers/2025947
-- **Trevor Lawrence** — Trevor Lawrence Hopeful to Return in Week 16 Vs. Cowboys (2026-12-19T10:33:58Z)
-  - Source: https://www.rotoballer.com/player-news/trevor-lawrence-hopeful-to-return-next-week/2025917
-- **Anthony Richardson Sr.** — Anthony Richardson Sr. is a Strong Streaming Option Vs. Titans (2026-12-19T10:28:23Z)
-  - Source: https://www.rotoballer.com/player-news/anthony-richardson-sr-is-a-strong-streaming-option-vs-titans/2025932
-- **Omar Cooper Jr.** — Omar Cooper Jr. Back in the Flex Mix in Deeper Leagues (2026-12-19T10:25:11Z)
-  - Source: https://www.rotoballer.com/player-news/omar-cooper-jr-back-in-the-flex-mix-in-deeper-leagues/2025927
-- **Adonai Mitchell** — Adonai Mitchell a Touchdown-Dependent Flex Against the Cardinals (2026-12-19T10:23:19Z)
-  - Source: https://www.rotoballer.com/player-news/adonai-mitchell-a-touchdown-dependent-flex-against-the-cardinals/2025925
-- **Garrett Wilson** — Garrett Wilson Still a WR2 Despite Red-Zone Struggles (2026-12-19T10:22:20Z)
-  - Source: https://www.rotoballer.com/player-news/garrett-wilson-still-a-wr2-despite-red-zone-struggles/2025923
-- **Braelon Allen** — Braelon Allen Worth a Flex Spot Against Arizona (2026-12-19T10:20:19Z)
-  - Source: https://www.rotoballer.com/player-news/braelon-allen-worth-a-flex-spot-against-arizona/2025920
-- **Breece Hall** — Breece Hall a Better Bet in PPR Leagues Against Arizona (2026-12-19T10:19:13Z)
-  - Source: https://www.rotoballer.com/player-news/breece-hall-a-better-bet-in-ppr-leagues-against-arizona/2025915
-- **Geno Smith** — Geno Smith a Superflex Option Against the Cardinals (2026-12-19T10:17:16Z)
-  - Source: https://www.rotoballer.com/player-news/geno-smith-a-superflex-option-against-the-cardinals/2025911
-- **Spencer Rattler** — Spencer Rattler Looks to Build on Career Day Against Buccaneers (2026-12-19T10:16:16Z)
-  - Source: https://www.rotoballer.com/player-news/spencer-rattler-looks-to-build-on-career-day-against-buccaneers/2025906
-- **Jaylen Waddle** — Jaylen Waddle Cleared for Week 15 With WR3 Appeal (2026-12-19T10:07:16Z)
-  - Source: https://www.rotoballer.com/player-news/jaylen-waddle-cleared-for-week-15-with-wr3-appeal/2025890
-- **Pat Bryant** — Pat Bryant Looks Like Denver's Best Fantasy Receiver in Week 15 (2026-12-19T10:06:16Z)
-  - Source: https://www.rotoballer.com/player-news/pat-bryant-looks-like-denvers-best-fantasy-receiver-in-week-15/2025888
-- **RJ Harvey** — RJ Harvey's Receiving Role Puts Him in the RB2 Mix (2026-12-19T10:05:27Z)
-  - Source: https://www.rotoballer.com/player-news/rj-harveys-receiving-role-puts-him-in-the-rb2-mix/2025886
-- **Jonah Coleman** — Jonah Coleman an RB1 in Rematch With the Raiders (2026-12-19T10:05:23Z)
-  - Source: https://www.rotoballer.com/player-news/jonah-coleman-an-rb1-in-rematch-with-the-raiders/2025884
-- **Bo Nix** — Bo Nix a Risky Streamer Despite Favorable Matchup in Las Vegas (2026-12-19T10:03:28Z)
-  - Source: https://www.rotoballer.com/player-news/bo-nix-a-risky-streamer-despite-favorable-matchup-in-las-vegas/2025881
-- **Drake Maye** — Drake Maye Sheds Walking Boot, Will be on Sideline vs. Chiefs (2026-12-19T09:57:16Z)
-  - Source: https://www.rotoballer.com/player-news/drake-maye-sheds-walking-boot-will-be-on-sideline-vs-chiefs/2025847
-- **Patrick Mahomes** — Patrick Mahomes Expected to Start Monday vs. Patriots (2026-12-19T09:47:17Z)
-  - Source: https://www.rotoballer.com/player-news/patrick-mahomes-hamstring-expected-to-start-monday-vs-patriots/2025843
-- **Zach Charbonnet** — Zach Charbonnet Good to Go for Week 15 (2026-12-19T09:36:20Z)
-  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-knee-questionable-good-to-go-vs-eagles/2025841
-- **Ted Hurst III** — Ted Hurst III Emerging as a High-Upside Wide Receiver Streamer (2026-12-19T09:30:20Z)
-  - Source: https://www.rotoballer.com/player-news/ted-hurst-iii-emerging-as-a-high-upside-wide-receiver-streamer/2025850

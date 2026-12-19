@@ -23456,7 +23456,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Stevenson",
       "nfl_team": "NE",
       "player_id": "7611",
@@ -23821,7 +23821,7 @@
       "nfl_team": "ATL",
       "player_id": "8154",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 4
     },
     "8155": {
@@ -23846,12 +23846,12 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": "IR",
+      "injury_status": null,
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
       "position": "QB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 4
     },
     "8167": {
@@ -24657,8 +24657,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-19T01:42:24Z",
-    "source_fingerprint": "b23d965cbeb275b476f5f9a979a18487f821c43dda01de6a8c1dd77215813f60"
+    "last_changed_at": "2026-12-19T20:29:32Z",
+    "source_fingerprint": "c5b1372dcc19d5e793cc3e0ff7e56979f1e22654e4a856788a3ad89a750798b3"
   },
   "teams": [
     {
