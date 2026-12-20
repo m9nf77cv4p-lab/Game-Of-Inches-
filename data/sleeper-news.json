@@ -1,29 +1,20 @@
 {
-  "last_checked_at": "2026-12-19T23:23:14Z",
+  "last_checked_at": "2026-12-20T02:04:31Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 299,
   "new_story_ids": [
-    "nfl|11533|rotoballer|231396|1797694448000",
-    "nfl|11584|rotowire|654073|1797719962000",
-    "nfl|11584|rotowire|654079|1797722095000",
-    "nfl|11783|rotoballer|231394|1797694220000",
-    "nfl|11786|rotoballer|231391|1797693975000",
-    "nfl|12529|rotoballer|231398|1797694711000",
-    "nfl|13287|rotoballer|231405|1797699674000",
-    "nfl|13287|rotowire|654060|1797714390000",
-    "nfl|4046|rotoballer|231392|1797693859000",
-    "nfl|4147|rotowire|654070|1797718854000",
-    "nfl|5870|rotowire|654069|1797718337000",
-    "nfl|6806|rotoballer|231402|1797695835000",
-    "nfl|7588|rotoballer|231393|1797693797000",
-    "nfl|7611|rotoballer|231401|1797696076000",
-    "nfl|8110|rotoballer|231399|1797694706000",
-    "nfl|8154|rotowire|654061|1797715580000",
-    "nfl|9501|rotoballer|231400|1797695363000",
-    "nfl|9501|rotowire|654051|1797712171000",
-    "nfl|9506|rotoballer|231406|1797703882000",
-    "nfl|9753|rotoballer|231403|1797697110000",
-    "nfl|9753|rotowire|654052|1797712524000"
+    "nfl|11557|rotowire|654111|1797727634000",
+    "nfl|11557|rotowire|654127|1797730328000",
+    "nfl|11557|rotowire|654134|1797731114000",
+    "nfl|11584|rotoballer|231408|1797704780000",
+    "nfl|4147|rotoballer|231409|1797705343000",
+    "nfl|4866|fantasy_pros|627854|1797724841351",
+    "nfl|4866|rotoballer|231410|1797705740000",
+    "nfl|4866|rotowire|654082|1797723327000",
+    "nfl|7525|rotowire|654098|1797726016000",
+    "nfl|7525|rotowire|654100|1797726305000",
+    "nfl|9753|fantasy_pros|627860|1797727541783",
+    "nfl|9753|rotowire|654105|1797727103000"
   ],
   "schema_version": 1,
   "source": {
@@ -34,10 +25,192 @@
   },
   "stories": [
     {
-      "analysis": "Jay Glazer of Fox Sports reported earlier Saturday that Irving has return to the Buccaneers' facility, and Garofolo's words back up head coach Todd Bowles' statement from Friday in which he said that the organization has \"taken steps to ensure that [Irving] has been provided all the available resources.\" With Irving sidelined Sunday against the Saints, Sean Tucker and Josh Williams are set to split Tampa Bay's backfield.",
+      "analysis": "This at least suggests Milton avoided a fracture, but Milton's availability for Week 16 against Houston next Thursday remains very much up in the air. The Eagles' starting quarterback was carted off Saturday against Seattle after hurting his left ankle midway through the fourth quarter, and the fact that he was still in pain following the contest suggests that the issue could be more than minor. Milton's follow-up evaluation should provide more clarity on whether Tanner McKee might need to step in.",
+      "description": "Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports.",
+      "metadata": {
+        "analysis": "This at least suggests Milton avoided a fracture, but Milton's availability for Week 16 against Houston next Thursday remains very much up in the air. The Eagles' starting quarterback was carted off Saturday against Seattle after hurting his left ankle midway through the fourth quarter, and the fact that he was still in pain following the contest suggests that the issue could be more than minor. Milton's follow-up evaluation should provide more clarity on whether Tanner McKee might need to step in.",
+        "description": "Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports.",
+        "title": "Joe Milton - Expects to know more about injury Sunday",
+        "topic_id": "1440193683784761344"
+      },
+      "nfl_team": "PHI",
+      "player_id": "11557",
+      "player_name": "Joe Milton",
+      "position": "QB",
+      "published": 1797731114000,
+      "source": "rotowire",
+      "source_key": "654134",
+      "story_id": "nfl|11557|rotowire|654134|1797731114000",
+      "title": "Joe Milton - Expects to know more about injury Sunday",
+      "url": null
+    },
+    {
+      "analysis": "Milton couldn't finish Saturday's game after suffering a left ankle injury on a sack in the fourth quarter. He appeared to have trouble putting weight on the ankle and was ultimately carted to the locker room before being deemed questionable by the Eagles. The quarterback's use of crutches following the contest obviously doesn't provoke optimism, though it's at least a positive that he isn't in a walking boot. The Eagles have yet to offer an update on Milton, but if he's unable to suit up next Thursday against Houston, Tanner McKee would likely start at quarterback.",
+      "description": "Milton was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports.",
+      "metadata": {
+        "analysis": "Milton couldn't finish Saturday's game after suffering a left ankle injury on a sack in the fourth quarter. He appeared to have trouble putting weight on the ankle and was ultimately carted to the locker room before being deemed questionable by the Eagles. The quarterback's use of crutches following the contest obviously doesn't provoke optimism, though it's at least a positive that he isn't in a walking boot. The Eagles have yet to offer an update on Milton, but if he's unable to suit up next Thursday against Houston, Tanner McKee would likely start at quarterback.",
+        "description": "Milton was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports.",
+        "title": "Joe Milton - Using crutches postgame",
+        "topic_id": "1440189908412014592"
+      },
+      "nfl_team": "PHI",
+      "player_id": "11557",
+      "player_name": "Joe Milton",
+      "position": "QB",
+      "published": 1797730328000,
+      "source": "rotowire",
+      "source_key": "654127",
+      "story_id": "nfl|11557|rotowire|654127|1797730328000",
+      "title": "Joe Milton - Using crutches postgame",
+      "url": null
+    },
+    {
+      "analysis": "Milton visited the sideline tent in the fourth quarter and then was carted to the locker room appearing to favor his left ankle, after which he was deemed questionable to return. He was 16-for-24 passing for 235 yards, one touchdown and no interceptions and added three carries for 34 yards and another TD before exiting. Tanner McKee is the next player up at quarterback for the Eagles.",
+      "description": "Milton suffered an ankle injury during Saturday's game against the Seahawks, EJ Smith of The Philadelphia Inquirer reports.",
+      "metadata": {
+        "analysis": "Milton visited the sideline tent in the fourth quarter and then was carted to the locker room appearing to favor his left ankle, after which he was deemed questionable to return. He was 16-for-24 passing for 235 yards, one touchdown and no interceptions and added three carries for 34 yards and another TD before exiting. Tanner McKee is the next player up at quarterback for the Eagles.",
+        "description": "Milton suffered an ankle injury during Saturday's game against the Seahawks, EJ Smith of The Philadelphia Inquirer reports.",
+        "title": "Joe Milton - Questionable to return",
+        "topic_id": "1440178581660516352"
+      },
+      "nfl_team": "PHI",
+      "player_id": "11557",
+      "player_name": "Joe Milton",
+      "position": "QB",
+      "published": 1797727634000,
+      "source": "rotowire",
+      "source_key": "654111",
+      "story_id": "nfl|11557|rotowire|654111|1797727634000",
+      "title": "Joe Milton - Questionable to return",
+      "url": null
+    },
+    {
+      "analysis": "Charbonnet headed to the locker room midway through the fourth quarter, rushing 15 times for 60 yards and catching one of his two targets for seven yards prior to exiting. Emanuel Wilson takes over RB1 duties for head coach Mike Macdonald against the Eagles.",
+      "description": "Zach Charbonnet (concussion) has been ruled out for the remainder of Saturday's matchup between the Seattle Seahawks and Philadelphia Eagles according to Mike Garafolo.",
+      "metadata": {
+        "analysis": "Charbonnet headed to the locker room midway through the fourth quarter, rushing 15 times for 60 yards and catching one of his two targets for seven yards prior to exiting. Emanuel Wilson takes over RB1 duties for head coach Mike Macdonald against the Eagles.",
+        "description": "Zach Charbonnet (concussion) has been ruled out for the remainder of Saturday's matchup between the Seattle Seahawks and Philadelphia Eagles according to Mike Garafolo.",
+        "title": "Zach Charbonnet (concussion) ruled out Saturday",
+        "topic_id": "1440177329174216704",
+        "url": "https://www.fantasypros.com/nfl/news/627860/zach-charbonnet-concussion-ruled-out-saturday.php"
+      },
+      "nfl_team": "SEA",
+      "player_id": "9753",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "published": 1797727541783,
+      "source": "fantasy_pros",
+      "source_key": "627860",
+      "story_id": "nfl|9753|fantasy_pros|627860|1797727541783",
+      "title": "Zach Charbonnet (concussion) ruled out Saturday",
+      "url": "https://www.fantasypros.com/nfl/news/627860/zach-charbonnet-concussion-ruled-out-saturday.php"
+    },
+    {
+      "analysis": "Charbonnet was seen walking slowly to the locker room in the middle of the fourth quarter before the Seahawks announced that he was ruled out. He'll finish Week 15 action with 15 carries for 60 yards and one catch (on two targets) for seven yards. Emanuel Wilson likely will assume most of the backfield work for the Seahawks for as long as Charbonnet is sidelined.",
+      "description": "Charbonnet suffered a concussion during Saturday's game at Philadelphia.",
+      "metadata": {
+        "analysis": "Charbonnet was seen walking slowly to the locker room in the middle of the fourth quarter before the Seahawks announced that he was ruled out. He'll finish Week 15 action with 15 carries for 60 yards and one catch (on two targets) for seven yards. Emanuel Wilson likely will assume most of the backfield work for the Seahawks for as long as Charbonnet is sidelined.",
+        "description": "Charbonnet suffered a concussion during Saturday's game at Philadelphia.",
+        "title": "Zach Charbonnet - Suffers concussion in Week 15",
+        "topic_id": "1440176065782755329"
+      },
+      "nfl_team": "SEA",
+      "player_id": "9753",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "published": 1797727103000,
+      "source": "rotowire",
+      "source_key": "654105",
+      "story_id": "nfl|9753|rotowire|654105|1797727103000",
+      "title": "Zach Charbonnet - Suffers concussion in Week 15",
+      "url": null
+    },
+    {
+      "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with tram trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
+      "description": "Smith (back) returned to Saturday's game against the Seahawks, Brooks Kubena of The Athletic reports.",
+      "metadata": {
+        "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with tram trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
+        "description": "Smith (back) returned to Saturday's game against the Seahawks, Brooks Kubena of The Athletic reports.",
+        "title": "DeVonta Smith - Back in Saturday's game",
+        "topic_id": "1440173549456232448"
+      },
+      "nfl_team": "PHI",
+      "player_id": "7525",
+      "player_name": "DeVonta Smith",
+      "position": "WR",
+      "published": 1797726305000,
+      "source": "rotowire",
+      "source_key": "654100",
+      "story_id": "nfl|7525|rotowire|654100|1797726305000",
+      "title": "DeVonta Smith - Back in Saturday's game",
+      "url": null
+    },
+    {
+      "analysis": "Smith was slow to get to his feet after a bang-bang play with Seahawks CB Devon Witherspoon early in the fourth quarter. Smith walked slowly to the sideline but avoided the blue medical tent while getting examined by team trainers. At the time of his exit, he had three catches (on five targets) for 87 yards and one touchdown.",
+      "description": "Smith took a big hit during Saturday's game versus the Seahawks and was favoring his back on the sideline afterward, Brooks Kubena of The Athletic reports.",
+      "metadata": {
+        "analysis": "Smith was slow to get to his feet after a bang-bang play with Seahawks CB Devon Witherspoon early in the fourth quarter. Smith walked slowly to the sideline but avoided the blue medical tent while getting examined by team trainers. At the time of his exit, he had three catches (on five targets) for 87 yards and one touchdown.",
+        "description": "Smith took a big hit during Saturday's game versus the Seahawks and was favoring his back on the sideline afterward, Brooks Kubena of The Athletic reports.",
+        "title": "DeVonta Smith - May have back injury",
+        "topic_id": "1440172290842062848"
+      },
+      "nfl_team": "PHI",
+      "player_id": "7525",
+      "player_name": "DeVonta Smith",
+      "position": "WR",
+      "published": 1797726016000,
+      "source": "rotowire",
+      "source_key": "654098",
+      "story_id": "nfl|7525|rotowire|654098|1797726016000",
+      "title": "DeVonta Smith - May have back injury",
+      "url": null
+    },
+    {
+      "analysis": "Barkley looked to be favoring his arm after being tackled awkwardly in the first half, rushing 11 times for 37 yards and catching both of his targets for 19 yards prior to exiting. Will Shipley and Tank Bigsby will handle RB1 duties for head coach Nick Sirianni.",
+      "description": "Saquon Barkley (stinger) has been ruled out for the remainder of Saturday's contest between the Philadelphia Eagles and Seattle Seahawks according to Adam Schefter.",
+      "metadata": {
+        "analysis": "Barkley looked to be favoring his arm after being tackled awkwardly in the first half, rushing 11 times for 37 yards and catching both of his targets for 19 yards prior to exiting. Will Shipley and Tank Bigsby will handle RB1 duties for head coach Nick Sirianni.",
+        "description": "Saquon Barkley (stinger) has been ruled out for the remainder of Saturday's contest between the Philadelphia Eagles and Seattle Seahawks according to Adam Schefter.",
+        "title": "Saquon Barkley (stinger) ruled out Saturday",
+        "topic_id": "1440166002749886464",
+        "url": "https://www.fantasypros.com/nfl/news/627854/saquon-barkley-stinger-ruled-out-saturday.php"
+      },
+      "nfl_team": "PHI",
+      "player_id": "4866",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "published": 1797724841351,
+      "source": "fantasy_pros",
+      "source_key": "627854",
+      "story_id": "nfl|4866|fantasy_pros|627854|1797724841351",
+      "title": "Saquon Barkley (stinger) ruled out Saturday",
+      "url": "https://www.fantasypros.com/nfl/news/627854/saquon-barkley-stinger-ruled-out-saturday.php"
+    },
+    {
+      "analysis": "This marks the third official stinger that Barkley has sustained this season after he was tackled hard into the turf late in the second quarter. He'll finish Week 15 with 11 carries for 37 yards and two catches (on two targets) for 19 yards. Will Shipley and Tank Bigsby will split the Eagles backfield for the rest of Saturday's contest.",
+      "description": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.",
+      "metadata": {
+        "analysis": "This marks the third official stinger that Barkley has sustained this season after he was tackled hard into the turf late in the second quarter. He'll finish Week 15 with 11 carries for 37 yards and two catches (on two targets) for 19 yards. Will Shipley and Tank Bigsby will split the Eagles backfield for the rest of Saturday's contest.",
+        "description": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.",
+        "title": "Saquon Barkley - Won't return Saturday",
+        "topic_id": "1440160963759198208"
+      },
+      "nfl_team": "PHI",
+      "player_id": "4866",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "published": 1797723327000,
+      "source": "rotowire",
+      "source_key": "654082",
+      "story_id": "nfl|4866|rotowire|654082|1797723327000",
+      "title": "Saquon Barkley - Won't return Saturday",
+      "url": null
+    },
+    {
+      "analysis": "Jay Glazer of Fox Sports reported earlier Saturday that Irving has returned to the Buccaneers' facility, and Garofolo's words back up head coach Todd Bowles' statement from Friday in which he said that the organization has \"taken steps to ensure that [Irving] has been provided all the available resources.\" With Irving sidelined Sunday against the Saints, Sean Tucker and Josh Williams are set to split Tampa Bay's backfield.",
       "description": "Mike Garafolo of NFL Network reported Saturday that there has been \"positive communication\" between Irving (ankle/personal) and the Buccaneers \"over the last day or so.\"",
       "metadata": {
-        "analysis": "Jay Glazer of Fox Sports reported earlier Saturday that Irving has return to the Buccaneers' facility, and Garofolo's words back up head coach Todd Bowles' statement from Friday in which he said that the organization has \"taken steps to ensure that [Irving] has been provided all the available resources.\" With Irving sidelined Sunday against the Saints, Sean Tucker and Josh Williams are set to split Tampa Bay's backfield.",
+        "analysis": "Jay Glazer of Fox Sports reported earlier Saturday that Irving has returned to the Buccaneers' facility, and Garofolo's words back up head coach Todd Bowles' statement from Friday in which he said that the organization has \"taken steps to ensure that [Irving] has been provided all the available resources.\" With Irving sidelined Sunday against the Saints, Sean Tucker and Josh Williams are set to split Tampa Bay's backfield.",
         "description": "Mike Garafolo of NFL Network reported Saturday that there has been \"positive communication\" between Irving (ankle/personal) and the Buccaneers \"over the last day or so.\"",
         "title": "Bucky Irving - 'Positive communication' between team, player",
         "topic_id": "1440155930690871296"
@@ -315,6 +488,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Philadelphia Eagles running back Saquon Barkley (shoulder) has been ruled out of Saturday's game against the visiting Seattle Seahawks due to a stinger, according to Adam Schefter of ESPN. It is not the first time that Barkley has dealt with a stinger this year, and it is an extremely frustrating development for fantasy managers in the playoffs with Barkley in their lineup. Before leaving towards the end of the first half, Barkley had 11 carries for 37 yards on the ground while catching both of his targets for 19 yards in the passing game. For the rest of the contest in Philadelphia as the Eagles look to pull off the upset against Seattle, Will Shipley and Tank Bigsby should split backfield work for the team. If the Eagles lose to the Seahawks on Saturday, they will be eliminated from playoff contention, which could mean that the banged-up Barkley could be shut down for the rest of the season. It also doesn't help Barkley's cause that the Eagles have a short week in Week 16, with a game on Christmas Eve next Thursday versus the visiting Houston Texans. It means that there is a good chance that fantasy managers still alive in the postseason next week will not have Barkley available.",
+      "metadata": {
+        "description": "Philadelphia Eagles running back Saquon Barkley (shoulder) has been ruled out of Saturday's game against the visiting Seattle Seahawks due to a stinger, according to Adam Schefter of ESPN. It is not the first time that Barkley has dealt with a stinger this year, and it is an extremely frustrating development for fantasy managers in the playoffs with Barkley in their lineup. Before leaving towards the end of the first half, Barkley had 11 carries for 37 yards on the ground while catching both of his targets for 19 yards in the passing game. For the rest of the contest in Philadelphia as the Eagles look to pull off the upset against Seattle, Will Shipley and Tank Bigsby should split backfield work for the team. If the Eagles lose to the Seahawks on Saturday, they will be eliminated from playoff contention, which could mean that the banged-up Barkley could be shut down for the rest of the season. It also doesn't help Barkley's cause that the Eagles have a short week in Week 16, with a game on Christmas Eve next Thursday versus the visiting Houston Texans. It means that there is a good chance that fantasy managers still alive in the postseason next week will not have Barkley available.",
+        "title": "Saquon Barkley Ruled Out on Saturday With a Stinger",
+        "topic_id": "1440163480027029504",
+        "url": "https://www.rotoballer.com/player-news/saquon-barkley-stinger-ruled-out/2026479"
+      },
+      "nfl_team": "PHI",
+      "player_id": "4866",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "published": 1797705740000,
+      "source": "rotoballer",
+      "source_key": "231410",
+      "story_id": "nfl|4866|rotoballer|231410|1797705740000",
+      "title": "Saquon Barkley Ruled Out on Saturday With a Stinger",
+      "url": "https://www.rotoballer.com/player-news/saquon-barkley-stinger-ruled-out/2026479"
+    },
+    {
       "analysis": "DeVito has been limited in practice with a chest injury. Patriots coach Mike Vrabel said the team expects DeVito to play. ",
       "description": "Tommy DeVito is listed as questionable for Monday's game against the Chiefs. ",
       "metadata": {
@@ -354,6 +547,46 @@
       "story_id": "nfl|12494|rotowire|654045|1797705600000",
       "title": "Kyle McCord - Returning to backup duties for Week 15",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "The Cincinnati Bengals did not call up a running back for Sunday's Week 15 game against the Carolina Panthers on Saturday, according to Ben Baby of ESPN.com. It bodes well for running back Samaje Perine (hip), who is listed as questionable for the game. The Bengals added Perine to their Week 15 injury report on Thursday due to a hip injury, and he was limited in practice. He appears to be on the right side of questionable for the weekend, though, and will be in play as a deep-league RB3/flex if he turns out to be active on Sunday. The 31-year-old veteran has taken away valuable touches from Chase Brown in the Bengals' backfield this year, but he has had two straight quiet weeks and will be a shaky fantasy football option coming off an injury if he plays against Carolina. In the last two games against the Kansas City Chiefs and Cleveland Browns, Perine has 13 carries for 31 yards and a touchdown while adding only one catch for seven yards. In his second season in Cincy, Perine has averaged just 3.7 yards per carry on 85 carries for 314 yards and three touchdowns on the ground in 13 games, adding 17 receptions on 20 targets for 173 yards and another TD in the passing game. Most of Perine's flex appeal comes from his involvement in a high-scoring Bengals option, but his volume is lacking as the backfield complement to Brown.",
+      "metadata": {
+        "description": "The Cincinnati Bengals did not call up a running back for Sunday's Week 15 game against the Carolina Panthers on Saturday, according to Ben Baby of ESPN.com. It bodes well for running back Samaje Perine (hip), who is listed as questionable for the game. The Bengals added Perine to their Week 15 injury report on Thursday due to a hip injury, and he was limited in practice. He appears to be on the right side of questionable for the weekend, though, and will be in play as a deep-league RB3/flex if he turns out to be active on Sunday. The 31-year-old veteran has taken away valuable touches from Chase Brown in the Bengals' backfield this year, but he has had two straight quiet weeks and will be a shaky fantasy football option coming off an injury if he plays against Carolina. In the last two games against the Kansas City Chiefs and Cleveland Browns, Perine has 13 carries for 31 yards and a touchdown while adding only one catch for seven yards. In his second season in Cincy, Perine has averaged just 3.7 yards per carry on 85 carries for 314 yards and three touchdowns on the ground in 13 games, adding 17 receptions on 20 targets for 173 yards and another TD in the passing game. Most of Perine's flex appeal comes from his involvement in a high-scoring Bengals option, but his volume is lacking as the backfield complement to Brown.",
+        "title": "Samaje Perine has a Good Shot to Play in Week 15",
+        "topic_id": "1440162221643538432",
+        "url": "https://www.rotoballer.com/player-news/samaje-perine-has-a-good-shot-to-play-in-week-15/2026485"
+      },
+      "nfl_team": "CIN",
+      "player_id": "4147",
+      "player_name": "Samaje Perine",
+      "position": "RB",
+      "published": 1797705343000,
+      "source": "rotoballer",
+      "source_key": "231409",
+      "story_id": "nfl|4147|rotoballer|231409|1797705343000",
+      "title": "Samaje Perine has a Good Shot to Play in Week 15",
+      "url": "https://www.rotoballer.com/player-news/samaje-perine-has-a-good-shot-to-play-in-week-15/2026485"
+    },
+    {
+      "analysis": null,
+      "description": "FOX Sports' Jay Glazer reports that Tampa Bay Buccaneers running back Bucky Irving (ankle, personal) returned to the team's facility on Friday. It has been an eventful week for Irving, who was extremely active and cryptic on social media this week while hinting at a sudden retirement. However, it is worth noting that he has gone more than 24 hours without posting on Instagram after being officially ruled out for the Week 15 game against the New Orleans Saints on Sunday due to an ankle injury and personal reasons. The 24-year-old is officially excused from Sunday's game, with the Buccaneers offering resources and support for Irving after his social-media tirade this week. Right now, the Bucs are more worried about Irving the person than Irving the football player, with head coach Todd Bowles saying this week that he was concerned about the former fourth-rounder's mental space. It is a fluid situation, but fantasy managers will not have the talented RB this weekend, and it is unclear if he will be available to play for a Week 16 contest on the road against the Atlanta Falcons. For however long Irving is out to close out the 2026 season, Sean Tucker and Josh Williams will split backfield duties for the Bucs, with Tucker being an immediate RB2 plug-and-play option in lineups.",
+      "metadata": {
+        "description": "FOX Sports' Jay Glazer reports that Tampa Bay Buccaneers running back Bucky Irving (ankle, personal) returned to the team's facility on Friday. It has been an eventful week for Irving, who was extremely active and cryptic on social media this week while hinting at a sudden retirement. However, it is worth noting that he has gone more than 24 hours without posting on Instagram after being officially ruled out for the Week 15 game against the New Orleans Saints on Sunday due to an ankle injury and personal reasons. The 24-year-old is officially excused from Sunday's game, with the Buccaneers offering resources and support for Irving after his social-media tirade this week. Right now, the Bucs are more worried about Irving the person than Irving the football player, with head coach Todd Bowles saying this week that he was concerned about the former fourth-rounder's mental space. It is a fluid situation, but fantasy managers will not have the talented RB this weekend, and it is unclear if he will be available to play for a Week 16 contest on the road against the Atlanta Falcons. For however long Irving is out to close out the 2026 season, Sean Tucker and Josh Williams will split backfield duties for the Bucs, with Tucker being an immediate RB2 plug-and-play option in lineups.",
+        "title": "Bucky Irving Reports to Team Facility",
+        "topic_id": "1440159704348106752",
+        "url": "https://www.rotoballer.com/player-news/bucky-irving-reported-to-buccaneers-facility-friday/2026462"
+      },
+      "nfl_team": "TB",
+      "player_id": "11584",
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "published": 1797704780000,
+      "source": "rotoballer",
+      "source_key": "231408",
+      "story_id": "nfl|11584|rotoballer|231408|1797704780000",
+      "title": "Bucky Irving Reports to Team Facility",
+      "url": "https://www.rotoballer.com/player-news/bucky-irving-reported-to-buccaneers-facility-friday/2026462"
     },
     {
       "analysis": "Now that Willis is officially activated from IR, he will be available to start Sunday against the Packers, per Ian Rapoport of NFL Network. Willis appeared in 11 regular-season games for the Packers between 2024 and 2025 (including three starts). Kyle McCord will revert to backup duties now that Willis is back at the helm for the Dolphins.",
@@ -124779,146 +125012,6 @@
       "source_key": "648756",
       "story_id": "nfl|13424|rotowire|648756|1795144479000",
       "title": "Seth McGowan - Questionable to return to TNF",
-      "url": null
-    },
-    {
-      "analysis": "Jones popped up on the 49ers' injury report with an unspecified illness Wednesday, and now his status for Week 11 is up in the air. If he can't practice in full Friday, there's a decent chance he'll end up carrying an injury designation into the weekend.",
-      "description": "Jones (illness) did not participate at practice Thursday.",
-      "metadata": {
-        "analysis": "Jones popped up on the 49ers' injury report with an unspecified illness Wednesday, and now his status for Week 11 is up in the air. If he can't practice in full Friday, there's a decent chance he'll end up carrying an injury designation into the weekend.",
-        "description": "Jones (illness) did not participate at practice Thursday.",
-        "title": "Mac Jones - Misses practice with illness Thursday",
-        "topic_id": "1429325669837324289"
-      },
-      "nfl_team": "SF",
-      "player_id": "7527",
-      "player_name": "Mac Jones",
-      "position": "QB",
-      "published": 1795140016000,
-      "source": "rotowire",
-      "source_key": "648739",
-      "story_id": "nfl|7527|rotowire|648739|1795140016000",
-      "title": "Mac Jones - Misses practice with illness Thursday",
-      "url": null
-    },
-    {
-      "analysis": null,
-      "description": "Houston Texans wide receiver Tank Dell reeled in three of four targets for 27 yards in Thursday's 26-3 win against the Indianapolis Colts. Dell was heavily utilized on the team's third-quarter touchdown drive, notching receptions of eight, nine, and 10 yards. However, he was otherwise a non-factor on a night that Houston's ground attack led the way. After a Week 9 explosion when the 27-year-old hung a 4/105/1 line on the Chargers, he's amassed just 48 yards on 6-of-8 receiving over the ensuing two contests. So far, Dell looks exceptional on the field, which is no small feat considering the severity of the injury he worked his way back from. However, there are a few more viable receiving options on the squad than when he was last healthy. As it stands, he's still behind Xavier Hutchinson in snaps and has teammates Kayshon Boutte and Marvin Harrison Jr. (hamstring) to contend with for playing time. The talent is still there for Dell, but his current situation hurts his fantasy outlook. Houston will take on the visiting Baltimore Ravens in Week 12.",
-      "metadata": {
-        "description": "Houston Texans wide receiver Tank Dell reeled in three of four targets for 27 yards in Thursday's 26-3 win against the Indianapolis Colts. Dell was heavily utilized on the team's third-quarter touchdown drive, notching receptions of eight, nine, and 10 yards. However, he was otherwise a non-factor on a night that Houston's ground attack led the way. After a Week 9 explosion when the 27-year-old hung a 4/105/1 line on the Chargers, he's amassed just 48 yards on 6-of-8 receiving over the ensuing two contests. So far, Dell looks exceptional on the field, which is no small feat considering the severity of the injury he worked his way back from. However, there are a few more viable receiving options on the squad than when he was last healthy. As it stands, he's still behind Xavier Hutchinson in snaps and has teammates Kayshon Boutte and Marvin Harrison Jr. (hamstring) to contend with for playing time. The talent is still there for Dell, but his current situation hurts his fantasy outlook. Houston will take on the visiting Baltimore Ravens in Week 12.",
-        "title": "Tank Dell Quiet in Big Win",
-        "topic_id": "1429397399020785664",
-        "url": "https://www.rotoballer.com/player-news/tank-dell-quiet-in-big-win/1998677"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9502",
-      "player_name": "Tank Dell",
-      "position": "WR",
-      "published": 1795139231000,
-      "source": "rotoballer",
-      "source_key": "228302",
-      "story_id": "nfl|9502|rotoballer|228302|1795139231000",
-      "title": "Tank Dell Quiet in Big Win",
-      "url": "https://www.rotoballer.com/player-news/tank-dell-quiet-in-big-win/1998677"
-    },
-    {
-      "analysis": null,
-      "description": "Houston Texans running back David Montgomery rushed for 107 yards on 26 carries in the team's 26-3 win over the division-rival Indianapolis Colts on Thursday Night Football. He added 17 yards on 3-of-4 receiving. Montgomery missed the last four games with a groin injury but looked no worse for wear in Houston's Week 11 rout of the Colts. The eighth-year pro was effective against Indy's hapless rush defense, picking up his most carries in a game since Week 4 of the 2023 season (32). With teammate Woody Marks (concussion) out, Montgomery had the backfield all to himself, out-touching Emari Demercado 29-7. That split is expected to even out a bit more upon Marks' return, although he hasn't been that efficient between the tackles, so Montgomery should still see the bulk of the ground work. Either way, they'll both be tested next weekend when they take on a Baltimore Ravens squad that's been solid against the run in 2026.",
-      "metadata": {
-        "description": "Houston Texans running back David Montgomery rushed for 107 yards on 26 carries in the team's 26-3 win over the division-rival Indianapolis Colts on Thursday Night Football. He added 17 yards on 3-of-4 receiving. Montgomery missed the last four games with a groin injury but looked no worse for wear in Houston's Week 11 rout of the Colts. The eighth-year pro was effective against Indy's hapless rush defense, picking up his most carries in a game since Week 4 of the 2023 season (32). With teammate Woody Marks (concussion) out, Montgomery had the backfield all to himself, out-touching Emari Demercado 29-7. That split is expected to even out a bit more upon Marks' return, although he hasn't been that efficient between the tackles, so Montgomery should still see the bulk of the ground work. Either way, they'll both be tested next weekend when they take on a Baltimore Ravens squad that's been solid against the run in 2026.",
-        "title": "David Montgomery Returns to Workhorse Volume on TNF",
-        "topic_id": "1429394881226244096",
-        "url": "https://www.rotoballer.com/player-news/david-montgomery-returns-to-workhorse-volume-on-tnf/1998675"
-      },
-      "nfl_team": "HOU",
-      "player_id": "5892",
-      "player_name": "David Montgomery",
-      "position": "RB",
-      "published": 1795138335000,
-      "source": "rotoballer",
-      "source_key": "228301",
-      "story_id": "nfl|5892|rotoballer|228301|1795138335000",
-      "title": "David Montgomery Returns to Workhorse Volume on TNF",
-      "url": "https://www.rotoballer.com/player-news/david-montgomery-returns-to-workhorse-volume-on-tnf/1998675"
-    },
-    {
-      "analysis": null,
-      "description": "Houston Texans quarterback C.J. Stroud completed 21 of 27 passes for 194 yards, three touchdowns, and one interception in a 26-3 home win against the Indianapolis Colts. He added 27 yards on six carries. Stroud continued his torrid pace against the division-rival Colts despite a tipped interception on Houston's first drive, completing TD passes of 42-, 24-, and 13 yards. It could have been an even bigger game for him, but the Texans' pass attack wasn't needed much with the defense playing excellent complementary football. Since a Week 6 win over the Jaguars, the Ohio State product has worked to a stellar 16:4 TD:INT ratio, while averaging a healthy 250.8 passing yards. After a few down seasons, Stroud looks much more like the promising young talent who emerged during his 2023 rookie campaign. He and the Texans will continue fighting for a playoff spot next Sunday in a home bout with the Baltimore Ravens.",
-      "metadata": {
-        "description": "Houston Texans quarterback C.J. Stroud completed 21 of 27 passes for 194 yards, three touchdowns, and one interception in a 26-3 home win against the Indianapolis Colts. He added 27 yards on six carries. Stroud continued his torrid pace against the division-rival Colts despite a tipped interception on Houston's first drive, completing TD passes of 42-, 24-, and 13 yards. It could have been an even bigger game for him, but the Texans' pass attack wasn't needed much with the defense playing excellent complementary football. Since a Week 6 win over the Jaguars, the Ohio State product has worked to a stellar 16:4 TD:INT ratio, while averaging a healthy 250.8 passing yards. After a few down seasons, Stroud looks much more like the promising young talent who emerged during his 2023 rookie campaign. He and the Texans will continue fighting for a playoff spot next Sunday in a home bout with the Baltimore Ravens.",
-        "title": "C.J. Stroud Stays Hot in Win Over Colts",
-        "topic_id": "1429391104200970240",
-        "url": "https://www.rotoballer.com/player-news/c-j-stroud-stays-hot-in-win-over-colts/1998673"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9758",
-      "player_name": "C.J. Stroud",
-      "position": "QB",
-      "published": 1795137434000,
-      "source": "rotoballer",
-      "source_key": "228300",
-      "story_id": "nfl|9758|rotoballer|228300|1795137434000",
-      "title": "C.J. Stroud Stays Hot in Win Over Colts",
-      "url": "https://www.rotoballer.com/player-news/c-j-stroud-stays-hot-in-win-over-colts/1998673"
-    },
-    {
-      "analysis": null,
-      "description": "Houston Texans wide receiver Nico Collins caught three of five targets for 58 yards and a touchdown in his team's 26-3 win against the visiting Indianapolis Colts. Collins wasn't targeted nearly as often this week as he was in Sunday's loss to the Browns, but he still led Houston's pass catchers in yards and opportunities and scored his third touchdown in as many games. Unfortunately, following a third-quarter touchdown pass to rookie tight end Marlin Klein, quarterback C.J. Stroud attempted only four more pass attempts on the evening, capping the receivers' upside in the lopsided win. Stroud has been excellent this season, but somewhat prone to spreading the ball around, making Collins a bit more up-and-down output-wise than in seasons past. Even so, the 27-year-old routinely runs the most routes of his positional cohorts and leads the team in targets despite missing two games. Houston will get another home matchup in Week 12 against the Baltimore Ravens.",
-      "metadata": {
-        "description": "Houston Texans wide receiver Nico Collins caught three of five targets for 58 yards and a touchdown in his team's 26-3 win against the visiting Indianapolis Colts. Collins wasn't targeted nearly as often this week as he was in Sunday's loss to the Browns, but he still led Houston's pass catchers in yards and opportunities and scored his third touchdown in as many games. Unfortunately, following a third-quarter touchdown pass to rookie tight end Marlin Klein, quarterback C.J. Stroud attempted only four more pass attempts on the evening, capping the receivers' upside in the lopsided win. Stroud has been excellent this season, but somewhat prone to spreading the ball around, making Collins a bit more up-and-down output-wise than in seasons past. Even so, the 27-year-old routinely runs the most routes of his positional cohorts and leads the team in targets despite missing two games. Houston will get another home matchup in Week 12 against the Baltimore Ravens.",
-        "title": "Nico Collins Effective in Blowout",
-        "topic_id": "1429386071048732672",
-        "url": "https://www.rotoballer.com/player-news/nico-collins-effective-in-blowout/1998670"
-      },
-      "nfl_team": "HOU",
-      "player_id": "7569",
-      "player_name": "Nico Collins",
-      "position": "WR",
-      "published": 1795136534000,
-      "source": "rotoballer",
-      "source_key": "228299",
-      "story_id": "nfl|7569|rotoballer|228299|1795136534000",
-      "title": "Nico Collins Effective in Blowout",
-      "url": "https://www.rotoballer.com/player-news/nico-collins-effective-in-blowout/1998670"
-    },
-    {
-      "analysis": null,
-      "description": "Indianapolis Colts running back Jonathan Taylor rushed for 21 yards on his 11 carries in Thursday night's 26-3 road loss to the Houston Texans, adding six yards and four receptions on five targets. It was a rough day at the office for Taylor, who totaled 14 yards on his first four totes and not much thereafter. His stability in the passing game is a nice plus, though a bit double-edged, as it's a byproduct of quarterback Daniel Jones' inability to get anything going downfield. As it were, the former Wisconsin Badger was essentially phased out of the game as Indianapolis went into catch-up mode in the second half. Week 11 marked the third time in his last four outings that Taylor failed to reach double-digit PPR points, making him much more game-script-dependent on a rebuilding Colts squad. Jones was eventually benched for backup Anthony Richardson Sr. in this one. Whether that's the plan moving forward remains to be seen, though it's also unclear whether that would ultimately be better or worse for the offense. Taylor will look to get back on track for fantasy next time out in a home clash with the New York Giants.",
-      "metadata": {
-        "description": "Indianapolis Colts running back Jonathan Taylor rushed for 21 yards on his 11 carries in Thursday night's 26-3 road loss to the Houston Texans, adding six yards and four receptions on five targets. It was a rough day at the office for Taylor, who totaled 14 yards on his first four totes and not much thereafter. His stability in the passing game is a nice plus, though a bit double-edged, as it's a byproduct of quarterback Daniel Jones' inability to get anything going downfield. As it were, the former Wisconsin Badger was essentially phased out of the game as Indianapolis went into catch-up mode in the second half. Week 11 marked the third time in his last four outings that Taylor failed to reach double-digit PPR points, making him much more game-script-dependent on a rebuilding Colts squad. Jones was eventually benched for backup Anthony Richardson Sr. in this one. Whether that's the plan moving forward remains to be seen, though it's also unclear whether that would ultimately be better or worse for the offense. Taylor will look to get back on track for fantasy next time out in a home clash with the New York Giants.",
-        "title": "Jonathan Taylor Stifled by Texans Defense",
-        "topic_id": "1429382295864741904",
-        "url": "https://www.rotoballer.com/player-news/jonathan-taylor-stifled-by-texans-defense/1998666"
-      },
-      "nfl_team": "IND",
-      "player_id": "6813",
-      "player_name": "Jonathan Taylor",
-      "position": "RB",
-      "published": 1795135575000,
-      "source": "rotoballer",
-      "source_key": "228298",
-      "story_id": "nfl|6813|rotoballer|228298|1795135575000",
-      "title": "Jonathan Taylor Stifled by Texans Defense",
-      "url": "https://www.rotoballer.com/player-news/jonathan-taylor-stifled-by-texans-defense/1998666"
-    },
-    {
-      "analysis": "The running back returned to action last Sunday against the Jaguars and logged 16 snaps behind Tony Pollard's 41. Spears is only playable in Week 11 against Dallas as a desperation fantasy option.",
-      "description": "Spears (knee) was limited in practice Thursday.",
-      "metadata": {
-        "analysis": "The running back returned to action last Sunday against the Jaguars and logged 16 snaps behind Tony Pollard's 41. Spears is only playable in Week 11 against Dallas as a desperation fantasy option.",
-        "description": "Spears (knee) was limited in practice Thursday.",
-        "title": "Tyjae Spears - Back to limited practice",
-        "topic_id": "1429290436085682176"
-      },
-      "nfl_team": "TEN",
-      "player_id": "9508",
-      "player_name": "Tyjae Spears",
-      "position": "RB",
-      "published": 1795131644000,
-      "source": "rotowire",
-      "source_key": "648709",
-      "story_id": "nfl|9508|rotowire|648709|1795131644000",
-      "title": "Tyjae Spears - Back to limited practice",
       "url": null
     }
   ]
