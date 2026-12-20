@@ -1,20 +1,39 @@
 {
-  "last_checked_at": "2026-12-20T02:04:31Z",
+  "last_checked_at": "2026-12-20T07:57:37Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 299,
   "new_story_ids": [
-    "nfl|11557|rotowire|654111|1797727634000",
-    "nfl|11557|rotowire|654127|1797730328000",
-    "nfl|11557|rotowire|654134|1797731114000",
-    "nfl|11584|rotoballer|231408|1797704780000",
-    "nfl|4147|rotoballer|231409|1797705343000",
-    "nfl|4866|fantasy_pros|627854|1797724841351",
-    "nfl|4866|rotoballer|231410|1797705740000",
-    "nfl|4866|rotowire|654082|1797723327000",
-    "nfl|7525|rotowire|654098|1797726016000",
-    "nfl|7525|rotowire|654100|1797726305000",
-    "nfl|9753|fantasy_pros|627860|1797727541783",
-    "nfl|9753|rotowire|654105|1797727103000"
+    "nfl|10218|rotoballer|231420|1797719417000",
+    "nfl|11292|rotoballer|231423|1797725904000",
+    "nfl|11560|rotoballer|231428|1797733817000",
+    "nfl|11560|rotowire|654160|1797744151000",
+    "nfl|11620|rotowire|654166|1797745491000",
+    "nfl|11643|rotoballer|231421|1797719656000",
+    "nfl|12519|rotoballer|231429|1797734711000",
+    "nfl|12519|rotowire|654165|1797745272000",
+    "nfl|12529|rotoballer|231424|1797726200000",
+    "nfl|12534|rotowire|654167|1797745776000",
+    "nfl|13294|rotowire|654151|1797734936000",
+    "nfl|13301|rotoballer|231422|1797720736000",
+    "nfl|4039|rotowire|654153|1797735250000",
+    "nfl|4866|rotoballer|231417|1797718575000",
+    "nfl|4943|rotoballer|231414|1797715935000",
+    "nfl|4943|rotowire|654147|1797733814000",
+    "nfl|4983|rotoballer|231426|1797731936000",
+    "nfl|4983|rotowire|654164|1797745059000",
+    "nfl|4984|rotoballer|231425|1797731097000",
+    "nfl|4984|rotowire|654159|1797743698000",
+    "nfl|6790|rotowire|654163|1797744719000",
+    "nfl|7525|rotowire|654146|1797733477000",
+    "nfl|8122|rotowire|654154|1797735615000",
+    "nfl|8132|rotowire|654152|1797735212000",
+    "nfl|8134|rotoballer|231427|1797732851000",
+    "nfl|8134|rotowire|654168|1797749183000",
+    "nfl|8138|rotowire|654162|1797744393000",
+    "nfl|9225|rotowire|654150|1797734718000",
+    "nfl|9488|rotoballer|231416|1797717201000",
+    "nfl|9488|rotowire|654144|1797733238000",
+    "nfl|9753|rotoballer|231412|1797714798000"
   ],
   "schema_version": 1,
   "source": {
@@ -24,6 +43,426 @@
     "provider": "Sleeper"
   },
   "stories": [
+    {
+      "analysis": "After fellow WR DJ Moore reached 109 receiving yards in the first half, Shakir did his part after halftime, recording three catches of 30-plus yards. Among them were a 50-yarder early in the fourth quarter to flip the field in Buffalo's favor, and he finished off that same drive with a 36-yard touchdown. Saturday's performance marked a season high in receiving yards for Shakir, and he's now recorded a TD in three consecutive contests. He'll look to keep things rolling in a Christmas Day showdown at Denver this Friday.",
+      "description": "Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.",
+      "metadata": {
+        "analysis": "After fellow WR DJ Moore reached 109 receiving yards in the first half, Shakir did his part after halftime, recording three catches of 30-plus yards. Among them were a 50-yarder early in the fourth quarter to flip the field in Buffalo's favor, and he finished off that same drive with a 36-yard touchdown. Saturday's performance marked a season high in receiving yards for Shakir, and he's now recorded a TD in three consecutive contests. He'll look to keep things rolling in a Christmas Day showdown at Denver this Friday.",
+        "description": "Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.",
+        "title": "Khalil Shakir - Goes for 100-plus yards, TD in Week 15",
+        "topic_id": "1440269189611786240"
+      },
+      "nfl_team": "BUF",
+      "player_id": "8134",
+      "player_name": "Khalil Shakir",
+      "position": "WR",
+      "published": 1797749183000,
+      "source": "rotowire",
+      "source_key": "654168",
+      "story_id": "nfl|8134|rotowire|654168|1797749183000",
+      "title": "Khalil Shakir - Goes for 100-plus yards, TD in Week 15",
+      "url": null
+    },
+    {
+      "analysis": "Monangai got the Bears started on the right foot with an explosive 18-yard touchdown run that capped off the game's opening possession. The second-year back went on to equal the returning D'Andre Swift in carries while outgaining his backfield mate by 17 rushing yards, although Monangai saw just the sole target to Swift's four. Chicago's offense appears to run optimally when both talented backs are involved, so Monangai is likely to continue in a near-even timeshare with Swift in a Week 16 home showdown with the Packers on Friday afternoon.",
+      "description": "Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+      "metadata": {
+        "analysis": "Monangai got the Bears started on the right foot with an explosive 18-yard touchdown run that capped off the game's opening possession. The second-year back went on to equal the returning D'Andre Swift in carries while outgaining his backfield mate by 17 rushing yards, although Monangai saw just the sole target to Swift's four. Chicago's offense appears to run optimally when both talented backs are involved, so Monangai is likely to continue in a near-even timeshare with Swift in a Week 16 home showdown with the Packers on Friday afternoon.",
+        "description": "Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+        "title": "Kyle Monangai - Posts 59 total yards, rush TD in loss",
+        "topic_id": "1440255346571497507"
+      },
+      "nfl_team": "CHI",
+      "player_id": "12534",
+      "player_name": "Kyle Monangai",
+      "position": "RB",
+      "published": 1797745776000,
+      "source": "rotowire",
+      "source_key": "654167",
+      "story_id": "nfl|12534|rotowire|654167|1797745776000",
+      "title": "Kyle Monangai - Posts 59 total yards, rush TD in loss",
+      "url": null
+    },
+    {
+      "analysis": "Odunze led the Bears in receiving yards while delivering his second 100-yard effort of the season, and he finished second and tied for second in receptions and targets, respectively. Odunze has at least 60 receiving yards in seven of the last eight contests, leaving him just 46 yards short of his first career 1,000-yard campaign heading into Friday's Week 16 Christmas Day home showdown with the Packers.",
+      "description": "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+      "metadata": {
+        "analysis": "Odunze led the Bears in receiving yards while delivering his second 100-yard effort of the season, and he finished second and tied for second in receptions and targets, respectively. Odunze has at least 60 receiving yards in seven of the last eight contests, leaving him just 46 yards short of his first career 1,000-yard campaign heading into Friday's Week 16 Christmas Day home showdown with the Packers.",
+        "description": "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+        "title": "Rome Odunze - Team-high yardage total in loss",
+        "topic_id": "1440254088095748096"
+      },
+      "nfl_team": "CHI",
+      "player_id": "11620",
+      "player_name": "Rome Odunze",
+      "position": "WR",
+      "published": 1797745491000,
+      "source": "rotowire",
+      "source_key": "654166",
+      "story_id": "nfl|11620|rotowire|654166|1797745491000",
+      "title": "Rome Odunze - Team-high yardage total in loss",
+      "url": null
+    },
+    {
+      "analysis": "Burden set the pace for the Bears in receptions and targets while checking in as the runner-up in receiving yards to Rome Odunze. The former also provided his sixth touchdown catch of the season and second in as many games on a seven-yard grab with just under three minutes remaining. Burden's reception and yardage tallies were both his best in the last five games, and he's now just 114 yards shy of his first 1,000-yard campaign heading into Friday's Week 16 Christmas Day home clash against the Packers.",
+      "description": "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.",
+      "metadata": {
+        "analysis": "Burden set the pace for the Bears in receptions and targets while checking in as the runner-up in receiving yards to Rome Odunze. The former also provided his sixth touchdown catch of the season and second in as many games on a seven-yard grab with just under three minutes remaining. Burden's reception and yardage tallies were both his best in the last five games, and he's now just 114 yards shy of his first 1,000-yard campaign heading into Friday's Week 16 Christmas Day home clash against the Packers.",
+        "description": "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.",
+        "title": "Luther Burden - Productive performance in loss",
+        "topic_id": "1440252829754204160"
+      },
+      "nfl_team": "CHI",
+      "player_id": "12519",
+      "player_name": "Luther Burden III",
+      "position": "WR",
+      "published": 1797745272000,
+      "source": "rotowire",
+      "source_key": "654165",
+      "story_id": "nfl|12519|rotowire|654165|1797745272000",
+      "title": "Luther Burden - Productive performance in loss",
+      "url": null
+    },
+    {
+      "analysis": "Moore led his squad in receptions and targets on the night, while his receiving yardage total served as a new season high. The veteran wideout also recorded multiple touchdown catches for the first time as a member of the Bills, playing an integral role in Buffalo's comeback from a 14-0 deficit with 22- and four-yard scoring grabs in the first and third quarters, respectively. Moore now has at least 90 receiving yards in four of the last six games and five of his seven TDs on the season over the entirety of that span heading into a Week 16 road matchup against the Broncos on Christmas Day.",
+      "description": "Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.",
+      "metadata": {
+        "analysis": "Moore led his squad in receptions and targets on the night, while his receiving yardage total served as a new season high. The veteran wideout also recorded multiple touchdown catches for the first time as a member of the Bills, playing an integral role in Buffalo's comeback from a 14-0 deficit with 22- and four-yard scoring grabs in the first and third quarters, respectively. Moore now has at least 90 receiving yards in four of the last six games and five of his seven TDs on the season over the entirety of that span heading into a Week 16 road matchup against the Broncos on Christmas Day.",
+        "description": "Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.",
+        "title": "DJ Moore - Season-best showing in win",
+        "topic_id": "1440251571332976640"
+      },
+      "nfl_team": "BUF",
+      "player_id": "4983",
+      "player_name": "DJ Moore",
+      "position": "WR",
+      "published": 1797745059000,
+      "source": "rotowire",
+      "source_key": "654164",
+      "story_id": "nfl|4983|rotowire|654164|1797745059000",
+      "title": "DJ Moore - Season-best showing in win",
+      "url": null
+    },
+    {
+      "analysis": "Making his return from a one-game absence due to a knee injury, Swift saw backfield mate Kyle Monangai open the scoring on the night with an 18-yard run to cap off the game's opening drive, but Swift would go on to post a two-yard scoring rush of his own just past the eight-minute mark of the fourth quarter. While Monangai gained 17 additional yards on the same number of carries, Swift was the more involved of the two through the air with three more receptions and targets and 23 additional receiving yards. The two backs are likely to continue shouldering similar workloads in a Week 16 home clash with the Packers on Christmas Day.",
+      "description": "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+      "metadata": {
+        "analysis": "Making his return from a one-game absence due to a knee injury, Swift saw backfield mate Kyle Monangai open the scoring on the night with an 18-yard run to cap off the game's opening drive, but Swift would go on to post a two-yard scoring rush of his own just past the eight-minute mark of the fourth quarter. While Monangai gained 17 additional yards on the same number of carries, Swift was the more involved of the two through the air with three more receptions and targets and 23 additional receiving yards. The two backs are likely to continue shouldering similar workloads in a Week 16 home clash with the Packers on Christmas Day.",
+        "description": "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+        "title": "D'Andre Swift - Collects 65 total yards, TD in loss",
+        "topic_id": "1440250312395866112"
+      },
+      "nfl_team": "CHI",
+      "player_id": "6790",
+      "player_name": "D'Andre Swift",
+      "position": "RB",
+      "published": 1797744719000,
+      "source": "rotowire",
+      "source_key": "654163",
+      "story_id": "nfl|6790|rotowire|654163|1797744719000",
+      "title": "D'Andre Swift - Collects 65 total yards, TD in loss",
+      "url": null
+    },
+    {
+      "analysis": "Cook was having a relatively quiet evening until he broke out for his game-long 48-yard run just past the midway point of the fourth quarter to set Buffalo up at the Bears' 22-yard line. In the process, Cook locked in his seventh 100-yard effort of the season, and he averaged over 5.7 yards per carry for sixth time on the campaign. Cook is up to a career-high 1,441 rushing yards and 13 rush TDs heading into a tough Week 16 road matchup against the Broncos on Christmas Day. On a negative note, Cook failed to run for a score after doing so in 12 straight games, which will finish tied as an all-time in-season record shared by Hall of Famers John Riggins (1983) and LaDainian Tomlinson (2004).",
+      "description": "Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.",
+      "metadata": {
+        "analysis": "Cook was having a relatively quiet evening until he broke out for his game-long 48-yard run just past the midway point of the fourth quarter to set Buffalo up at the Bears' 22-yard line. In the process, Cook locked in his seventh 100-yard effort of the season, and he averaged over 5.7 yards per carry for sixth time on the campaign. Cook is up to a career-high 1,441 rushing yards and 13 rush TDs heading into a tough Week 16 road matchup against the Broncos on Christmas Day. On a negative note, Cook failed to run for a score after doing so in 12 straight games, which will finish tied as an all-time in-season record shared by Hall of Famers John Riggins (1983) and LaDainian Tomlinson (2004).",
+        "description": "Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.",
+        "title": "James Cook - Elite efficiency continues Saturday",
+        "topic_id": "1440249054666719232"
+      },
+      "nfl_team": "BUF",
+      "player_id": "8138",
+      "player_name": "James Cook III",
+      "position": "RB",
+      "published": 1797744393000,
+      "source": "rotowire",
+      "source_key": "654162",
+      "story_id": "nfl|8138|rotowire|654162|1797744393000",
+      "title": "James Cook - Elite efficiency continues Saturday",
+      "url": null
+    },
+    {
+      "analysis": "Williams staked the Bears to an early 14-0 lead by leading a pair of 70-plus-yard drives, the second of which he capped off with a 24-yard touchdown scramble. After the Bills scored 24 unanswered points, Williams would helm another 74-yard scoring march that culminated in a D'Andre Swift two-yard touchdown run before the third-year signal-caller threw a seven-yard TD pass to Luther Burden to bring Chicago within three. While the Bears ultimately fell short, Williams finished with a new single-game career high in passing yards and his fourth 300-yard effort of the campaign overall. Williams now turns his sights to a Week 16 holiday division showdown, as the Packers pay a visit to Soldier Field on Christmas Day.",
+      "description": "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
+      "metadata": {
+        "analysis": "Williams staked the Bears to an early 14-0 lead by leading a pair of 70-plus-yard drives, the second of which he capped off with a 24-yard touchdown scramble. After the Bills scored 24 unanswered points, Williams would helm another 74-yard scoring march that culminated in a D'Andre Swift two-yard touchdown run before the third-year signal-caller threw a seven-yard TD pass to Luther Burden to bring Chicago within three. While the Bears ultimately fell short, Williams finished with a new single-game career high in passing yards and his fourth 300-yard effort of the campaign overall. Williams now turns his sights to a Week 16 holiday division showdown, as the Packers pay a visit to Soldier Field on Christmas Day.",
+        "description": "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
+        "title": "Caleb Williams - Massive yardage in duel with Allen",
+        "topic_id": "1440247795649888256"
+      },
+      "nfl_team": "CHI",
+      "player_id": "11560",
+      "player_name": "Caleb Williams",
+      "position": "QB",
+      "published": 1797744151000,
+      "source": "rotowire",
+      "source_key": "654160",
+      "story_id": "nfl|11560|rotowire|654160|1797744151000",
+      "title": "Caleb Williams - Massive yardage in duel with Allen",
+      "url": null
+    },
+    {
+      "analysis": "Allen began the Bills' comeback from an early 14-0 deficit by capping off a late first-quarter drive with a 22-yard touchdown pass to DJ Moore. He'd go back to Moore from four yards out late in the third quarter and added a two-point conversion run after the score, and the prolific signal-caller capped off the night with 36- and 10-yard scoring strikes to Khalil Shakir and Keon Coleman, respectively. Allen's one pick came at the Bears' 10-yard line with 25 seconds remaining in the first half, but it didn't lead to any Chicago points. Allen has back-to-back four-touchdown tallies through the air and 3,377 passing yards to go along with 499 rushing yards heading into a Week 16 road showdown with the Broncos on Christmas Day.",
+      "description": "Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.",
+      "metadata": {
+        "analysis": "Allen began the Bills' comeback from an early 14-0 deficit by capping off a late first-quarter drive with a 22-yard touchdown pass to DJ Moore. He'd go back to Moore from four yards out late in the third quarter and added a two-point conversion run after the score, and the prolific signal-caller capped off the night with 36- and 10-yard scoring strikes to Khalil Shakir and Keon Coleman, respectively. Allen's one pick came at the Bears' 10-yard line with 25 seconds remaining in the first half, but it didn't lead to any Chicago points. Allen has back-to-back four-touchdown tallies through the air and 3,377 passing yards to go along with 499 rushing yards heading into a Week 16 road showdown with the Broncos on Christmas Day.",
+        "description": "Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.",
+        "title": "Josh Allen - Records 343 total yards in win",
+        "topic_id": "1440246537341931520"
+      },
+      "nfl_team": "BUF",
+      "player_id": "4984",
+      "player_name": "Josh Allen",
+      "position": "QB",
+      "published": 1797743698000,
+      "source": "rotowire",
+      "source_key": "654159",
+      "story_id": "nfl|4984|rotowire|654159|1797743698000",
+      "title": "Josh Allen - Records 343 total yards in win",
+      "url": null
+    },
+    {
+      "analysis": "Knight missed the Cardinals' last two games while recovering from a back injury, but he was cleared for Week 15 after logging a full practice Friday. Meanwhile, Love is set to miss a sixth consecutive contest, which means Allgeier and Knight will lead the Cardinals' backfield against a Jets defense that ranks 26th in the NFL in rushing yards allowed per game (126.8).",
+      "description": "Knight will operate as the RB2 behind Tyler Allgeier for Sunday's game against the Jets after Jeremiyah Love (ankle) was not activated from injured reserve Saturday, Darren Urban of the Cardinals' official site reports.",
+      "metadata": {
+        "analysis": "Knight missed the Cardinals' last two games while recovering from a back injury, but he was cleared for Week 15 after logging a full practice Friday. Meanwhile, Love is set to miss a sixth consecutive contest, which means Allgeier and Knight will lead the Cardinals' backfield against a Jets defense that ranks 26th in the NFL in rushing yards allowed per game (126.8).",
+        "description": "Knight will operate as the RB2 behind Tyler Allgeier for Sunday's game against the Jets after Jeremiyah Love (ankle) was not activated from injured reserve Saturday, Darren Urban of the Cardinals' official site reports.",
+        "title": "Bam Knight - Will be RB2 in return",
+        "topic_id": "1440212560753209344"
+      },
+      "nfl_team": "ARI",
+      "player_id": "8122",
+      "player_name": "Zonovan Knight",
+      "position": "RB",
+      "published": 1797735615000,
+      "source": "rotowire",
+      "source_key": "654154",
+      "story_id": "nfl|8122|rotowire|654154|1797735615000",
+      "title": "Bam Knight - Will be RB2 in return",
+      "url": null
+    },
+    {
+      "analysis": "Kupp compiled a team-high number of receptions and finished second in targets, with the former total also qualifying as a new season high. Kupp added his fourth touchdown in five games and sixth score overall this season when he recorded a four-yard TD grab early in the fourth quarter. Kupp's week-to-week production remains difficult to trust in the Seahawks' Jaxon Smith-Nigba-centric air attack, but the former's recent red-zone success bears keeping in mind as a Week 16 Christmas home clash against his old Rams squad approaches Friday night.",
+      "description": "Kupp brought in six of seven targets for 46 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.",
+      "metadata": {
+        "analysis": "Kupp compiled a team-high number of receptions and finished second in targets, with the former total also qualifying as a new season high. Kupp added his fourth touchdown in five games and sixth score overall this season when he recorded a four-yard TD grab early in the fourth quarter. Kupp's week-to-week production remains difficult to trust in the Seahawks' Jaxon Smith-Nigba-centric air attack, but the former's recent red-zone success bears keeping in mind as a Week 16 Christmas home clash against his old Rams squad approaches Friday night.",
+        "description": "Kupp brought in six of seven targets for 46 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.",
+        "title": "Cooper Kupp - Gets into end zone in win",
+        "topic_id": "1440211302671740928"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4039",
+      "player_name": "Cooper Kupp",
+      "position": "WR",
+      "published": 1797735250000,
+      "source": "rotowire",
+      "source_key": "654153",
+      "story_id": "nfl|4039|rotowire|654153|1797735250000",
+      "title": "Cooper Kupp - Gets into end zone in win",
+      "url": null
+    },
+    {
+      "analysis": "Love will remain on IR and miss a sixth consecutive game while recovering from an ankle injury. That means Allgeier will once again operate as Arizona's RB1 while Bam Knight serves as the team's change-of-pace back. Over his last six outings, Allgeier has turned 90 carries into 454 yards (5.0 YPC) and two touchdowns while catching nine passes on 12 targets for 64 yards and a score. The Cardinals face a Jets defense Sunday that gives up 126.8 rushing yards per game, which is 26th in the NFL this season.",
+      "description": "Allgeier will lead the Cardinals' backfield against the Jets on Sunday after Jeremiyah Love (ankle) was not activated from injured reserve Saturday, Darren Urban of the Cardinals' official site reports.",
+      "metadata": {
+        "analysis": "Love will remain on IR and miss a sixth consecutive game while recovering from an ankle injury. That means Allgeier will once again operate as Arizona's RB1 while Bam Knight serves as the team's change-of-pace back. Over his last six outings, Allgeier has turned 90 carries into 454 yards (5.0 YPC) and two touchdowns while catching nine passes on 12 targets for 64 yards and a score. The Cardinals face a Jets defense Sunday that gives up 126.8 rushing yards per game, which is 26th in the NFL this season.",
+        "description": "Allgeier will lead the Cardinals' backfield against the Jets on Sunday after Jeremiyah Love (ankle) was not activated from injured reserve Saturday, Darren Urban of the Cardinals' official site reports.",
+        "title": "Tyler Allgeier - Remains as Arizona's RB1 for Week 15",
+        "topic_id": "1440211302667546624"
+      },
+      "nfl_team": "ARI",
+      "player_id": "8132",
+      "player_name": "Tyler Allgeier",
+      "position": "RB",
+      "published": 1797735212000,
+      "source": "rotowire",
+      "source_key": "654152",
+      "story_id": "nfl|8132|rotowire|654152|1797735212000",
+      "title": "Tyler Allgeier - Remains as Arizona's RB1 for Week 15",
+      "url": null
+    },
+    {
+      "analysis": "The rookie tied for the team lead in receptions and runner-up status in targets while also finishing second in receiving yards on the afternoon. Lemon also had the second-longest gain of either team's pass catchers in the form of a 29-yard grab, which helped him finish with the second-highest yardage total of his nascent career. Lemon has at least five targets in three of the last four games heading into a Week 16 home matchup against the Texans on Thursday night.",
+      "description": "Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+      "metadata": {
+        "analysis": "The rookie tied for the team lead in receptions and runner-up status in targets while also finishing second in receiving yards on the afternoon. Lemon also had the second-longest gain of either team's pass catchers in the form of a 29-yard grab, which helped him finish with the second-highest yardage total of his nascent career. Lemon has at least five targets in three of the last four games heading into a Week 16 home matchup against the Texans on Thursday night.",
+        "description": "Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+        "title": "Makai Lemon - Solid yardage with four catches",
+        "topic_id": "1440208784516456448"
+      },
+      "nfl_team": "PHI",
+      "player_id": "13294",
+      "player_name": "Makai Lemon",
+      "position": "WR",
+      "published": 1797734936000,
+      "source": "rotowire",
+      "source_key": "654151",
+      "story_id": "nfl|13294|rotowire|654151|1797734936000",
+      "title": "Makai Lemon - Solid yardage with four catches",
+      "url": null
+    },
+    {
+      "analysis": "Bigsby opened the game in the complementary role he typically fills behind Saquon Barkley when healthy, but the former was eventually afforded an opportunity for a larger role when Barkley exited the game with another stinger late in the first half. Nevertheless, Bigsby finished with one fewer carry and target apiece than backfield mate Will Shipley, and it remains to be seen how the workload would be divided between the two if Barkley sits out Thursday night's Week 16 home matchup against the Texans. It's also worth noting that Shipley suffered an oblique injury during the contest.",
+      "description": "Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+      "metadata": {
+        "analysis": "Bigsby opened the game in the complementary role he typically fills behind Saquon Barkley when healthy, but the former was eventually afforded an opportunity for a larger role when Barkley exited the game with another stinger late in the first half. Nevertheless, Bigsby finished with one fewer carry and target apiece than backfield mate Will Shipley, and it remains to be seen how the workload would be divided between the two if Barkley sits out Thursday night's Week 16 home matchup against the Texans. It's also worth noting that Shipley suffered an oblique injury during the contest.",
+        "description": "Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+        "title": "Tank Bigsby - Posts 50 all-purpose yards in loss",
+        "topic_id": "1440208784499679232"
+      },
+      "nfl_team": "PHI",
+      "player_id": "9225",
+      "player_name": "Tank Bigsby",
+      "position": "RB",
+      "published": 1797734718000,
+      "source": "rotowire",
+      "source_key": "654150",
+      "story_id": "nfl|9225|rotowire|654150|1797734718000",
+      "title": "Tank Bigsby - Posts 50 all-purpose yards in loss",
+      "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Chicago Bears wide receiver Luther Burden III corralled six of eight targets for 92 yards and a touchdown in Week 15's 34-28 road loss to the Buffalo Bills. Burden and the Bears looked in control early, staked to a two-touchdown lead midway through the first quarter. The 23-year-old was quiet in the first half but turned it on thereafter as the team trailed. Buffalo scored 24 unanswered points as Chicago's offense hit a few snags, but Burden came up big when it mattered most. Down by 10 late in the fourth, the second-year wideout piled up 30 yards over the course of three plays, including a seven-yard scoring snag - his sixth of the season - to keep the team's hopes alive. Unfortunately, Chicago would ultimately snap an eight-game winning streak. Still, it was an encouraging outing for Burden, who had struggled with underwhelming production despite a fluky touchdown in a win against Miami last weekend. He'll now set his sights on a plus matchup with the division-rival Green Bay Packers in Week 16.",
+      "metadata": {
+        "description": "Chicago Bears wide receiver Luther Burden III corralled six of eight targets for 92 yards and a touchdown in Week 15's 34-28 road loss to the Buffalo Bills. Burden and the Bears looked in control early, staked to a two-touchdown lead midway through the first quarter. The 23-year-old was quiet in the first half but turned it on thereafter as the team trailed. Buffalo scored 24 unanswered points as Chicago's offense hit a few snags, but Burden came up big when it mattered most. Down by 10 late in the fourth, the second-year wideout piled up 30 yards over the course of three plays, including a seven-yard scoring snag - his sixth of the season - to keep the team's hopes alive. Unfortunately, Chicago would ultimately snap an eight-game winning streak. Still, it was an encouraging outing for Burden, who had struggled with underwhelming production despite a fluky touchdown in a win against Miami last weekend. He'll now set his sights on a plus matchup with the division-rival Green Bay Packers in Week 16.",
+        "title": "Luther Burden III Comes Alive Late in Tough Loss",
+        "topic_id": "1440285548177539072",
+        "url": "https://www.rotoballer.com/player-news/luther-burden-iii-comes-alive-late-in-tough-loss/2026572"
+      },
+      "nfl_team": "CHI",
+      "player_id": "12519",
+      "player_name": "Luther Burden III",
+      "position": "WR",
+      "published": 1797734711000,
+      "source": "rotoballer",
+      "source_key": "231429",
+      "story_id": "nfl|12519|rotoballer|231429|1797734711000",
+      "title": "Luther Burden III Comes Alive Late in Tough Loss",
+      "url": "https://www.rotoballer.com/player-news/luther-burden-iii-comes-alive-late-in-tough-loss/2026572"
+    },
+    {
+      "analysis": null,
+      "description": "Chicago Bears quarterback Caleb Williams completed 26 of 36 passes for 391 yards and one touchdown in the team's 34-28 loss to the hosting Buffalo Bills. He added 48 yards and a touchdown on five carries. Williams and the Bears got off to a hot start, jumping out to a 14-0 lead after two straight scores in the first frame. However, Chicago's attack went stale as they fell behind and faltered late to a Bills squad that never relented. On the bright side, the USC product played turnover-free ball and set a new career high with his passing total in Week 15. It was his fourth outing of at least 300 passing yards in 2026. Furthermore, the rushing score was his first since he hit pay dirt twice back in Week 1. While it hasn't always amounted to week-winning fantasy totals, the former first-overall pick has taken a strong step forward in accuracy this season. He'll again be a highly ranked asset at his position for a divisional bout with the Packers next Friday.",
+      "metadata": {
+        "description": "Chicago Bears quarterback Caleb Williams completed 26 of 36 passes for 391 yards and one touchdown in the team's 34-28 loss to the hosting Buffalo Bills. He added 48 yards and a touchdown on five carries. Williams and the Bears got off to a hot start, jumping out to a 14-0 lead after two straight scores in the first frame. However, Chicago's attack went stale as they fell behind and faltered late to a Bills squad that never relented. On the bright side, the USC product played turnover-free ball and set a new career high with his passing total in Week 15. It was his fourth outing of at least 300 passing yards in 2026. Furthermore, the rushing score was his first since he hit pay dirt twice back in Week 1. While it hasn't always amounted to week-winning fantasy totals, the former first-overall pick has taken a strong step forward in accuracy this season. He'll again be a highly ranked asset at his position for a divisional bout with the Packers next Friday.",
+        "title": "Caleb Williams Can't Keep Pace in Slugfest",
+        "topic_id": "1440280514014511104",
+        "url": "https://www.rotoballer.com/player-news/caleb-williams-cant-keep-pace-in-slugfest/2026569"
+      },
+      "nfl_team": "CHI",
+      "player_id": "11560",
+      "player_name": "Caleb Williams",
+      "position": "QB",
+      "published": 1797733817000,
+      "source": "rotoballer",
+      "source_key": "231428",
+      "story_id": "nfl|11560|rotoballer|231428|1797733817000",
+      "title": "Caleb Williams Can't Keep Pace in Slugfest",
+      "url": "https://www.rotoballer.com/player-news/caleb-williams-cant-keep-pace-in-slugfest/2026569"
+    },
+    {
+      "analysis": "Darnold led the Seahawks to three field goals before finally putting his team's first touchdown of the afternoon on the board with a 15-yard strike to Jaxon Smith-Njigba late in the third quarter. He'd go on to cap the following possession off with a four-yard TD toss to Cooper Kupp that gave Seattle the lead for good. Darnold has now completed over 70.0 percent of his passes in four straight games and has gone three consecutive contests without an interception heading into the Week 16 Christmas home showdown with the Rams on Friday.",
+      "description": "Darnold completed 21 of 28 passes for 221 yards with two touchdowns and no interceptions and rushed once for minus-1 yard in the Seahawks' 25-17 win over the Eagles on Saturday.",
+      "metadata": {
+        "analysis": "Darnold led the Seahawks to three field goals before finally putting his team's first touchdown of the afternoon on the board with a 15-yard strike to Jaxon Smith-Njigba late in the third quarter. He'd go on to cap the following possession off with a four-yard TD toss to Cooper Kupp that gave Seattle the lead for good. Darnold has now completed over 70.0 percent of his passes in four straight games and has gone three consecutive contests without an interception heading into the Week 16 Christmas home showdown with the Rams on Friday.",
+        "description": "Darnold completed 21 of 28 passes for 221 yards with two touchdowns and no interceptions and rushed once for minus-1 yard in the Seahawks' 25-17 win over the Eagles on Saturday.",
+        "title": "Sam Darnold - Efficient in Week 15 win",
+        "topic_id": "1440205009110188032"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4943",
+      "player_name": "Sam Darnold",
+      "position": "QB",
+      "published": 1797733814000,
+      "source": "rotowire",
+      "source_key": "654147",
+      "story_id": "nfl|4943|rotowire|654147|1797733814000",
+      "title": "Sam Darnold - Efficient in Week 15 win",
+      "url": null
+    },
+    {
+      "analysis": "Smith led the Eagles in receiving yards and targets on the afternoon despite the tough matchup, and he tied for the top spot in receptions as well. The veteran speedster added his sixth touchdown catch of the campaign off a slant just past the midway point of the third quarter, when Smith turned on the jets after securing a short throw from Joe Milton. Smith will take a 50-710-6 line into a Week 16 home matchup on Thursday night, assuming the back injury that he was favoring after he took a big hit Saturday isn't an issue in the short week.",
+      "description": "Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+      "metadata": {
+        "analysis": "Smith led the Eagles in receiving yards and targets on the afternoon despite the tough matchup, and he tied for the top spot in receptions as well. The veteran speedster added his sixth touchdown catch of the campaign off a slant just past the midway point of the third quarter, when Smith turned on the jets after securing a short throw from Joe Milton. Smith will take a 50-710-6 line into a Week 16 home matchup on Thursday night, assuming the back injury that he was favoring after he took a big hit Saturday isn't an issue in the short week.",
+        "description": "Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+        "title": "DeVonta Smith - Just short of century mark in loss",
+        "topic_id": "1440203751955652608"
+      },
+      "nfl_team": "PHI",
+      "player_id": "7525",
+      "player_name": "DeVonta Smith",
+      "position": "WR",
+      "published": 1797733477000,
+      "source": "rotowire",
+      "source_key": "654146",
+      "story_id": "nfl|7525|rotowire|654146|1797733477000",
+      "title": "DeVonta Smith - Just short of century mark in loss",
+      "url": null
+    },
+    {
+      "analysis": "JSN was in the highly familiar position of leading the Seahawks in both receptions and receiving yards on the afternoon, even as his latter output was significantly subdued by his lofty standards. Smith-Njigba still found his way to his 15th touchdown of the campaign on a 15-yard grab late in the third quarter, and his catch tally pushed his season total to exactly 100 receptions, his third straight season reaching that threshold. Smith-Njigba will look to continue his march toward eclipsing the career-best 119 receptions and 1,793 receiving yards he established last regular season when Seattle hosts the Rams for a Christmas clash Friday night.",
+      "description": "Smith-Njigba brought in five of eight targets for 65 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.",
+      "metadata": {
+        "analysis": "JSN was in the highly familiar position of leading the Seahawks in both receptions and receiving yards on the afternoon, even as his latter output was significantly subdued by his lofty standards. Smith-Njigba still found his way to his 15th touchdown of the campaign on a 15-yard grab late in the third quarter, and his catch tally pushed his season total to exactly 100 receptions, his third straight season reaching that threshold. Smith-Njigba will look to continue his march toward eclipsing the career-best 119 receptions and 1,793 receiving yards he established last regular season when Seattle hosts the Rams for a Christmas clash Friday night.",
+        "description": "Smith-Njigba brought in five of eight targets for 65 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.",
+        "title": "Jaxon Smith-Njigba - Another TD catch in win",
+        "topic_id": "1440202492561330177"
+      },
+      "nfl_team": "SEA",
+      "player_id": "9488",
+      "player_name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "published": 1797733238000,
+      "source": "rotowire",
+      "source_key": "654144",
+      "story_id": "nfl|9488|rotowire|654144|1797733238000",
+      "title": "Jaxon Smith-Njigba - Another TD catch in win",
+      "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Buffalo Bills wide receiver Khalil Shakir totaled 130 yards and a touchdown on 5-of-5 receiving in Week 15's 34-28 home win against the Chicago Bears. He rushed for a 10-yard gain on his lone carry. Shakir didn't record his first target until the waning seconds of the second quarter. Buffalo floundered in the first half but took over the game thereafter, outscoring the Bears 28-14 after a 14-6 deficit. Shakir exploded in the second half, ripping Chicago's defense for 33 and 50-yard gains, then added a 36-yard touchdown to cap off an eight-play, 98-yard drive. Fellow wideout DJ Moore also eclipsed the 100-yard threshold on Saturday (113), marking the first time a pair of Bills wide receivers has done so since Week 5 of the 2023 season. The California native has now scored once in each of his last three appearances, posting a stellar 19/288/3 line and a 90.5% catch rate. He'll look to keep it rolling in another stiff test against the Denver Broncos on Christmas Day.",
+      "metadata": {
+        "description": "Buffalo Bills wide receiver Khalil Shakir totaled 130 yards and a touchdown on 5-of-5 receiving in Week 15's 34-28 home win against the Chicago Bears. He rushed for a 10-yard gain on his lone carry. Shakir didn't record his first target until the waning seconds of the second quarter. Buffalo floundered in the first half but took over the game thereafter, outscoring the Bears 28-14 after a 14-6 deficit. Shakir exploded in the second half, ripping Chicago's defense for 33 and 50-yard gains, then added a 36-yard touchdown to cap off an eight-play, 98-yard drive. Fellow wideout DJ Moore also eclipsed the 100-yard threshold on Saturday (113), marking the first time a pair of Bills wide receivers has done so since Week 5 of the 2023 season. The California native has now scored once in each of his last three appearances, posting a stellar 19/288/3 line and a 90.5% catch rate. He'll look to keep it rolling in another stiff test against the Denver Broncos on Christmas Day.",
+        "title": "Khalil Shakir Stays Hot in Shootout",
+        "topic_id": "1440276739040223232",
+        "url": "https://www.rotoballer.com/player-news/khalil-shakir-stays-hot-in-shootout/2026567"
+      },
+      "nfl_team": "BUF",
+      "player_id": "8134",
+      "player_name": "Khalil Shakir",
+      "position": "WR",
+      "published": 1797732851000,
+      "source": "rotoballer",
+      "source_key": "231427",
+      "story_id": "nfl|8134|rotoballer|231427|1797732851000",
+      "title": "Khalil Shakir Stays Hot in Shootout",
+      "url": "https://www.rotoballer.com/player-news/khalil-shakir-stays-hot-in-shootout/2026567"
+    },
+    {
+      "analysis": null,
+      "description": "Buffalo Bills wide receiver DJ Moore reeled in six of eight targets for 113 yards and two touchdowns in the team's 34-28 win against the visiting Chicago Bears. Moore was excellent again, recording a second straight outing with eight targets, and has scored thrice over that span. The former first-round pick took over Buffalo's second possession, piling up three catches and 53 yards, including his first TD of the evening - a beautifully thrown 22-yarder from quarterback Josh Allen. Moore's second score came from four yards out late in the third quarter, putting the team ahead for good. He could have had an even bigger line, but was pushed out of bounds just outside of the Bills' five-yard line on his biggest gain of the night (42 yards). Despite a few subpar performances, the 29-year-old has been better more often than not since Week 8, posting more than 16 PPR points in five of eight tries. He'll face a tough on-paper matchup in his next appearance on the road against the Denver Broncos, but he figures to be in lineups anyway.",
+      "metadata": {
+        "description": "Buffalo Bills wide receiver DJ Moore reeled in six of eight targets for 113 yards and two touchdowns in the team's 34-28 win against the visiting Chicago Bears. Moore was excellent again, recording a second straight outing with eight targets, and has scored thrice over that span. The former first-round pick took over Buffalo's second possession, piling up three catches and 53 yards, including his first TD of the evening - a beautifully thrown 22-yarder from quarterback Josh Allen. Moore's second score came from four yards out late in the third quarter, putting the team ahead for good. He could have had an even bigger line, but was pushed out of bounds just outside of the Bills' five-yard line on his biggest gain of the night (42 yards). Despite a few subpar performances, the 29-year-old has been better more often than not since Week 8, posting more than 16 PPR points in five of eight tries. He'll face a tough on-paper matchup in his next appearance on the road against the Denver Broncos, but he figures to be in lineups anyway.",
+        "title": "DJ Moore Productive Again in Critical Victory",
+        "topic_id": "1440272964338581504",
+        "url": "https://www.rotoballer.com/player-news/dj-moore-productive-again-in-critical-victory/2026565"
+      },
+      "nfl_team": "BUF",
+      "player_id": "4983",
+      "player_name": "DJ Moore",
+      "position": "WR",
+      "published": 1797731936000,
+      "source": "rotoballer",
+      "source_key": "231426",
+      "story_id": "nfl|4983|rotoballer|231426|1797731936000",
+      "title": "DJ Moore Productive Again in Critical Victory",
+      "url": "https://www.rotoballer.com/player-news/dj-moore-productive-again-in-critical-victory/2026565"
+    },
     {
       "analysis": "This at least suggests Milton avoided a fracture, but Milton's availability for Week 16 against Houston next Thursday remains very much up in the air. The Eagles' starting quarterback was carted off Saturday against Seattle after hurting his left ankle midway through the fourth quarter, and the fact that he was still in pain following the contest suggests that the issue could be more than minor. Milton's follow-up evaluation should provide more clarity on whether Tanner McKee might need to step in.",
       "description": "Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports.",
@@ -43,6 +482,26 @@
       "story_id": "nfl|11557|rotowire|654134|1797731114000",
       "title": "Joe Milton - Expects to know more about injury Sunday",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Buffalo Bills quarterback Josh Allen completed 17 of 28 passes for 296 yards, four touchdowns, and one interception in Saturday's 34-28 home win against the Chicago Bears. He added 47 rushing yards on seven totes. Chicago's defense held the Bills' attack in check for most of the first half, as Allen entered halftime trailing 14-9. However, the ninth-year pro rallied his team to four consecutive scoring possessions, including three straight touchdowns and two drives of 80-plus yards. After a midseason lull, Allen is back to his otherworldly self, notching back-to-back outings with four passing TDs. Moreover, he's up to 11 total scores and is averaging a crisp 256.3 yards per game over his last three appearances. The fantasy stalwart won't have it easy his next time out against a stingy Broncos defense, but he remains a must-start option, especially with the offense firing on all cylinders.",
+      "metadata": {
+        "description": "Buffalo Bills quarterback Josh Allen completed 17 of 28 passes for 296 yards, four touchdowns, and one interception in Saturday's 34-28 home win against the Chicago Bears. He added 47 rushing yards on seven totes. Chicago's defense held the Bills' attack in check for most of the first half, as Allen entered halftime trailing 14-9. However, the ninth-year pro rallied his team to four consecutive scoring possessions, including three straight touchdowns and two drives of 80-plus yards. After a midseason lull, Allen is back to his otherworldly self, notching back-to-back outings with four passing TDs. Moreover, he's up to 11 total scores and is averaging a crisp 256.3 yards per game over his last three appearances. The fantasy stalwart won't have it easy his next time out against a stingy Broncos defense, but he remains a must-start option, especially with the offense firing on all cylinders.",
+        "title": "Josh Allen, Bills Clinch AFC East with Comeback Win",
+        "topic_id": "1440270447064129536",
+        "url": "https://www.rotoballer.com/player-news/josh-allen-bills-clinch-afc-east-with-comeback-win/2026563"
+      },
+      "nfl_team": "BUF",
+      "player_id": "4984",
+      "player_name": "Josh Allen",
+      "position": "QB",
+      "published": 1797731097000,
+      "source": "rotoballer",
+      "source_key": "231425",
+      "story_id": "nfl|4984|rotoballer|231425|1797731097000",
+      "title": "Josh Allen, Bills Clinch AFC East with Comeback Win",
+      "url": "https://www.rotoballer.com/player-news/josh-allen-bills-clinch-afc-east-with-comeback-win/2026563"
     },
     {
       "analysis": "Milton couldn't finish Saturday's game after suffering a left ankle injury on a sack in the fourth quarter. He appeared to have trouble putting weight on the ankle and was ultimately carted to the locker room before being deemed questionable by the Eagles. The quarterback's use of crutches following the contest obviously doesn't provoke optimism, though it's at least a positive that he isn't in a walking boot. The Eagles have yet to offer an update on Milton, but if he's unable to suit up next Thursday against Houston, Tanner McKee would likely start at quarterback.",
@@ -126,10 +585,10 @@
       "url": null
     },
     {
-      "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with tram trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
+      "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with team trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
       "description": "Smith (back) returned to Saturday's game against the Seahawks, Brooks Kubena of The Athletic reports.",
       "metadata": {
-        "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with tram trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
+        "analysis": "Smith absorbed a big hit from Seahawks CB Devon Witherspoon early in the fourth quarter and walked slowly off the field, after which he was favoring his back while talking with team trainers. After Seattle's ensuing offensive possession, though, Smith was back on the field, looking to build upon the three catches (on five targets) for 87 yards and one touchdown he put up before the injury scare.",
         "description": "Smith (back) returned to Saturday's game against the Seahawks, Brooks Kubena of The Athletic reports.",
         "title": "DeVonta Smith - Back in Saturday's game",
         "topic_id": "1440173549456232448"
@@ -144,6 +603,26 @@
       "story_id": "nfl|7525|rotowire|654100|1797726305000",
       "title": "DeVonta Smith - Back in Saturday's game",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New England Patriots running back TreVeyon Henderson (illness) is not a reliable fantasy football option for Week 15 against the Kansas City Chiefs. Henderson is expected to be activated from injured reserve on Sunday, and while he's technically listed as questionable to face the Chiefs on Monday night, the belief is that he'll play. However, he might not get back on the fantasy radar right away. The second-year ball-carrier had trouble carving out fantasy appeal before his injury, logging just 203 rushing yards, 45 receiving yards, and one touchdown across seven games. He'll continue to operate behind Rhamondre Stevenson this week. Even during a normal week, he'd have a subpar fantasy outlook, but he's particularly unappealing in Week 15 given the Patriots' matchup. The Chiefs have allowed the ninth-fewest rushing yards and the seventh-fewest fantasy points to running backs in 2026, and they also haven't surrendered a single receiving touchdown to a running back so far this year. Because of this tough matchup, as well as the Patriots' projected negative game script as 10.5-point underdogs, Henderson is not a worthwhile fantasy starter this week. Rhamondre Stevenson is the only Patriots running back worth starting in fantasy football.",
+      "metadata": {
+        "description": "New England Patriots running back TreVeyon Henderson (illness) is not a reliable fantasy football option for Week 15 against the Kansas City Chiefs. Henderson is expected to be activated from injured reserve on Sunday, and while he's technically listed as questionable to face the Chiefs on Monday night, the belief is that he'll play. However, he might not get back on the fantasy radar right away. The second-year ball-carrier had trouble carving out fantasy appeal before his injury, logging just 203 rushing yards, 45 receiving yards, and one touchdown across seven games. He'll continue to operate behind Rhamondre Stevenson this week. Even during a normal week, he'd have a subpar fantasy outlook, but he's particularly unappealing in Week 15 given the Patriots' matchup. The Chiefs have allowed the ninth-fewest rushing yards and the seventh-fewest fantasy points to running backs in 2026, and they also haven't surrendered a single receiving touchdown to a running back so far this year. Because of this tough matchup, as well as the Patriots' projected negative game script as 10.5-point underdogs, Henderson is not a worthwhile fantasy starter this week. Rhamondre Stevenson is the only Patriots running back worth starting in fantasy football.",
+        "title": "TreVeyon Henderson Not Yet Reliable in First Game Back",
+        "topic_id": "1440249053072867328",
+        "url": "https://www.rotoballer.com/player-news/treveyon-henderson-not-yet-reliable-in-first-game-back/2026557"
+      },
+      "nfl_team": "NE",
+      "player_id": "12529",
+      "player_name": "TreVeyon Henderson",
+      "position": "RB",
+      "published": 1797726200000,
+      "source": "rotoballer",
+      "source_key": "231424",
+      "story_id": "nfl|12529|rotoballer|231424|1797726200000",
+      "title": "TreVeyon Henderson Not Yet Reliable in First Game Back",
+      "url": "https://www.rotoballer.com/player-news/treveyon-henderson-not-yet-reliable-in-first-game-back/2026557"
     },
     {
       "analysis": "Smith was slow to get to his feet after a bang-bang play with Seahawks CB Devon Witherspoon early in the fourth quarter. Smith walked slowly to the sideline but avoided the blue medical tent while getting examined by team trainers. At the time of his exit, he had three catches (on five targets) for 87 yards and one touchdown.",
@@ -164,6 +643,26 @@
       "story_id": "nfl|7525|rotowire|654098|1797726016000",
       "title": "DeVonta Smith - May have back injury",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New England Patriots quarterback Tommy DeVito (chest) heads into a potentially pass-heavy matchup against the Kansas City Chiefs on Monday Night Football in Week 15. The Patriots are 10.5-point underdogs on the road, which means DeVito may have to throw the ball early and often to keep the score reasonable. The 28-year-old played well in his first two starts with Drake Maye (ankle) sidelined, but he crumbled in Week 14 against the Minnesota Vikings with 163 passing yards, zero touchdowns, and two interceptions. The path to fantasy production gets even tougher for DeVito against the Chiefs, who have allowed the fewest passing touchdowns, the third-fewest passing yards, and the third-fewest fantasy points to opposing quarterbacks in 2026. Beyond the tough matchup, DeVito might also suffer from a depleted receiving corps. Most notably, he will be without wide receiver A.J. Brown (hamstring), who is done for the year. The game script could lead to a high number of pass attempts from DeVito, but it's a tough matchup with an iffy supporting cast. Managers can leave DeVito on the bench or on waivers in most leagues this week. He currently ranks as RotoBaller's QB32 for Week 15.",
+      "metadata": {
+        "description": "New England Patriots quarterback Tommy DeVito (chest) heads into a potentially pass-heavy matchup against the Kansas City Chiefs on Monday Night Football in Week 15. The Patriots are 10.5-point underdogs on the road, which means DeVito may have to throw the ball early and often to keep the score reasonable. The 28-year-old played well in his first two starts with Drake Maye (ankle) sidelined, but he crumbled in Week 14 against the Minnesota Vikings with 163 passing yards, zero touchdowns, and two interceptions. The path to fantasy production gets even tougher for DeVito against the Chiefs, who have allowed the fewest passing touchdowns, the third-fewest passing yards, and the third-fewest fantasy points to opposing quarterbacks in 2026. Beyond the tough matchup, DeVito might also suffer from a depleted receiving corps. Most notably, he will be without wide receiver A.J. Brown (hamstring), who is done for the year. The game script could lead to a high number of pass attempts from DeVito, but it's a tough matchup with an iffy supporting cast. Managers can leave DeVito on the bench or on waivers in most leagues this week. He currently ranks as RotoBaller's QB32 for Week 15.",
+        "title": "Tommy DeVito Might Have to Throw a Lot in Kansas City",
+        "topic_id": "1440247794836213760",
+        "url": "https://www.rotoballer.com/player-news/tommy-devito-might-have-to-throw-a-lot-in-kansas-city/2026555"
+      },
+      "nfl_team": "NE",
+      "player_id": "11292",
+      "player_name": "Tommy DeVito",
+      "position": "QB",
+      "published": 1797725904000,
+      "source": "rotoballer",
+      "source_key": "231423",
+      "story_id": "nfl|11292|rotoballer|231423|1797725904000",
+      "title": "Tommy DeVito Might Have to Throw a Lot in Kansas City",
+      "url": "https://www.rotoballer.com/player-news/tommy-devito-might-have-to-throw-a-lot-in-kansas-city/2026555"
     },
     {
       "analysis": "Barkley looked to be favoring his arm after being tackled awkwardly in the first half, rushing 11 times for 37 yards and catching both of his targets for 19 yards prior to exiting. Will Shipley and Tank Bigsby will handle RB1 duties for head coach Nick Sirianni.",
@@ -227,6 +726,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Washington Commanders wide receiver Antonio Williams (knee) is an intriguing waiver wire target for the fantasy football playoffs. Williams has missed two consecutive games, but he's making progress toward being able to play in Week 15 against the Atlanta Falcons. As of now, he's officially listed as questionable. If he suits up, he'd slot right back into his familiar No. 2 receiver role behind Stefon Diggs. The rookie out of Clemson has repeatedly shown that he has no trouble handling a larger role. In his five games since teammate Terry McLaurin (knee) suffered a season-ending injury, Williams has totaled 30 targets, 23 catches, 275 yards, and one touchdown. He scored double-digit PPR points in three of those five games, headlined by a stat line of 11 targets, nine catches, and 122 yards in Week 11. Williams doesn't have the easiest schedule throughout the fantasy playoffs, but there are a few chances for the Commanders to be in a negative game script, which translates nicely to a high passing volume. Over the next three weeks, he faces the Falcons, Vikings, and Jaguars. He'll wrap up the regular season with a juicy matchup against the Cowboys in Week 18. Williams is absolutely in the mix to be a top-36 fantasy receiver rest-of-season, which makes him a very intriguing waiver wire target as he's on the verge of returning from injury. As it stands, Williams remains available to be added in 73% of fantasy football leagues.",
+      "metadata": {
+        "description": "Washington Commanders wide receiver Antonio Williams (knee) is an intriguing waiver wire target for the fantasy football playoffs. Williams has missed two consecutive games, but he's making progress toward being able to play in Week 15 against the Atlanta Falcons. As of now, he's officially listed as questionable. If he suits up, he'd slot right back into his familiar No. 2 receiver role behind Stefon Diggs. The rookie out of Clemson has repeatedly shown that he has no trouble handling a larger role. In his five games since teammate Terry McLaurin (knee) suffered a season-ending injury, Williams has totaled 30 targets, 23 catches, 275 yards, and one touchdown. He scored double-digit PPR points in three of those five games, headlined by a stat line of 11 targets, nine catches, and 122 yards in Week 11. Williams doesn't have the easiest schedule throughout the fantasy playoffs, but there are a few chances for the Commanders to be in a negative game script, which translates nicely to a high passing volume. Over the next three weeks, he faces the Falcons, Vikings, and Jaguars. He'll wrap up the regular season with a juicy matchup against the Cowboys in Week 18. Williams is absolutely in the mix to be a top-36 fantasy receiver rest-of-season, which makes him a very intriguing waiver wire target as he's on the verge of returning from injury. As it stands, Williams remains available to be added in 73% of fantasy football leagues.",
+        "title": "Antonio Williams a High-Volume Addition for the Fantasy Playoffs",
+        "topic_id": "1440225143405174784",
+        "url": "https://www.rotoballer.com/player-news/antonio-williams-a-high-volume-addition-for-the-fantasy-playoffs/2026549"
+      },
+      "nfl_team": "WAS",
+      "player_id": "13301",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "published": 1797720736000,
+      "source": "rotoballer",
+      "source_key": "231422",
+      "story_id": "nfl|13301|rotoballer|231422|1797720736000",
+      "title": "Antonio Williams a High-Volume Addition for the Fantasy Playoffs",
+      "url": "https://www.rotoballer.com/player-news/antonio-williams-a-high-volume-addition-for-the-fantasy-playoffs/2026549"
+    },
+    {
       "analysis": "Irving has been excused from Sunday's matchup with the Saints after a week in which he didn't practice following concerning social-media posts made Tuesday and Wednesday. Head coach Todd Bowles added Friday that the organization has \"taken steps to ensure that [Irving] has been provided all the available resources.\" In Week 15 with Irving sidelined, Sean Tucker and Josh Williams will man the Buccaneers backfield.",
       "description": "Irving (ankle/personal) has returned to the Buccaneers' facility, Jay Glazer of Fox Sports reports.",
       "metadata": {
@@ -245,6 +764,46 @@
       "story_id": "nfl|11584|rotowire|654073|1797719962000",
       "title": "Bucky Irving - Back at Tampa Bay facility",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Miami Dolphins running back Jaylen Wright lacks standalone value when operating as the backup, but he's an intriguing handcuff who has proven that he can get on the fantasy radar when elevated to the lead-back role. Wright shared the lead-back role with Kaytron Allen last week when Ollie Gordon II (ankle) was inactive, and he ended up leading the backfield in fantasy points thanks to his nose for the end zone. He finished Week 14 with nine carries, 21 yards, three catches, 36 receiving yards, and one rushing touchdown on a 45% snap share. He was less efficient than Allen and had fewer carries, but he played more snaps and had the edge in fantasy production because of the touchdown. Gordon is listed as questionable for Week 15, and Wright would generate some RB3/flex appeal if the 22-year-old doesn't end up playing. At the very least, Wright is a solid speculative addition off the waiver wire; he can be plugged into lineups if Gordon is out, or he can be sent to the bench or back to waivers if Gordon plays. In particular, managers who already have Gordon on their roster should strongly consider picking up Wright as an insurance plan.",
+      "metadata": {
+        "description": "Miami Dolphins running back Jaylen Wright lacks standalone value when operating as the backup, but he's an intriguing handcuff who has proven that he can get on the fantasy radar when elevated to the lead-back role. Wright shared the lead-back role with Kaytron Allen last week when Ollie Gordon II (ankle) was inactive, and he ended up leading the backfield in fantasy points thanks to his nose for the end zone. He finished Week 14 with nine carries, 21 yards, three catches, 36 receiving yards, and one rushing touchdown on a 45% snap share. He was less efficient than Allen and had fewer carries, but he played more snaps and had the edge in fantasy production because of the touchdown. Gordon is listed as questionable for Week 15, and Wright would generate some RB3/flex appeal if the 22-year-old doesn't end up playing. At the very least, Wright is a solid speculative addition off the waiver wire; he can be plugged into lineups if Gordon is out, or he can be sent to the bench or back to waivers if Gordon plays. In particular, managers who already have Gordon on their roster should strongly consider picking up Wright as an insurance plan.",
+        "title": "Jaylen Wright an Intriguing Handcuff with Starter Questionable",
+        "topic_id": "1440221367684300800",
+        "url": "https://www.rotoballer.com/player-news/jaylen-wright-an-intriguing-handcuff-with-starter-questionable/2026544"
+      },
+      "nfl_team": "MIA",
+      "player_id": "11643",
+      "player_name": "Jaylen Wright",
+      "position": "RB",
+      "published": 1797719656000,
+      "source": "rotoballer",
+      "source_key": "231421",
+      "story_id": "nfl|11643|rotoballer|231421|1797719656000",
+      "title": "Jaylen Wright an Intriguing Handcuff with Starter Questionable",
+      "url": "https://www.rotoballer.com/player-news/jaylen-wright-an-intriguing-handcuff-with-starter-questionable/2026544"
+    },
+    {
+      "analysis": null,
+      "description": "Houston Texans wide receiver Xavier Hutchinson has been quite productive lately, emerging as a priority waiver wire target for managers in the fantasy football playoffs. Texans quarterback C.J. Stroud has done a great job spreading the ball around, which has allowed Hutchinson to operate as a weekly WR3/flex option despite playing alongside Nico Collins, Tank Dell, and Marvin Harrison Jr. Over his last two games, the 26-year-old has totaled 17 targets, 10 catches, 130 yards, and one touchdown. He has already posted new career-high marks in targets, catches, yards, and touchdowns this year, and he still has four more weeks to improve upon those impressive numbers. Hutchinson continues to benefit from his prominent role in a high-volume passing offense, and he should continue to post high target totals heading into matchups against the Jaguars, Eagles, Packers, and Titans. Managers can justify picking him up and plugging him into lineups as a WR3/flex option in 12+ team leagues.",
+      "metadata": {
+        "description": "Houston Texans wide receiver Xavier Hutchinson has been quite productive lately, emerging as a priority waiver wire target for managers in the fantasy football playoffs. Texans quarterback C.J. Stroud has done a great job spreading the ball around, which has allowed Hutchinson to operate as a weekly WR3/flex option despite playing alongside Nico Collins, Tank Dell, and Marvin Harrison Jr. Over his last two games, the 26-year-old has totaled 17 targets, 10 catches, 130 yards, and one touchdown. He has already posted new career-high marks in targets, catches, yards, and touchdowns this year, and he still has four more weeks to improve upon those impressive numbers. Hutchinson continues to benefit from his prominent role in a high-volume passing offense, and he should continue to post high target totals heading into matchups against the Jaguars, Eagles, Packers, and Titans. Managers can justify picking him up and plugging him into lineups as a WR3/flex option in 12+ team leagues.",
+        "title": "Xavier Hutchinson Emerging as a Top Pick-Up for the Fantasy Playoffs",
+        "topic_id": "1440220109577678848",
+        "url": "https://www.rotoballer.com/player-news/xavier-hutchinson-emerging-as-a-top-pick-up-for-the-fantasy-playoffs/2026541"
+      },
+      "nfl_team": "HOU",
+      "player_id": "10218",
+      "player_name": "Xavier Hutchinson",
+      "position": "WR",
+      "published": 1797719417000,
+      "source": "rotoballer",
+      "source_key": "231420",
+      "story_id": "nfl|10218|rotoballer|231420|1797719417000",
+      "title": "Xavier Hutchinson Emerging as a Top Pick-Up for the Fantasy Playoffs",
+      "url": "https://www.rotoballer.com/player-news/xavier-hutchinson-emerging-as-a-top-pick-up-for-the-fantasy-playoffs/2026541"
     },
     {
       "analysis": "Perine popped up on the injury report Thursday with a limited session due to a hip issue. He didn't practice at all Friday and entered the weekend deemed questionable to suit up. However, if Perine was trending toward not playing Sunday, the Bengals would have likely elevated a running back from the practice squad. With that in mind, fantasy managers who roster Perine have reason for optimism about his likelihood of suiting up, though he may not be at 100 percent if he does play and would presumably remain the backup to Chase Brown.",
@@ -267,6 +826,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Philadelphia Eagles running back Saquon Barkley (shoulder) rushed for 37 yards on 11 carries during Saturday's Week 15 loss against the Seattle Seahawks. He also caught two passes for an additional 19 receiving yards. Barkley was productive on a decent-sized workload early in the game, but then the injury bug struck again in the second quarter. He exited shortly before halftime and was later ruled out with a stinger. The veteran ball-carrier has now suffered two stingers and countless additional ailments during an injury-riddled 2026 season. His inability to stay healthy for an extended period of time has made him extremely difficult to trust in fantasy football, and it has increased the need for his fantasy managers to roster backups Will Shipley (oblique) or Tank Bigsby. Shipley exited with an injury of his own on Saturday, so fantasy managers should stay tuned to the Eagles' comprehensive injury report leading up to Week 16 against the Houston Texans. If Barkley is cleared to play, his managers should reluctantly start him as an RB3/flex. He has the ability to be productive with the ball in his hands, but the repeated injury issues drastically lower his floor on a weekly basis.",
+      "metadata": {
+        "description": "Philadelphia Eagles running back Saquon Barkley (shoulder) rushed for 37 yards on 11 carries during Saturday's Week 15 loss against the Seattle Seahawks. He also caught two passes for an additional 19 receiving yards. Barkley was productive on a decent-sized workload early in the game, but then the injury bug struck again in the second quarter. He exited shortly before halftime and was later ruled out with a stinger. The veteran ball-carrier has now suffered two stingers and countless additional ailments during an injury-riddled 2026 season. His inability to stay healthy for an extended period of time has made him extremely difficult to trust in fantasy football, and it has increased the need for his fantasy managers to roster backups Will Shipley (oblique) or Tank Bigsby. Shipley exited with an injury of his own on Saturday, so fantasy managers should stay tuned to the Eagles' comprehensive injury report leading up to Week 16 against the Houston Texans. If Barkley is cleared to play, his managers should reluctantly start him as an RB3/flex. He has the ability to be productive with the ball in his hands, but the repeated injury issues drastically lower his floor on a weekly basis.",
+        "title": "Saquon Barkley Turns in Another Disappointing Outing After Suffering Injury",
+        "topic_id": "1440217592592601088",
+        "url": "https://www.rotoballer.com/player-news/saquon-barkley-turns-in-another-disappointing-outing-after-suffering-injury/2026533"
+      },
+      "nfl_team": "PHI",
+      "player_id": "4866",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "published": 1797718575000,
+      "source": "rotoballer",
+      "source_key": "231417",
+      "story_id": "nfl|4866|rotoballer|231417|1797718575000",
+      "title": "Saquon Barkley Turns in Another Disappointing Outing After Suffering Injury",
+      "url": "https://www.rotoballer.com/player-news/saquon-barkley-turns-in-another-disappointing-outing-after-suffering-injury/2026533"
+    },
+    {
       "analysis": "It's the second straight week that Jones has been moved up to the active roster. He didn't play last Sunday against Cleveland, as Andy Dalton got the starting nod in the absence of Michael Penix (shoulder, IR). Head coach Kevin Stefanski has named Dalton the starter for this Sunday versus Washington, so Jones will watch the game from the sideline again unless Dalton is injured or pulled.",
       "description": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
       "metadata": {
@@ -287,6 +866,46 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Seattle Seahawks wide receiver Jaxon Smith-Njigba was unstoppable last weekend, but the Philadelphia Eagles were able to somewhat hold him in check on Saturday. He hauled in five of his eight targets for 65 yards and a touchdown in the win. He snagged a 15-yard touchdown in the third quarter to record his 15th touchdown of the season. Smith-Njigba finished leading the team in both receptions and receiving yards on Saturday. He has been unbelievable this season and has a real shot at surpassing his career-best numbers from last season. He'll look to keep his two-game touchdown streak alive against the Los Angeles Rams during a Christmas game on Friday.",
+      "metadata": {
+        "description": "Seattle Seahawks wide receiver Jaxon Smith-Njigba was unstoppable last weekend, but the Philadelphia Eagles were able to somewhat hold him in check on Saturday. He hauled in five of his eight targets for 65 yards and a touchdown in the win. He snagged a 15-yard touchdown in the third quarter to record his 15th touchdown of the season. Smith-Njigba finished leading the team in both receptions and receiving yards on Saturday. He has been unbelievable this season and has a real shot at surpassing his career-best numbers from last season. He'll look to keep his two-game touchdown streak alive against the Los Angeles Rams during a Christmas game on Friday.",
+        "title": "Jaxon Smith-Njigba Continues his Excellent Play",
+        "topic_id": "1440211300255793152",
+        "url": "https://www.rotoballer.com/player-news/jaxon-smith-njigba-continues-his-excellent-play/2026523"
+      },
+      "nfl_team": "SEA",
+      "player_id": "9488",
+      "player_name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "published": 1797717201000,
+      "source": "rotoballer",
+      "source_key": "231416",
+      "story_id": "nfl|9488|rotoballer|231416|1797717201000",
+      "title": "Jaxon Smith-Njigba Continues his Excellent Play",
+      "url": "https://www.rotoballer.com/player-news/jaxon-smith-njigba-continues-his-excellent-play/2026523"
+    },
+    {
+      "analysis": null,
+      "description": "Seattle Seahawks quarterback Sam Darnold did a solid job under center during Saturday's game against the Philadelphia Eagles. Fantasy managers expected Darnold to come back down to Earth after throwing five touchdowns last weekend. Darnold wasn't able to replicate that performance on Saturday, but he still played well. He completed 21-of-28 passing attempts for 221 yards with two touchdowns and zero interceptions in the victory. Over his last three games, Darnold has thrown seven touchdowns without any interceptions. The 29-year-old is looking more consistent under center and looks to be a viable streaming option ahead of the Week 16 matchup against the Los Angeles Rams.",
+      "metadata": {
+        "description": "Seattle Seahawks quarterback Sam Darnold did a solid job under center during Saturday's game against the Philadelphia Eagles. Fantasy managers expected Darnold to come back down to Earth after throwing five touchdowns last weekend. Darnold wasn't able to replicate that performance on Saturday, but he still played well. He completed 21-of-28 passing attempts for 221 yards with two touchdowns and zero interceptions in the victory. Over his last three games, Darnold has thrown seven touchdowns without any interceptions. The 29-year-old is looking more consistent under center and looks to be a viable streaming option ahead of the Week 16 matchup against the Los Angeles Rams.",
+        "title": "Sam Darnold is Efficient in Victory",
+        "topic_id": "1440206266352816128",
+        "url": "https://www.rotoballer.com/player-news/sam-darnold-is-efficient-in-victory/2026518"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4943",
+      "player_name": "Sam Darnold",
+      "position": "QB",
+      "published": 1797715935000,
+      "source": "rotoballer",
+      "source_key": "231414",
+      "story_id": "nfl|4943|rotoballer|231414|1797715935000",
+      "title": "Sam Darnold is Efficient in Victory",
+      "url": "https://www.rotoballer.com/player-news/sam-darnold-is-efficient-in-victory/2026518"
+    },
+    {
       "analysis": "Ian Rapoport of NFL Network reported earlier Saturday that Atlanta was expected to make such a move, but the fact the running back now is in the clear for Week 15 action means he's good to go as the No. 2 RB behind Bijan Robinson on Sunday. Prior to landing on IR after Week 6 due to a hamstring injury, Brian Robinson had 53 carries for 211 yards and four touchdowns and five catches (on six targets) for 30 yards in six appearances.",
       "description": "The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden of the team's official site reports.",
       "metadata": {
@@ -305,6 +924,26 @@
       "story_id": "nfl|8154|rotowire|654061|1797715580000",
       "title": "Brian Robinson - Activated from IR, clear for Sunday",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Seattle Seahawks running back Zach Charbonnet (concussion) was unable to finish out Saturday's game against the Philadelphia Eagles. Charbonnet headed to the locker room in the middle of the fourth quarter and didn't return due to a concussion. He rushed the ball 15 times for 60 yards, while hauling in one reception for seven yards in the victory. The expectation is that he'll head into the league's concussion protocol and will need to pass the needed steps to be cleared in time for next week's matchup against the Los Angeles Rams. If he's not cleared, Emanuel Wilson would likely be the lead back and would be an interesting streaming option. Fantasy managers will need to check back for updates on Charbonnet.",
+      "metadata": {
+        "description": "Seattle Seahawks running back Zach Charbonnet (concussion) was unable to finish out Saturday's game against the Philadelphia Eagles. Charbonnet headed to the locker room in the middle of the fourth quarter and didn't return due to a concussion. He rushed the ball 15 times for 60 yards, while hauling in one reception for seven yards in the victory. The expectation is that he'll head into the league's concussion protocol and will need to pass the needed steps to be cleared in time for next week's matchup against the Los Angeles Rams. If he's not cleared, Emanuel Wilson would likely be the lead back and would be an interesting streaming option. Fantasy managers will need to check back for updates on Charbonnet.",
+        "title": "Zach Charbonnet Exits with Concussion During Victory",
+        "topic_id": "1440202491269513216",
+        "url": "https://www.rotoballer.com/player-news/zach-charbonnet-concussion-ruled-out/2026496"
+      },
+      "nfl_team": "SEA",
+      "player_id": "9753",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "published": 1797714798000,
+      "source": "rotoballer",
+      "source_key": "231412",
+      "story_id": "nfl|9753|rotoballer|231412|1797714798000",
+      "title": "Zach Charbonnet Exits with Concussion During Victory",
+      "url": "https://www.rotoballer.com/player-news/zach-charbonnet-concussion-ruled-out/2026496"
     },
     {
       "analysis": "As Arizona emerged from its Week 14 bye, there was an expectation that Love would return to action in Week 15, but the tone from head coach Mike LaFleur became less optimistic as the week went on. Indeed, Love hasn't been cleared for game action and thus will set his sights on the team's next outing Sunday, Dec. 27, at New Orleans. Tyler Allgeier will continue to pace the Cardinals backfield this Sunday, with Bam Knight backing him up.",
@@ -124646,373 +125285,6 @@
       "story_id": "nfl|5870|rotoballer|228303|1795169237000",
       "title": "Daniel Jones Facing Uncertainty as Colts' Starter",
       "url": "https://www.rotoballer.com/player-news/colts-hc-shane-steichen-says-daniel-jones-starter-status-under-evaluation/1998717"
-    },
-    {
-      "analysis": "Bowers returned to a limited practice. He will need to be monitored in practice on Friday to end the week. ",
-      "description": "Brock Bowers was limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Bowers returned to a limited practice. He will need to be monitored in practice on Friday to end the week. ",
-        "description": "Brock Bowers was limited in practice on Thursday. ",
-        "title": "Brock Bowers (ankle) limited in practice Thursday ",
-        "topic_id": "1429373492821782528",
-        "url": "https://www.fantasypros.com/nfl/news/621341/brock-bowers-ankle-limited-practice-thursday.php"
-      },
-      "nfl_team": "LV",
-      "player_id": "11604",
-      "player_name": "Brock Bowers",
-      "position": "TE",
-      "published": 1795151706470,
-      "source": "fantasy_pros",
-      "source_key": "621341",
-      "story_id": "nfl|11604|fantasy_pros|621341|1795151706470",
-      "title": "Brock Bowers (ankle) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621341/brock-bowers-ankle-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Beck was limited in practice on Thursday. He will need to be monitored in practice on Friday. ",
-      "description": "Carson Beck was added to the injury report on Thursday with a back injury. ",
-      "metadata": {
-        "analysis": "Beck was limited in practice on Thursday. He will need to be monitored in practice on Friday. ",
-        "description": "Carson Beck was added to the injury report on Thursday with a back injury. ",
-        "title": "Carson Beck (back) added to injury report Thursday ",
-        "topic_id": "1429373492763062272",
-        "url": "https://www.fantasypros.com/nfl/news/621342/carson-beck-back-added-to-injury-report-thursday.php"
-      },
-      "nfl_team": "ARI",
-      "player_id": "13272",
-      "player_name": "Carson Beck",
-      "position": "QB",
-      "published": 1795151706456,
-      "source": "fantasy_pros",
-      "source_key": "621342",
-      "story_id": "nfl|13272|fantasy_pros|621342|1795151706456",
-      "title": "Carson Beck (back) added to injury report Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621342/carson-beck-back-added-to-injury-report-thursday.php"
-    },
-    {
-      "analysis": "Evans made his return to practice. He will need to be monitored in practice on Friday heading into Sunday's showdown against the Vikings. ",
-      "description": "Mike Evans was limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Evans made his return to practice. He will need to be monitored in practice on Friday heading into Sunday's showdown against the Vikings. ",
-        "description": "Mike Evans was limited in practice on Thursday. ",
-        "title": "Mike Evans (Achilles) limited in practice Thursday ",
-        "topic_id": "1429373492721119232",
-        "url": "https://www.fantasypros.com/nfl/news/621343/mike-evans-achilles-limited-practice-thursday.php"
-      },
-      "nfl_team": "SF",
-      "player_id": "2216",
-      "player_name": "Mike Evans",
-      "position": "WR",
-      "published": 1795151706445,
-      "source": "fantasy_pros",
-      "source_key": "621343",
-      "story_id": "nfl|2216|fantasy_pros|621343|1795151706445",
-      "title": "Mike Evans (Achilles) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621343/mike-evans-achilles-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "McConkey is on track to return for Sunday's game against the Jets. He will need to be monitored in practice on Friday. ",
-      "description": "Ladd McConkey remained limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "McConkey is on track to return for Sunday's game against the Jets. He will need to be monitored in practice on Friday. ",
-        "description": "Ladd McConkey remained limited in practice on Thursday. ",
-        "title": "Ladd McConkey (back) limited in practice Thursday ",
-        "topic_id": "1429373492670787609",
-        "url": "https://www.fantasypros.com/nfl/news/621344/ladd-mcconkey-back-limited-practice-thursday.php"
-      },
-      "nfl_team": "LAC",
-      "player_id": "11635",
-      "player_name": "Ladd McConkey",
-      "position": "WR",
-      "published": 1795151706435,
-      "source": "fantasy_pros",
-      "source_key": "621344",
-      "story_id": "nfl|11635|fantasy_pros|621344|1795151706435",
-      "title": "Ladd McConkey (back) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621344/ladd-mcconkey-back-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Bell is on track to be good to go for Sunday's game against the Bills. ",
-      "description": "Chris Bell was limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Bell is on track to be good to go for Sunday's game against the Bills. ",
-        "description": "Chris Bell was limited in practice on Thursday. ",
-        "title": "Chris Bell (knee) limited in practice Thursday ",
-        "topic_id": "1429373492628844545",
-        "url": "https://www.fantasypros.com/nfl/news/621345/chris-bell-knee-limited-practice-thursday.php"
-      },
-      "nfl_team": "MIA",
-      "player_id": "13311",
-      "player_name": "Chris Bell",
-      "position": "WR",
-      "published": 1795151706423,
-      "source": "fantasy_pros",
-      "source_key": "621345",
-      "story_id": "nfl|13311|fantasy_pros|621345|1795151706423",
-      "title": "Chris Bell (knee) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621345/chris-bell-knee-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Douglas remained limited in practice. He will have a chance to be good to go for Sunday's game against the Bills. ",
-      "description": "Caleb Douglas was limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Douglas remained limited in practice. He will have a chance to be good to go for Sunday's game against the Bills. ",
-        "description": "Caleb Douglas was limited in practice on Thursday. ",
-        "title": "Caleb Douglas (shoulder) limited in practice Thursday ",
-        "topic_id": "1429373492574318592",
-        "url": "https://www.fantasypros.com/nfl/news/621346/caleb-douglas-shoulder-limited-practice-thursday.php"
-      },
-      "nfl_team": "MIA",
-      "player_id": "13296",
-      "player_name": "Caleb Douglas",
-      "position": "WR",
-      "published": 1795151706411,
-      "source": "fantasy_pros",
-      "source_key": "621346",
-      "story_id": "nfl|13296|fantasy_pros|621346|1795151706411",
-      "title": "Caleb Douglas (shoulder) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621346/caleb-douglas-shoulder-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Hockenson logged his second straight limited practice. He is on track to be good to go for Sunday's game against the 49ers. ",
-      "description": "T.J. Hockenson remained limited in practice on Thursday. ",
-      "metadata": {
-        "analysis": "Hockenson logged his second straight limited practice. He is on track to be good to go for Sunday's game against the 49ers. ",
-        "description": "T.J. Hockenson remained limited in practice on Thursday. ",
-        "title": "T.J. Hockenson (wrist) limited in practice Thursday ",
-        "topic_id": "1429373492532375552",
-        "url": "https://www.fantasypros.com/nfl/news/621347/tj-hockenson-wrist-limited-practice-thursday.php"
-      },
-      "nfl_team": "MIN",
-      "player_id": "5844",
-      "player_name": "T.J. Hockenson",
-      "position": "TE",
-      "published": 1795151706399,
-      "source": "fantasy_pros",
-      "source_key": "621347",
-      "story_id": "nfl|5844|fantasy_pros|621347|1795151706399",
-      "title": "T.J. Hockenson (wrist) limited in practice Thursday ",
-      "url": "https://www.fantasypros.com/nfl/news/621347/tj-hockenson-wrist-limited-practice-thursday.php"
-    },
-    {
-      "analysis": "Schultz had a minimal role on a night when C.J. Stroud threw for a modest 194 yards and recorded completions to nine different targets. The veteran tight end now has consecutive one-catch, 11-yard tallies after recording multiple receptions in each of his first eight games of the season, and Schultz's production will remain hard to trust heading into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-      "description": "Schultz brought in his only target for 11 yards in the Texans' 26-3 win over the Colts on Thursday.",
-      "metadata": {
-        "analysis": "Schultz had a minimal role on a night when C.J. Stroud threw for a modest 194 yards and recorded completions to nine different targets. The veteran tight end now has consecutive one-catch, 11-yard tallies after recording multiple receptions in each of his first eight games of the season, and Schultz's production will remain hard to trust heading into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-        "description": "Schultz brought in his only target for 11 yards in the Texans' 26-3 win over the Colts on Thursday.",
-        "title": "Dalton Schultz - Double-digit yardage on one catch",
-        "topic_id": "1429373488744894464"
-      },
-      "nfl_team": "HOU",
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "published": 1795151589000,
-      "source": "rotowire",
-      "source_key": "648767",
-      "story_id": "nfl|5001|rotowire|648767|1795151589000",
-      "title": "Dalton Schultz - Double-digit yardage on one catch",
-      "url": null
-    },
-    {
-      "analysis": "The speedy wideout finished tied for second in receptions for the Texans on a night when C.J. Stroud recorded completions to nine different targets overall. Dell has played an effective complementary role since making his return from a gruesome 2024 knee injury in Week 7, as he now has an 11-196-1 line and four catches of 20-plus yards across 18 targets heading into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-      "description": "Dell secured three of four targets for 27 yards in the Texans' 26-3 win over the Colts on Thursday.",
-      "metadata": {
-        "analysis": "The speedy wideout finished tied for second in receptions for the Texans on a night when C.J. Stroud recorded completions to nine different targets overall. Dell has played an effective complementary role since making his return from a gruesome 2024 knee injury in Week 7, as he now has an 11-196-1 line and four catches of 20-plus yards across 18 targets heading into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-        "description": "Dell secured three of four targets for 27 yards in the Texans' 26-3 win over the Colts on Thursday.",
-        "title": "Tank Dell - Three catches in Week 11 win",
-        "topic_id": "1429373488631648256"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9502",
-      "player_name": "Tank Dell",
-      "position": "WR",
-      "published": 1795151386000,
-      "source": "rotowire",
-      "source_key": "648766",
-      "story_id": "nfl|9502|rotowire|648766|1795151386000",
-      "title": "Tank Dell - Three catches in Week 11 win",
-      "url": null
-    },
-    {
-      "analysis": "The talented tight end's production continued to suffer collateral damage from Daniel Jones' poor play, but Warren did provide a useful gain on his one catch. The 2025 first-round pick now has recorded Thursday's yardage total or less in three of the last four games, but Warren's outlook may change if Jones, who James Boyd of The Athletic reports head coach Shane Steichen wouldn't rule out demoting when asked after the game, is replaced by Anthony Richardson or Riley Leonard under center.",
-      "description": "Warren brought in one of five targets for 22 yards in the Colts' 26-3 loss to the Texans on Thursday.",
-      "metadata": {
-        "analysis": "The talented tight end's production continued to suffer collateral damage from Daniel Jones' poor play, but Warren did provide a useful gain on his one catch. The 2025 first-round pick now has recorded Thursday's yardage total or less in three of the last four games, but Warren's outlook may change if Jones, who James Boyd of The Athletic reports head coach Shane Steichen wouldn't rule out demoting when asked after the game, is replaced by Anthony Richardson or Riley Leonard under center.",
-        "description": "Warren brought in one of five targets for 22 yards in the Colts' 26-3 loss to the Texans on Thursday.",
-        "title": "Tyler Warren - Good yardage on one catch",
-        "topic_id": "1429372232706035712"
-      },
-      "nfl_team": "IND",
-      "player_id": "12518",
-      "player_name": "Tyler Warren",
-      "position": "TE",
-      "published": 1795151141000,
-      "source": "rotowire",
-      "source_key": "648765",
-      "story_id": "nfl|12518|rotowire|648765|1795151141000",
-      "title": "Tyler Warren - Good yardage on one catch",
-      "url": null
-    },
-    {
-      "analysis": "Jones' final line underscores how ineffective he was for the fifth straight game, once again finishing well under 200 passing yards, extending his streak of games with at least one interception to six and taking a safety early in the second half. Although the 3-8 Colts don't have any realistic designs on the postseason, James Boyd of The Athletic reports Colts head coach Shane Steichen said, \"I'll evaluate everything,\" when asked if he'll consider benching Jones ahead of a Week 12 home matchup against the Giants on Sunday, Nov. 29.",
-      "description": "Jones completed 12 of 27 passes for 144 yards with no touchdowns and one interception and rushed once for three yards in the Colts' 26-3 loss to the Texans on Thursday before being replaced by Anthony Richardson with 7:51 remaining.",
-      "metadata": {
-        "analysis": "Jones' final line underscores how ineffective he was for the fifth straight game, once again finishing well under 200 passing yards, extending his streak of games with at least one interception to six and taking a safety early in the second half. Although the 3-8 Colts don't have any realistic designs on the postseason, James Boyd of The Athletic reports Colts head coach Shane Steichen said, \"I'll evaluate everything,\" when asked if he'll consider benching Jones ahead of a Week 12 home matchup against the Giants on Sunday, Nov. 29.",
-        "description": "Jones completed 12 of 27 passes for 144 yards with no touchdowns and one interception and rushed once for three yards in the Colts' 26-3 loss to the Texans on Thursday before being replaced by Anthony Richardson with 7:51 remaining.",
-        "title": "Daniel Jones - Another forgettable performance in loss",
-        "topic_id": "1429370971982155776"
-      },
-      "nfl_team": "IND",
-      "player_id": "5870",
-      "player_name": "Daniel Jones",
-      "position": "QB",
-      "published": 1795150898000,
-      "source": "rotowire",
-      "source_key": "648764",
-      "story_id": "nfl|5870|rotowire|648764|1795150898000",
-      "title": "Daniel Jones - Another forgettable performance in loss",
-      "url": null
-    },
-    {
-      "analysis": "Stroud's night got off to a rocky start when a deflected pass resulted in an interception on the Texans' opening drive, but the red-hot signal-caller was near perfect from that point forward. The 2023 first-round pick went on to toss three touchdown passes for the second straight game and multiple scores for the fifth consecutive contest overall. Stroud connected with Nico Collins (42 yards), Kayshon Boutte (24 yards) and Marlin Klein (13 yards) for his trio of scoring strikes, and he'll take a sparkling 22:4 TD:INT into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-      "description": "Stroud completed 21 of 26 passes for 194 yards with three touchdowns and one interception and rushed six times for 27 yards in the Texans' 26-3 win over the Colts on Thursday.",
-      "metadata": {
-        "analysis": "Stroud's night got off to a rocky start when a deflected pass resulted in an interception on the Texans' opening drive, but the red-hot signal-caller was near perfect from that point forward. The 2023 first-round pick went on to toss three touchdown passes for the second straight game and multiple scores for the fifth consecutive contest overall. Stroud connected with Nico Collins (42 yards), Kayshon Boutte (24 yards) and Marlin Klein (13 yards) for his trio of scoring strikes, and he'll take a sparkling 22:4 TD:INT into a Week 12 home matchup against the Ravens on Sunday, Nov. 29.",
-        "description": "Stroud completed 21 of 26 passes for 194 yards with three touchdowns and one interception and rushed six times for 27 yards in the Texans' 26-3 win over the Colts on Thursday.",
-        "title": "C.J. Stroud - Keeps piling up TDs in win",
-        "topic_id": "1429368454829346816"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9758",
-      "player_name": "C.J. Stroud",
-      "position": "QB",
-      "published": 1795150352000,
-      "source": "rotowire",
-      "source_key": "648763",
-      "story_id": "nfl|9758|rotowire|648763|1795150352000",
-      "title": "C.J. Stroud - Keeps piling up TDs in win",
-      "url": null
-    },
-    {
-      "analysis": "Taylor put some distance between himself and promising rookie backfield mate Seth McGowan in terms of workload, as the former outpaced his teammate in carries by an 11-3 margin, even with the latter exiting before halftime with a hamstring injury. However, the extra opportunity was a moot point, as Taylor couldn't find any space to operate as either a runner or receiver. Daniel Jones' mediocre play under center certainly isn't helping the ground attack's cause, and Taylor now has recorded less than 50 rushing yards in three of the last four contests. The star running back will have some additional time to prepare for a relatively favorable Week 12 home matchup against the Giants on Sunday, Nov. 29.",
-      "description": "Taylor rushed 11 times for 21 yards and brought in four of five targets for six yards in the Colts' 26-3 loss to the Texans on Thursday.",
-      "metadata": {
-        "analysis": "Taylor put some distance between himself and promising rookie backfield mate Seth McGowan in terms of workload, as the former outpaced his teammate in carries by an 11-3 margin, even with the latter exiting before halftime with a hamstring injury. However, the extra opportunity was a moot point, as Taylor couldn't find any space to operate as either a runner or receiver. Daniel Jones' mediocre play under center certainly isn't helping the ground attack's cause, and Taylor now has recorded less than 50 rushing yards in three of the last four contests. The star running back will have some additional time to prepare for a relatively favorable Week 12 home matchup against the Giants on Sunday, Nov. 29.",
-        "description": "Taylor rushed 11 times for 21 yards and brought in four of five targets for six yards in the Colts' 26-3 loss to the Texans on Thursday.",
-        "title": "Jonathan Taylor - Minimal production with 15 touches",
-        "topic_id": "1429367197788016640"
-      },
-      "nfl_team": "IND",
-      "player_id": "6813",
-      "player_name": "Jonathan Taylor",
-      "position": "RB",
-      "published": 1795150015000,
-      "source": "rotowire",
-      "source_key": "648762",
-      "story_id": "nfl|6813|rotowire|648762|1795150015000",
-      "title": "Jonathan Taylor - Minimal production with 15 touches",
-      "url": null
-    },
-    {
-      "analysis": "Facing a Colts defense down both Sauce Gardner (calf) and Charvarius Ward (knee), Collins looked primed for a big night early when he recorded a 42-yard touchdown grab to cap off Houston's second possession. However, C.J. Stroud proceeded to spread the ball around to nine different targets overall, leading to Collins tying his second-lowest reception tally and posting his third-lowest yardage total of the season. However, the star wideout did extend his touchdown streak to three games, and he'll next take aim at what has been an inconsistent Ravens secondary in a Week 12 home matchup on Sunday, Nov. 29.",
-      "description": "Collins secured three of five targets for 58 yards and a touchdown in the Texans' 26-3 win over the Colts on Thursday.",
-      "metadata": {
-        "analysis": "Facing a Colts defense down both Sauce Gardner (calf) and Charvarius Ward (knee), Collins looked primed for a big night early when he recorded a 42-yard touchdown grab to cap off Houston's second possession. However, C.J. Stroud proceeded to spread the ball around to nine different targets overall, leading to Collins tying his second-lowest reception tally and posting his third-lowest yardage total of the season. However, the star wideout did extend his touchdown streak to three games, and he'll next take aim at what has been an inconsistent Ravens secondary in a Week 12 home matchup on Sunday, Nov. 29.",
-        "description": "Collins secured three of five targets for 58 yards and a touchdown in the Texans' 26-3 win over the Colts on Thursday.",
-        "title": "Nico Collins - Gets into end zone Thursday",
-        "topic_id": "1429365939568132096"
-      },
-      "nfl_team": "HOU",
-      "player_id": "7569",
-      "player_name": "Nico Collins",
-      "position": "WR",
-      "published": 1795149708000,
-      "source": "rotowire",
-      "source_key": "648761",
-      "story_id": "nfl|7569|rotowire|648761|1795149708000",
-      "title": "Nico Collins - Gets into end zone Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Making his return from a four-game absence due to a groin injury, Montgomery functioned as the clear lead back with Woody Marks (concussion) unavailable. The former put together the best rushing yardage total of his brief Texans tenure, handling his highest number of carries since Week 4 of his 2023 debut campaign with the Lions. Montgomery also was encouragingly involved in a complementary role in the passing game, and he'll now have some extra time to recover from Thursday's workload ahead of a Week 12 home matchup against the Ravens on Sunday, Nov. 29. However, if Marks is able to clear concussion protocol ahead of that contest, Montgomery will see his touch count take a hit.",
-      "description": "Montgomery rushed 26 times for 107 yards and brought in three of four targets for 17 yards in the Texans' 26-3 win over the Colts on Thursday.",
-      "metadata": {
-        "analysis": "Making his return from a four-game absence due to a groin injury, Montgomery functioned as the clear lead back with Woody Marks (concussion) unavailable. The former put together the best rushing yardage total of his brief Texans tenure, handling his highest number of carries since Week 4 of his 2023 debut campaign with the Lions. Montgomery also was encouragingly involved in a complementary role in the passing game, and he'll now have some extra time to recover from Thursday's workload ahead of a Week 12 home matchup against the Ravens on Sunday, Nov. 29. However, if Marks is able to clear concussion protocol ahead of that contest, Montgomery will see his touch count take a hit.",
-        "description": "Montgomery rushed 26 times for 107 yards and brought in three of four targets for 17 yards in the Texans' 26-3 win over the Colts on Thursday.",
-        "title": "David Montgomery - Season-best effort in win",
-        "topic_id": "1429364680232570880"
-      },
-      "nfl_team": "HOU",
-      "player_id": "5892",
-      "player_name": "David Montgomery",
-      "position": "RB",
-      "published": 1795149410000,
-      "source": "rotowire",
-      "source_key": "648760",
-      "story_id": "nfl|5892|rotowire|648760|1795149410000",
-      "title": "David Montgomery - Season-best effort in win",
-      "url": null
-    },
-    {
-      "analysis": "The Texans didn't announce Boutte's injury until near the end of the contest when the team's offense was running out the clock. As such, it's difficult to ascertain how serious his hip injury is. The veteran wideout finished the Texans' victory with two catches for 40 yards and a touchdown on two targets, with his score coming on a 24-yard grab in the second quarter. Houston doesn't play again until Sunday, Nov. 29, against Baltimore, giving Boutte extra time to recover and attempt to avoid missing a contest for the first time this season.",
-      "description": "Boutte (hip) was deemed questionable to return to Thursday's Week 11 win over Indianapolis and didn't return to the game.",
-      "metadata": {
-        "analysis": "The Texans didn't announce Boutte's injury until near the end of the contest when the team's offense was running out the clock. As such, it's difficult to ascertain how serious his hip injury is. The veteran wideout finished the Texans' victory with two catches for 40 yards and a touchdown on two targets, with his score coming on a 24-yard grab in the second quarter. Houston doesn't play again until Sunday, Nov. 29, against Baltimore, giving Boutte extra time to recover and attempt to avoid missing a contest for the first time this season.",
-        "description": "Boutte (hip) was deemed questionable to return to Thursday's Week 11 win over Indianapolis and didn't return to the game.",
-        "title": "Kayshon Boutte - Injures hip on TNF, doesn't return",
-        "topic_id": "1429359645276790794"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9504",
-      "player_name": "Kayshon Boutte",
-      "position": "WR",
-      "published": 1795148090000,
-      "source": "rotowire",
-      "source_key": "648758",
-      "story_id": "nfl|9504|rotowire|648758|1795148090000",
-      "title": "Kayshon Boutte - Injures hip on TNF, doesn't return",
-      "url": null
-    },
-    {
-      "analysis": "McGowan was injured just before halftime while returning a kickoff. He was deemed questionable to return at the beginning of the third quarter and subsequently was ruled out shortly thereafter. The rookie running back gained seven yards on three carries and caught his only target for one yard before exiting while adding 117 yards on three kickoff returns. Jonathan Taylor should continue to get most of the work at running back for the Colts for the rest of the game, and DJ Giddens should handle whatever backfield snaps that Taylor doesn't get.",
-      "description": "McGowan (hamstring) has been ruled out for the rest of Thursday's game against the Texans, Jane Slater of NFL Network reports.",
-      "metadata": {
-        "analysis": "McGowan was injured just before halftime while returning a kickoff. He was deemed questionable to return at the beginning of the third quarter and subsequently was ruled out shortly thereafter. The rookie running back gained seven yards on three carries and caught his only target for one yard before exiting while adding 117 yards on three kickoff returns. Jonathan Taylor should continue to get most of the work at running back for the Colts for the rest of the game, and DJ Giddens should handle whatever backfield snaps that Taylor doesn't get.",
-        "description": "McGowan (hamstring) has been ruled out for the rest of Thursday's game against the Texans, Jane Slater of NFL Network reports.",
-        "title": "Seth McGowan - Won't return to Thursday Night Football",
-        "topic_id": "1429348320840552448"
-      },
-      "nfl_team": "IND",
-      "player_id": "13424",
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "published": 1795145286000,
-      "source": "rotowire",
-      "source_key": "648757",
-      "story_id": "nfl|13424|rotowire|648757|1795145286000",
-      "title": "Seth McGowan - Won't return to Thursday Night Football",
-      "url": null
-    },
-    {
-      "analysis": "McGowan appeared to get injured while returning a kickoff just before halftime. The rookie running back had three carries for seven yards and one catch for one yard before getting hurt. Should McGowan not be able to return to action Thursday, Jonathan Taylor would likely get an even bigger share of carries for the Colts, and DJ Giddens should get more opportunities as well.",
-      "description": "McGowan is dealing with a hamstring injury and is questionable to return to Thursday's Week 11 game against Houston.",
-      "metadata": {
-        "analysis": "McGowan appeared to get injured while returning a kickoff just before halftime. The rookie running back had three carries for seven yards and one catch for one yard before getting hurt. Should McGowan not be able to return to action Thursday, Jonathan Taylor would likely get an even bigger share of carries for the Colts, and DJ Giddens should get more opportunities as well.",
-        "description": "McGowan is dealing with a hamstring injury and is questionable to return to Thursday's Week 11 game against Houston.",
-        "title": "Seth McGowan - Questionable to return to TNF",
-        "topic_id": "1429344547795660800"
-      },
-      "nfl_team": "IND",
-      "player_id": "13424",
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "published": 1795144479000,
-      "source": "rotowire",
-      "source_key": "648756",
-      "story_id": "nfl|13424|rotowire|648756|1795144479000",
-      "title": "Seth McGowan - Questionable to return to TNF",
-      "url": null
     }
   ]
 }
