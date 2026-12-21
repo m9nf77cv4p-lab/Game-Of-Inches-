@@ -8,7 +8,7 @@
 
 ## Teams
 
-- Roster 1: **2026 Is My Year** (Revont) — 26 players
+- Roster 1: **2026 Is My Year** (Revont) — 25 players
 - Roster 2: **Bijan Mustard** (steelercrazy21) — 26 players
 - Roster 3: **The March for Arch** (cheezy17) — 24 players
 - Roster 4: **Spankin Boutte** (sdgillum1) — 25 players
