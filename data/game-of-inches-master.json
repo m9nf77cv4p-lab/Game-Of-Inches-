@@ -8730,7 +8730,6 @@
           "8138",
           "8148",
           "8167",
-          "829",
           "9226",
           "9228",
           "9493",
@@ -8757,7 +8756,6 @@
           "8138": 0.0,
           "8148": 0.0,
           "8167": 0.0,
-          "829": 0.0,
           "9226": 0.0,
           "9228": 0.0,
           "9493": 0.0,
@@ -9762,7 +9760,6 @@
           "8138",
           "8148",
           "8167",
-          "829",
           "9226",
           "9228",
           "9493",
@@ -9789,7 +9786,6 @@
           "8138": 0.0,
           "8148": 0.0,
           "8167": 0.0,
-          "829": 0.0,
           "9226": 0.0,
           "9228": 0.0,
           "9493": 0.0,
@@ -10794,7 +10790,6 @@
           "8138",
           "8148",
           "8167",
-          "829",
           "9226",
           "9228",
           "9493",
@@ -10821,7 +10816,6 @@
           "8138": 0.0,
           "8148": 0.0,
           "8167": 0.0,
-          "829": 0.0,
           "9226": 0.0,
           "9228": 0.0,
           "9493": 0.0,
@@ -23398,7 +23392,7 @@
       ],
       "first_name": "Rashod",
       "full_name": "Rashod Bateman",
-      "injury_status": null,
+      "injury_status": "NA",
       "last_name": "Bateman",
       "nfl_team": "BAL",
       "player_id": "7571",
@@ -23960,21 +23954,6 @@
       "position": "RB",
       "status": "Active",
       "years_exp": 4
-    },
-    "829": {
-      "age": 39,
-      "fantasy_positions": [
-        "QB"
-      ],
-      "first_name": "Andy",
-      "full_name": "Andy Dalton",
-      "injury_status": null,
-      "last_name": "Dalton",
-      "nfl_team": "ATL",
-      "player_id": "829",
-      "position": "QB",
-      "status": "Active",
-      "years_exp": 15
     },
     "8408": {
       "age": 27,
@@ -24659,8 +24638,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T10:49:56Z",
-    "source_fingerprint": "bd6861d7daefd1d411c71c88f32e42c5b8efa704d020c339f390d17f2c81bbfb"
+    "last_changed_at": "2026-12-22T17:44:23Z",
+    "source_fingerprint": "664f79fdc778e631b6bdf59f3c4c3d9c6f1335a36fc7996e742c8855591f6687"
   },
   "teams": [
     {
@@ -24694,7 +24673,6 @@
         "8138",
         "8148",
         "8167",
-        "829",
         "9226",
         "9228",
         "9493",
@@ -31990,6 +31968,29 @@
       }
     ],
     "15": [
+      {
+        "adds": null,
+        "consenter_ids": [
+          1
+        ],
+        "created": 1797956633688,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": {
+          "829": 1
+        },
+        "leg": 15,
+        "metadata": null,
+        "roster_ids": [
+          1
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797956633688,
+        "transaction_id": "1441138210288697344",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
