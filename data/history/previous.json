@@ -8718,7 +8718,6 @@
           "11624",
           "11625",
           "11635",
-          "11648",
           "11786",
           "12474",
           "12718",
@@ -8746,7 +8745,6 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
-          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
           "12718": 0.0,
@@ -9752,7 +9750,6 @@
           "11624",
           "11625",
           "11635",
-          "11648",
           "11786",
           "12474",
           "12718",
@@ -9780,7 +9777,6 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
-          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
           "12718": 0.0,
@@ -10786,7 +10782,6 @@
           "11624",
           "11625",
           "11635",
-          "11648",
           "11786",
           "12474",
           "12718",
@@ -10814,7 +10809,6 @@
           "11624": 0.0,
           "11625": 0.0,
           "11635": 0.0,
-          "11648": 0.0,
           "11786": 0.0,
           "12474": 0.0,
           "12718": 0.0,
@@ -20771,21 +20765,6 @@
       "status": "Active",
       "years_exp": 2
     },
-    "11648": {
-      "age": 25,
-      "fantasy_positions": [
-        "QB"
-      ],
-      "first_name": "Kedon",
-      "full_name": "Kedon Slovis",
-      "injury_status": "Out",
-      "last_name": "Slovis",
-      "nfl_team": "ARI",
-      "player_id": "11648",
-      "position": "QB",
-      "status": "Active",
-      "years_exp": 2
-    },
     "11655": {
       "age": 27,
       "fantasy_positions": [
@@ -22174,12 +22153,12 @@
       ],
       "first_name": "Drew",
       "full_name": "Drew Stevens",
-      "injury_status": null,
+      "injury_status": "IR",
       "last_name": "Stevens",
       "nfl_team": "WAS",
       "player_id": "13968",
       "position": "K",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 0
     },
     "1466": {
@@ -22699,7 +22678,7 @@
       ],
       "first_name": "Mason",
       "full_name": "Mason Rudolph",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Rudolph",
       "nfl_team": "PIT",
       "player_id": "4972",
@@ -23689,7 +23668,7 @@
       ],
       "first_name": "Treylon",
       "full_name": "Treylon Burks",
-      "injury_status": null,
+      "injury_status": "Doubtful",
       "last_name": "Burks",
       "nfl_team": "WAS",
       "player_id": "8135",
@@ -24680,8 +24659,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-21T06:28:21Z",
-    "source_fingerprint": "55e805b25511d6b36b7a3437e372fdb438dfece33b91378fed20f6a79c30afc3"
+    "last_changed_at": "2026-12-21T22:56:03Z",
+    "source_fingerprint": "35e9ff6cb50f8318db06dc74f72ea4747750f4bcd3c39cf06b8ae89d0a049739"
   },
   "teams": [
     {
@@ -24703,7 +24682,6 @@
         "11624",
         "11625",
         "11635",
-        "11648",
         "11786",
         "12474",
         "12718",
@@ -32012,6 +31990,29 @@
       }
     ],
     "15": [
+      {
+        "adds": null,
+        "consenter_ids": [
+          1
+        ],
+        "created": 1797884430540,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": {
+          "11648": 1
+        },
+        "leg": 15,
+        "metadata": null,
+        "roster_ids": [
+          1
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797884430540,
+        "transaction_id": "1440835368336265216",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "5119": 2
