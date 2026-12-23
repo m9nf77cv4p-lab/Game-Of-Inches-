@@ -21802,7 +21802,7 @@
       ],
       "first_name": "Antonio",
       "full_name": "Antonio Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "nfl_team": "WAS",
       "player_id": "13301",
@@ -22252,7 +22252,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Diggs",
       "nfl_team": "WAS",
       "player_id": "2449",
@@ -22522,7 +22522,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -24638,8 +24638,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T22:30:11Z",
-    "source_fingerprint": "10521d295a7c52609e7613043c580d93e10670d2e861654a494263fec7cb8cb9"
+    "last_changed_at": "2026-12-23T02:50:14Z",
+    "source_fingerprint": "2696533b92212432eeb3259700dd88d98d54a7e56c36479f6f94d6eca34afbd8"
   },
   "teams": [
     {
