@@ -9201,7 +9201,7 @@
           "12501",
           "2216",
           "9488",
-          "3271",
+          "7002",
           "8132",
           "3294",
           "7042",
@@ -9374,7 +9374,7 @@
           "7547",
           "13346",
           "12506",
-          "9753",
+          "9480",
           "4046",
           "11533",
           "CLE"
@@ -10237,7 +10237,7 @@
           "12501",
           "2216",
           "9488",
-          "3271",
+          "7002",
           "8132",
           "3294",
           "7042",
@@ -10410,7 +10410,7 @@
           "7547",
           "13346",
           "12506",
-          "9753",
+          "9480",
           "4046",
           "11533",
           "CLE"
@@ -11273,7 +11273,7 @@
           "12501",
           "2216",
           "9488",
-          "3271",
+          "7002",
           "8132",
           "3294",
           "7042",
@@ -11446,7 +11446,7 @@
           "7547",
           "13346",
           "12506",
-          "9753",
+          "9480",
           "4046",
           "11533",
           "CLE"
@@ -20309,7 +20309,7 @@
       "nfl_team": "PHI",
       "player_id": "11557",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 2
     },
     "11559": {
@@ -20559,7 +20559,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Bowers",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Bowers",
       "nfl_team": "LV",
       "player_id": "11604",
@@ -20799,7 +20799,7 @@
       ],
       "first_name": "Kimani",
       "full_name": "Kimani Vidal",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "last_name": "Vidal",
       "nfl_team": "LAC",
       "player_id": "11647",
@@ -20994,7 +20994,7 @@
       ],
       "first_name": "Jack",
       "full_name": "Jack Bech",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Bech",
       "nfl_team": "LV",
       "player_id": "12483",
@@ -21685,7 +21685,7 @@
       ],
       "first_name": "Jordyn",
       "full_name": "Jordyn Tyson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tyson",
       "nfl_team": "NO",
       "player_id": "13281",
@@ -21835,7 +21835,7 @@
       ],
       "first_name": "KC",
       "full_name": "KC Concepcion Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Concepcion Jr.",
       "nfl_team": "CLE",
       "player_id": "13298",
@@ -22264,7 +22264,7 @@
       "years_exp": 12
     },
     "2133": {
-      "age": 33,
+      "age": 34,
       "fantasy_positions": [
         "WR"
       ],
@@ -22495,7 +22495,7 @@
       ],
       "first_name": "David",
       "full_name": "David Njoku",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Njoku",
       "nfl_team": "LAC",
       "player_id": "4033",
@@ -22680,7 +22680,7 @@
       "nfl_team": "PHI",
       "player_id": "4866",
       "position": "RB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 8
     },
     "4881": {
@@ -22840,7 +22840,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Hockenson",
       "nfl_team": "MIN",
       "player_id": "5844",
@@ -23500,7 +23500,7 @@
       ],
       "first_name": "Pat",
       "full_name": "Pat Freiermuth",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Freiermuth",
       "nfl_team": "PIT",
       "player_id": "7600",
@@ -24175,7 +24175,7 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Mayer",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Mayer",
       "nfl_team": "LV",
       "player_id": "9482",
@@ -24701,8 +24701,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-23T21:36:38Z",
-    "source_fingerprint": "e0eb828e7f7b087f11a0d3824e9738f0cbd1a95844a327903d67fbd4a623686b"
+    "last_changed_at": "2026-12-24T01:53:26Z",
+    "source_fingerprint": "d3b170fffbc2415fc9aa41385748111aedab514551b4bd8073e8c8bc595651de"
   },
   "teams": [
     {
@@ -25138,7 +25138,7 @@
         "12501",
         "2216",
         "9488",
-        "3271",
+        "7002",
         "8132",
         "3294",
         "7042",
@@ -25255,7 +25255,7 @@
       "reserve_ids": [
         "11559",
         "12484",
-        "13417"
+        "4866"
       ],
       "roster_id": 8,
       "settings": {
@@ -25281,7 +25281,7 @@
         "7547",
         "13346",
         "12506",
-        "9753",
+        "9480",
         "4046",
         "11533",
         "CLE"
