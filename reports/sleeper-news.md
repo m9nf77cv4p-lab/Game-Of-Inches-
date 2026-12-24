@@ -2,22 +2,54 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6217**
-- Newly captured: **20**
+- Stored stories: **6196**
+- Newly captured: **16**
 
 ## Latest news
 
-- **NEW — Eli Raridon** — Eli Raridon Gaining Value in all Formats (2026-12-24T02:20:12Z)
+- **NEW — Ja'Kobi Lane** — Ja'Kobi Lane - Set to step into larger role in WR corps (2026-12-24T15:32:04Z)
+  - Lane had already been ramping up his production of late, compiling seven catches for 143 yards on 11 targets over the two games since Baltimore's Week 13 bye. He logged a season-high 89 percent offensive snap share last Sunday against the Steelers (to Bateman's 60 percent share), so he may have been moving up the pecking order regardless of Bateman's status. Zay Flowers should continue to be the top target for quarterback Jacoby Brissett, but Lane has become an intriguing fantasy option as well.
+- **NEW — Konata Mumpfield** — Konata Mumpfield - Slated to retain No. 1 wideout role Friday (2026-12-24T15:07:23Z)
+  - Adams returned to practice this week but isn't ready to make his return from an eight-game absence. Mumpfield has been by far the most productive Los Angeles receiver in the absence of Adams and Puka Nacua (knee/toe), and he's logged at least an 85 percent offensive snap share four straight weeks. With an average of 4.2 receptions for 55.0 receiving yards across his past five contests, Mumpfield has built some fantasy viability, though he'll be faced with a tough matchup Friday versus a Seattle defense that has allowed the second-fewest fantasy points per game to wideouts this season.
+- **NEW — Sam Darnold** — Sam Darnold Outside Top 20 Quarterbacks in Week 16 (2026-12-24T10:30:15Z)
+  - Source: https://www.rotoballer.com/player-news/sam-darnold-outside-top-20-quarterbacks-in-week-16/2029952
+- **NEW — Emanuel Wilson** — Emanuel Wilson a Flex Option in Week 16 (2026-12-24T10:28:19Z)
+  - Source: https://www.rotoballer.com/player-news/emanuel-wilson-a-flex-option-in-week-16/2029949
+- **NEW — Jaxon Smith-Njigba** — Jaxon Smith-Njigba Ready to Carry Fantasy Teams Once Again in Week 16 (2026-12-24T10:24:16Z)
+  - Source: https://www.rotoballer.com/player-news/jaxon-smith-njigba-ready-to-carry-fantasy-teams-once-again-in-week-16/2029939
+- **NEW — Cooper Kupp** — Cooper Kupp a Risky Play Despite Recent Success (2026-12-24T10:23:14Z)
+  - Source: https://www.rotoballer.com/player-news/cooper-kupp-a-risky-play-despite-recent-success/2029936
+- **NEW — Spencer Rattler** — Spencer Rattler A Strong Streaming Play Vs. the Cardinals (2026-12-24T10:22:12Z)
+  - Source: https://www.rotoballer.com/player-news/spencer-rattler-a-strong-streaming-play-vs-the-cardinals/2029934
+- **NEW — AJ Barner** — AJ Barner Off the Fantasy Radar This Week Despite Solid Week 15 (2026-12-24T10:20:12Z)
+  - Source: https://www.rotoballer.com/player-news/aj-barner-off-the-fantasy-radar-this-week-despite-solid-week-15/2029928
+- **NEW — Bucky Irving** — Bucky Irving Removes Retirement Post From Social Media (2026-12-24T10:14:15Z)
+  - Source: https://www.rotoballer.com/player-news/bucky-irving-removes-retirement-post-from-social-media-rainy-days-dont-last-forever/2029881
+- **NEW — Jaylen Waddle** — Jaylen Waddle a PPR Flex Option on Christmas Day (2026-12-24T10:08:20Z)
+  - Source: https://www.rotoballer.com/player-news/jaylen-waddle-a-ppr-flex-option-on-christmas-day/2029898
+- **NEW — Pat Bryant** — Pat Bryant Enters WR2 Territory Against Buffalo (2026-12-24T10:06:11Z)
+  - Source: https://www.rotoballer.com/player-news/pat-bryant-enters-wr2-territory-against-buffalo/2029893
+- **NEW — RJ Harvey** — RJ Harvey Draws a Favorable Matchup in PPR Leagues (2026-12-24T10:05:17Z)
+  - Source: https://www.rotoballer.com/player-news/rj-harvey-draws-a-favorable-matchup-in-ppr-leagues/2029890
+- **NEW — Jonah Coleman** — Jonah Coleman Carries Three-Game Touchdown Streak Into Week 16 (2026-12-24T10:03:14Z)
+  - Source: https://www.rotoballer.com/player-news/jonah-coleman-carries-three-game-touchdown-streak-into-week-16/2029888
+- **NEW — Bo Nix** — Bo Nix Worth Streaming at Home Against Buffalo (2026-12-24T10:01:12Z)
+  - Source: https://www.rotoballer.com/player-news/bo-nix-worth-streaming-at-home-against-buffalo/2029880
+- **NEW — Chase Brown** — Chase Brown "Very Much in Doubt" for Week 16 (2026-12-24T09:43:16Z)
+  - Source: https://www.rotoballer.com/player-news/chase-browns-status-very-much-in-doubt-for-week-16/2029863
+- **NEW — Geno Smith** — Geno Smith Can Be an Emergency Streamer in Week 16 (2026-12-24T09:21:12Z)
+  - Source: https://www.rotoballer.com/player-news/geno-smith-can-be-an-emergency-streamer-in-week-16/2029859
+- **Eli Raridon** — Eli Raridon Gaining Value in all Formats (2026-12-24T02:20:12Z)
   - Source: https://www.rotoballer.com/player-news/eli-raridon-gaining-value-in-all-formats/2029765
-- **NEW — Sam Darnold** — Sam Darnold Boasts Low-End Streaming Appeal in Divisional Bout (2026-12-24T02:00:13Z)
+- **Sam Darnold** — Sam Darnold Boasts Low-End Streaming Appeal in Divisional Bout (2026-12-24T02:00:13Z)
   - Source: https://www.rotoballer.com/player-news/sam-darnold-boasts-low-end-streaming-appeal-in-divisional-bout/2029761
-- **NEW — Michael Mayer** — Michael Mayer Not Spotted at Wednesday's Practice (2026-12-24T01:16:14Z)
+- **Michael Mayer** — Michael Mayer Not Spotted at Wednesday's Practice (2026-12-24T01:16:14Z)
   - Source: https://www.rotoballer.com/player-news/michael-mayer-absent-from-raiders-practice-wednesday/2029476
-- **NEW — C.J. Stroud** — C.J. Stroud Remains a Borderline Starter in Most Leagues (2026-12-24T00:18:18Z)
+- **C.J. Stroud** — C.J. Stroud Remains a Borderline Starter in Most Leagues (2026-12-24T00:18:18Z)
   - Source: https://www.rotoballer.com/player-news/c-j-stroud-remains-a-borderline-starter-in-most-leagues/2029745
 - **Antonio Williams** — Antonio Williams - Remains limited Wednesday (2026-12-24T00:17:35Z)
   - Williams has now logged back-to-back limited practice sessions to open the week as he continues to nurse a knee injury. The wide receiver made his return to action in Week 15 after missing two games while recovering from a partially torn meniscus in his right knee, and he reeled in four of five targets for 46 yards and a touchdown during the team's 22-21 loss to the Falcons. Williams will have one more chance to log a full practice prior to Saturday's matchup with the Vikings.
-- **NEW — Woody Marks** — Woody Marks Is a Flex Play Looking to Bounce Back (2026-12-23T23:55:12Z)
+- **Woody Marks** — Woody Marks Is a Flex Play Looking to Bounce Back (2026-12-23T23:55:12Z)
   - Source: https://www.rotoballer.com/player-news/woody-marks-is-a-flex-play-looking-to-bounce-back/2029739
 - **Aaron Jones Sr.** — Aaron Jones Sr. (knee) limited in practice Wednesday  (2026-12-23T23:45:25.577000Z)
   - Jones logged his second straight limited practice. He remains on track to be good to go for Saturday's game against the Commanders. 
@@ -34,7 +66,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Tommy DeVito** — Tommy DeVito (chest) limited in practice Wednesday  (2026-12-23T23:45:25.516000Z)
   - DeVito continues to manage a chest injury. He should still be good to go for Sunday's game against the Jets. 
   - Source: https://www.fantasypros.com/nfl/news/628861/tommy-devito-chest-limited-practice-wednesday.php
-- **NEW — Tank Dell** — Tank Dell Only a High-Risk Flier if Available (2026-12-23T23:43:10Z)
+- **Tank Dell** — Tank Dell Only a High-Risk Flier if Available (2026-12-23T23:43:10Z)
   - Source: https://www.rotoballer.com/player-news/tank-dell-only-a-high-risk-flier-even-if-available/2029735
 - **Treylon Burks** — Treylon Burks (quad) misses practice Wednesday  (2026-12-23T23:25:24.717000Z)
   - Burks is trending towards being ruled out for Saturday's game against the Vikings. 
@@ -54,7 +86,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Davante Adams** — Davante Adams (hamstring) ruled out for Week 16 (2026-12-23T22:55:24.062000Z)
   - The Rams determined Adams won't be able to play based on Wednesday's practice. The Rams wide receiver room will remain short-handed. 
   - Source: https://www.fantasypros.com/nfl/news/628844/davante-adams-hamstring-ruled-out-week-16.php
-- **NEW — Xavier Hutchinson** — Xavier Hutchinson Is an Emergency Streaming Option in Deep Leagues (2026-12-23T22:53:15Z)
+- **Xavier Hutchinson** — Xavier Hutchinson Is an Emergency Streaming Option in Deep Leagues (2026-12-23T22:53:15Z)
   - Source: https://www.rotoballer.com/player-news/xavier-hutchinson-is-an-emergency-streaming-option-in-deep-leagues/2029730
 - **Pat Freiermuth** — Pat Freiermuth (knee) misses practice Wednesday  (2026-12-23T22:40:24.495000Z)
   - Freiermuth is managing a knee injury. He will need to be monitored in practice the rest of the week. 
@@ -72,9 +104,9 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - After logging a 52 percent snap share in his return to action in Week 14 following a two-game absence, Bowers returned to a more standard workload (83 percent) in this past Sunday's 31-30 loss to the Broncos. In that contest, Bowers caught nine of his 10 targets for 110 yards, and with no reported setbacks since then, we'll assume that the star tight end's listed limitations Wednesday are maintenance-related ahead of this weekend's game against the Titans.
 - **Pat Freiermuth** — Pat Freiermuth - Sidelined Wednesday with knee issue (2026-12-23T22:31:28Z)
   - Freiermuth is banged up coming out of a 13-13 tie with the Ravens on Sunday, when he played 56 of 81 offensive snaps on his way to finishing with five catches for 42 yards on five targets. The Steelers will see how he progresses over the next two days of practice before making a call on his status for this weekend's game against the Panthers. If the knee issue sidelines Freiermuth for the first time this season, Darnell Washington would presumably be in store for a larger share of the playing time at tight end.
-- **NEW — Marvin Harrison Jr.** — Marvin Harrison Jr. Brings Flex Appeal in Deep Leagues (2026-12-23T22:31:12Z)
+- **Marvin Harrison Jr.** — Marvin Harrison Jr. Brings Flex Appeal in Deep Leagues (2026-12-23T22:31:12Z)
   - Source: https://www.rotoballer.com/player-news/marvin-harrison-jr-brings-flex-appeal-in-deep-leagues/2029722
-- **NEW — Joe Mixon** — Joe Mixon Likely to Make Team Debut This Week (2026-12-23T22:30:16Z)
+- **Joe Mixon** — Joe Mixon Likely to Make Team Debut This Week (2026-12-23T22:30:16Z)
   - Source: https://www.rotoballer.com/player-news/zach-charbonnet-remains-in-concussion-protocol-joe-mixon-likely-to-make-team-debut-this/2029552
 - **Tank Dell** — Tank Dell - Iffy for Thursday's game (2026-12-23T22:27:14Z)
   - Dell will carry a designation into the Week 16 contest after he was deemed a limited practice participant Monday through Wednesday. Since being cleared to make his season debut Week 7 following a long recovery from the severe left knee injury he sustained in December 2024, Dell hasn't missed any game action. Over his eight appearances, Dell is averaging 3.4 catches and 47.9 receiving yards per game while scoring one touchdown.
@@ -87,7 +119,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Chris Boswell** — Chris Boswell (back) limited in practice Wednesday  (2026-12-23T22:25:46.609000Z)
   - Boswell was sidelined last week for the Steelers. He will have a chance to return in Week 16. 
   - Source: https://www.fantasypros.com/nfl/news/628820/chris-boswell-back-limited-practice-wednesday.php
-- **NEW — Samaje Perine** — Samaje Perine Still Limited on Wednesday (2026-12-23T22:22:12Z)
+- **Samaje Perine** — Samaje Perine Still Limited on Wednesday (2026-12-23T22:22:12Z)
   - Source: https://www.rotoballer.com/player-news/samaje-perine-still-limited-on-wednesday/2029719
 - **T.J. Hockenson** — T.J. Hockenson - Logs full practice Wednesday (2026-12-23T22:22:01Z)
   - Hockenson was listed as limited on Tuesday's practice estimate due to a lingering chest injury, but his ability to handle every on-field rep one day later indicates he's in the clear for Saturday's game against the Commanders. In five contests working with QB Kirk Cousins this season, Hockenson has put up a 26-276-2 line on 33 targets.
@@ -107,7 +139,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - With two limited listings in practice to begin Week 16, Jones may need to advance to full participation Thursday to avoid taking a designation into Saturday's game versus the Commanders. Regardless, Jones appears to be tracking toward playing this weekend and retaining his typical spot in a backfield timeshare with Jordan Mason.
 - **Zach Charbonnet** — Zach Charbonnet - No practice Wednesday (2026-12-23T22:13:16Z)
   - Adam Schefter of ESPN reported earlier Wednesday that Charbonnet remained in the concussion protocol, per head coach Mike Macdonald. Back-to-back absences to begin Week 16 prep don't bode well for Charbonnet completing the five phases of the protocol for head injuries ahead of Friday's game against the Rams. If Charbonnet doesn't suit up this week, Emanuel Wilson will be Seattle's lead runner.
-- **NEW — Nico Collins** — Nico Collins Only a Low-End WR2 in Week 16 (2026-12-23T22:12:12Z)
+- **Nico Collins** — Nico Collins Only a Low-End WR2 in Week 16 (2026-12-23T22:12:12Z)
   - Source: https://www.rotoballer.com/player-news/nico-collins-only-a-low-end-wr2-in-week-16/2029714
 - **Quinshon Judkins** — Quinshon Judkins - Practices fully Wednesday (2026-12-23T22:12:09Z)
   - Coach Todd Monken noted earlier Wednesday that he's hopeful Judkins -- who has missed the Browns' last two games -- will return to action Sunday against the Ravens. The running back's full participation Wednesday on the heels of six straight DNPs through this past Friday bodes well for his chances of heading into the weekend without a designation, with added clarity on that front slated to arrive following the team's next two practice report listings. If Judkins is indeed available versus Baltimore, he'd presumably reclaim his lead role in Cleveland's backfield, though we'd still expect Raheim Sanders and Dylan Sampson -- who capably shared the team's backfield duties in Judkins' absence -- to continue to be involved in the Week 16 offense.
@@ -123,7 +155,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Parker Washington** — Parker Washington (shoulder) logs full practice Wednesday  (2026-12-23T22:05:46.294000Z)
   - Washington made his return to the field last week. The big thing to watch for him is if he'll be getting Trevor Lawrence (concussion) back, who also logged a full practice on Wednesday. 
   - Source: https://www.fantasypros.com/nfl/news/628805/parker-washington-shoulder-logs-full-practice-wednesday.php
-- **NEW — Dalton Schultz** — Dalton Schultz Is a Long-Shot PPR Play (2026-12-23T22:05:12Z)
+- **Dalton Schultz** — Dalton Schultz Is a Long-Shot PPR Play (2026-12-23T22:05:12Z)
   - Source: https://www.rotoballer.com/player-news/dalton-schultz-is-a-long-shot-ppr-play/2029710
 - **Davante Adams** — Davante Adams - Not 'restricted in any way' Wednesday (2026-12-23T22:05:10Z)
   - The Rams designated Adams for return from injured reserve Tuesday, and he since has been listed as limited on back-to-back practice reports to kick off Week 16 prep. He's seeking his first game action since Week 6 due to a hamstring injury that required surgery, and if he's activated ahead of Friday's showdown at Seattle, he likely will slot in as the No. 1 WR available to QB Matthew Stafford.
@@ -153,7 +185,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Douglas was listed as questionable with the same pair of injuries ahead of Monday's game against the Chiefs, but he ultimately suited up and played 38 of the Patriots' 76 offensive snaps (50 percent) in a 23-20 win. With the Patriots getting just five days off ahead of this Sunday's matchup with the Jets, Douglas may have just been receiving some extra maintenance to kick off Week 16 prep. Douglas would erase any concerns about his status heading into Sunday by practicing fully Thursday or Friday.
 - **Rhamondre Stevenson** — Rhamondre Stevenson - Logs limited practice Wednesday (2026-12-23T21:41:47Z)
   - Stevenson handled an 89 percent offensive snap share in the Patriots' 23-20 win over the Chiefs on Monday night, so it seems likely that his listed limitations Wednesday are indicative of rep management as opposed to a knee issue that could impact his availability for Sunday's game against the Jets. The running back will now have two more chances to upgrade to full participation before his team's final Week 16 injury report is posted Friday.
-- **NEW — T.J. Hockenson** — T.J. Hockenson Logs in Full Practice on Wednesday (2026-12-23T21:41:16Z)
+- **T.J. Hockenson** — T.J. Hockenson Logs in Full Practice on Wednesday (2026-12-23T21:41:16Z)
   - Source: https://www.rotoballer.com/player-news/t-j-hockenson-logs-in-full-practice-on-wednesday/2029705
 - **Saquon Barkley** — Saquon Barkley (neck) placed on IR (2026-12-23T21:40:28.799000Z)
   - Schefter notes "the decision was reached after Barkley met this week with specialists, who determined the best course of treatment was to finish this season on IR after he experienced a series of stingers." Barkley finishes the year having rushed 125 times for 558 yards and six touchdowns in a season where he battled several injuries. He should be fully healthy for the start of next season. 
@@ -162,15 +194,15 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Rodriguez had previously been listed on the Jaguars' Week 15 injury report with the same neck issue, though it didn't cost him any practice time. The 26-year-old may be a feeling a bit banged up coming out of a 16-10 win over the Texans on Sunday, when he carried four times for 15 yards while playing 10 snaps on offense. As long as he can maintain or increase his practice activity over the next two days, Rodriguez should approach Sunday's game in Dallas without an injury designation.
 - **Bhayshul Tuten** — Bhayshul Tuten - Limited practice Wednesday (2026-12-23T21:35:49Z)
   - Tuten continues to manage ankle and foot issues that caused him to miss Week 12 and Week 13 action, but since then he's been available and has logged 20 and 21 carries, respectively, in his last two outings. With no reported setbacks, we'll operate under the assumption that Tuten's listed limitations Wednesday were maintenance-related and that his status for Sunday's game against the Cowboys is in no danger.
-- **NEW — Aaron Jones Sr.** — Aaron Jones Sr. Gets in Limited Practice Session on Wednesday (2026-12-23T21:35:16Z)
+- **Aaron Jones Sr.** — Aaron Jones Sr. Gets in Limited Practice Session on Wednesday (2026-12-23T21:35:16Z)
   - Source: https://www.rotoballer.com/player-news/aaron-jones-remains-limited-t-j-hockenson-upgrades-to-full-wednesday/2029577
 - **Trevor Lawrence** — Trevor Lawrence - Deemed full practice participant Wednesday (2026-12-23T21:29:21Z)
   - Jaguars head coach Liam Coen said earlier Wednesday that Lawrence remains in concussion protocol, but the quarterback's full participation in practice has him trending in a positive direction heading into Sunday's game against the Cowboys approaches. Lawrence's status will continue to be monitored, but assuming he experienced no setbacks coming out of Wednesday's session, he could clear protocol by Thursday or Friday.
-- **NEW — Josh Jacobs** — Josh Jacobs Remains Limited in Practice (2026-12-23T21:28:24Z)
+- **Josh Jacobs** — Josh Jacobs Remains Limited in Practice (2026-12-23T21:28:24Z)
   - Source: https://www.rotoballer.com/player-news/christian-watson-josh-jacobs-remain-limited-wednesday/2029492
 - **Travis Hunter** — Travis Hunter - Nursing thumb injury (2026-12-23T21:26:31Z)
   - Hunter was sidelined in practice for the first time all season after he apparently emerged from this past Sunday's 16-10 win over the Texans with an injury. Head coach Liam Coen hasn't yet indicated that the thumb issue is anything that will keep Hunter from playing Week 16 versus the Cowboys, but the two-way player may need to put in a full practice by Friday to avoid taking a designation into the weekend.
-- **NEW — Rhamondre Stevenson** — Rhamondre Stevenson Logs in Limited Practice on Wednesday (2026-12-23T21:21:18Z)
+- **Rhamondre Stevenson** — Rhamondre Stevenson Logs in Limited Practice on Wednesday (2026-12-23T21:21:18Z)
   - Source: https://www.rotoballer.com/player-news/rhamondre-stevenson-knee-limited-wednesday/2029533
 - **Darius Cooper** — Darius Cooper - Sidelined for Week 16 (2026-12-23T21:19:55Z)
   - Cooper will miss his second straight game after he was unable to practice in any fashion during Week 16. While Cooper was sidelined for this past Saturday's 25-17 loss to the Seahawks, Elijah Moore stepped in as the Eagles' No. 3 receiver and will likely be called upon to handle that role again Thursday.
@@ -179,7 +211,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Bijan Robinson** — Bijan Robinson (knee) officially doesn't practice Wednesday (2026-12-23T21:10:27.871000Z)
   - Robinson suffered a minor knee injury in Week 15 and wasn't able to practice on Wednesday as a result. It could leave him sidelined in Week 16, so fantasy managers should keep close tabs on his status throughout the week to see if he will play through it. Brian Robinson Jr. will be primed for a large workload if the 24-year old is ruled out this week.
   - Source: https://www.fantasypros.com/nfl/news/628786/bijan-robinson-knee-officially-doesnt-practice-wednesday.php
-- **NEW — Brock Bowers** — Brock Bowers is Limited in Wednesday's Practice (2026-12-23T21:10:18Z)
+- **Brock Bowers** — Brock Bowers is Limited in Wednesday's Practice (2026-12-23T21:10:18Z)
   - Source: https://www.rotoballer.com/player-news/brock-bowers-limited-with-ankle-injury-wednesday/2029580
 - **Saquon Barkley** — Saquon Barkley - Moving to IR, out for season (2026-12-23T21:08:10Z)
   - Barkley suffered his third stinger of the season this past Saturday against the Seahawks, but he also dealt with hamstring and back injuries in addition to an illness along the way, limiting him to 12 appearances. He finishes his third campaign in Philadelphia with 136 touches for 634 yards from scrimmage and six rushing TDs. With Barkley headed to IR and Will Shipley (abdomen) ruled out for Thursday's game against the Texans, Tank Bigsby is left atop the Eagles' Week 16 running back depth chart, with AJ Dillon also on hand and Carson Steele available on the practice squad to provide the team with backfield depth.
@@ -205,40 +237,3 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - In other words, the Giants still aren't counting on Dart being available at any point during the playoffs, with Harbaugh noting that the topic hasn't even been broached among the organization's brain trust. Dart, who is on the mend from Sept. 25 surgery to repair his MCL and meniscus, is still "not 100 percent by any stretch," though he should be at or near full strength by the time OTAs begin during the spring. The Giants will continue to lean on J.J. McCarthy as their starting quarterback for their final three games of the regular season and the duration of their postseason run, should they secure a playoff spot.
 - **Chase Brown** — Chase Brown - Optimism about status for Saturday (2026-12-23T20:39:28Z)
   - On the subject of his Week 16 availability, Brown -- who sustained a left ankle sprain late in this past Sunday's loss to the Panthers -- said, "I have a good shot at playing. I'm progressing pretty well and I feel really good. I feel confident on it." Brown was listed as a limited participant in Tuesday's walkthrough and was also present for Wednesday's session, with his official participation level slated to be released later in the day.
-- **Amon-Ra St. Brown** — Amon-Ra St. Brown Says it's Too Early to Know if he'll Play on Monday (2026-12-23T20:33:19Z)
-  - Source: https://www.rotoballer.com/player-news/amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday/2029660
-- **Ka'imi Fairbairn** — Ka'imi Fairbairn Remains an Elite Option if Weather Holds (2026-12-23T20:27:16Z)
-  - Source: https://www.rotoballer.com/player-news/kaimi-fairbairn-remains-an-elite-option-if-weather-holds/2029667
-- **Bucky Irving** — Bucky Irving - DNP on Wednesday (2026-12-23T20:21:04Z)
-  - Irving wasn't spotted during the open portion of Wednesday's session, and his lack of activity to begin Week 16 prep has been confirmed. He was sidelined this past Sunday against the Saints after a week in which he made concerning social-media posts, but he then showed up at the Buccaneers facility Friday before his Week 15 absence. Head coach Todd Bowles told River Wells of SI.com on Wednesday, "The optimism is that he's getting better and hopefully he can join us," with regard to Irving. For as long as Irving is sidelined, Sean Tucker and Josh Williams will man Tampa Bay's backfield.
-- **Bijan Robinson** — Bijan Robinson - DNP on Wednesday (2026-12-23T20:09:09Z)
-  - Per Daniel Flick of The Atlanta Journal-Constitution, Robinson wasn't present for the media-access portion of Wednesday' session, so the running back's lack of activity to kick off Week 16 prep isn't a surprise. Head coach Kevin Stefanski told McElhaney on Monday that he considers Robinson to be "day-to-day" due to the knee injury that forced him out in the fourth quarter of this past Sunday's win at Washington. As a result, Wednesday's absence may be maintenance related, and how Robinson fares Thursday and Friday likely will be the determining factor in his status for Sunday's contest against the Buccaneers.
-- **Kyle Pitts Sr.** — Kyle Pitts Sr. (foot) limited in practice Wednesday  (2026-12-23T20:00:27.436000Z)
-  - Pitts is on track to be good to go for Week 16. He will be catching passes from Daniel Jones this week. 
-  - Source: https://www.fantasypros.com/nfl/news/628770/kyle-pitts-sr-foot-limited-practice-wednesday.php
-- **De'Zhaun Stribling** — De'Zhaun Stribling - Not practicing Wednesday (2026-12-23T19:57:53Z)
-  - Stribling was poised to work out this past weekend as a precursor to getting designated for return from IR. According to Shanahan, Stribling is dealing with residual soreness and thus won't take part in practice this week. Stribling has been sidelined since suffering an ankle injury in Week 1 that required surgery.
-- **Kyle Pitts Sr.** — Kyle Pitts - Opens week with limited practice (2026-12-23T19:57:24Z)
-  - For a third consecutive week, Pitts is making an appearance on the Atlanta injury report due to the lingering foot concern. Despite not turning in a full practice at any point in Weeks 14 or 15, Pitts played in both games and drew a combined 15 targets, so the injury didn't seem to be a drag on his production. Assuming the foot issue didn't worsen coming out of this past Sunday's 22-21 win over the Commanders, Pitts should be able to play this weekend versus the Buccaneers.
-- **De'Zhaun Stribling** — De'Zhaun Stribling (ankle) will not return to practice this week (2026-12-23T19:50:27.387000Z)
-  - 49ers coach Kyle Shanahan said he is hopeful Stribling can return to practice next week. 
-  - Source: https://www.fantasypros.com/nfl/news/628762/dezhaun-stribling-ankle-will-not-return-to-practice-this-week.php
-- **Mike Evans** — Mike Evans (Achilles) not practicing Wednesday  (2026-12-23T19:50:27.360000Z)
-  - Evans is dealing with injuries to both of his Achilles. His status for Week 16 is up in the air. 
-  - Source: https://www.fantasypros.com/nfl/news/628764/mike-evans-achilles-not-practicing-wednesday.php
-- **Deebo Samuel Sr.** — Deebo Samuel Sr. (shoulder) not practicing Wednesday  (2026-12-23T19:50:27.345000Z)
-  - Samuel suffered a shoulder injury last week. His status heading into Week 16 remains up in the air. 
-  - Source: https://www.fantasypros.com/nfl/news/628765/deebo-samuel-sr-shoulder-not-practicing-wednesday.php
-- **TreVeyon Henderson** — TreVeyon Henderson - Missing from practice Wednesday (2026-12-23T19:44:19Z)
-  - After being designated for return from injured reserve last week, Henderson turned in two limited and one full practice before ultimately being ruled out ahead of Monday's eventual 23-20 win over the Chiefs. Per Zac Ventola of SI.com, head coach Mike Vrabel said Tuesday that  he "didn't feel like that was in his best interest or our best interest" to activate Henderson for Week 15, but Vrabel didn't indicate that the running back experienced any recurrence of the unspecified neurological symptoms that resulted in his placement on IR on Nov. 14. That said, Henderson's absence from practice to begin Week 16 prep could hint at some sort of setback and at the very least casts some doubt on his chances of returning to action Sunday versus the Jets.
-- **Deebo Samuel Sr.** — Deebo Samuel - No practice Wednesday (2026-12-23T19:44:06Z)
-  - Samuel aggravated a right shoulder injury during last Thursday's win at the Chargers that forced an early exit. Head coach Kyle Shanahan told Nick Wagoner on Friday that Samuel isn't expected to require a long-term absence, but whether or not he's in danger of missing Sunday's game at Kansas City remains to be seen.
-- **Drake London** — Drake London - Practices in limited fashion (2026-12-23T19:41:15Z)
-  - London appears to be making rapid progress in his recovery from the concussion that he sustained during Sunday's 22-21 win over the Commanders. Just three days after the game, London was back on the field as the Falcons kicked off Week 16 prep, indicating that he's advanced through at least a few stages of the five-step concussion protocol. If he can turn in a full practice by the end of the week and gain clearance from an independent neurologist, London should be available for Sunday's game versus the Buccaneers.
-- **Colston Loveland** — Colston Loveland (knee) logs full practice Wednesday  (2026-12-23T19:40:28.276000Z)
-  - Loveland is on track to return for Friday's game against the Packers. He'll be a risky start for fantasy managers in his first game back. 
-  - Source: https://www.fantasypros.com/nfl/news/628760/colston-loveland-knee-logs-full-practice-wednesday.php
-- **Mike Evans** — Mike Evans - Not practicing Wednesday (2026-12-23T19:35:57Z)
-  - This comes as no surprise after Evans made an early exit from last Thursday's win at the Chargers due to a left Achilles injury. Head coach Kyle Shanahan told Barrows on Friday that Evans' new Achilles issue "doesn't seem as bad" as the right Achilles tendinitis that he's been dealing with since at least Week 6. In any case, the 49ers likely will make a decision on Evans' status for Sunday's game at Kansas City by the end of the week.
-- **Colston Loveland** — Colston Loveland - Looks poised to play Friday (2026-12-23T19:35:45Z)
-  - After turning in a limited session Tuesday in his first practice since sustaining an MCL sprain in his left knee Thanksgiving Day against the Lions, Loveland was able to handle full reps in Wednesday's practice. Barring any setbacks coming out of practice, Loveland looks like he'll be cleared to return to action Friday versus the Packers. However, head coach Ben Johnson intimated earlier Wednesday that Loveland will likely be on a "pitch count" if available Christmas Day, per Courtney Cronin of ESPN.com. As such, Loveland shouldn't be expected to immediately reclaim the 80-plus-percent snap share he had been handling earlier in the season, at least for Week 16.
