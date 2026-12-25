@@ -1,37 +1,15 @@
 {
-  "last_checked_at": "2026-12-25T07:29:22Z",
+  "last_checked_at": "2026-12-25T15:04:27Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 301,
   "new_story_ids": [
-    "nfl|11560|rotoballer|231889|1798154472000",
-    "nfl|11586|rotoballer|231891|1798155071000",
-    "nfl|11604|rotoballer|231912|1798158501000",
-    "nfl|11620|rotoballer|231894|1798155311000",
-    "nfl|11628|rotoballer|231896|1798155194000",
-    "nfl|11628|rotowire|655099|1798177598000",
-    "nfl|12474|rotowire|655091|1798167496000",
-    "nfl|12474|rotowire|655092|1798168851000",
-    "nfl|12474|rotowire|655097|1798176759000",
-    "nfl|12517|rotoballer|231903|1798156572000",
-    "nfl|12519|rotoballer|231892|1798154900000",
-    "nfl|12534|rotoballer|231904|1798157113000",
-    "nfl|12718|rotoballer|231897|1798155574000",
-    "nfl|2020|rotoballer|231909|1798158194000",
-    "nfl|3271|rotoballer|231901|1798156272000",
-    "nfl|3634|rotoballer|231908|1798157711000",
-    "nfl|421|rotoballer|231890|1798154711000",
-    "nfl|5022|rotowire|655103|1798179120000",
-    "nfl|6790|rotoballer|231907|1798156031000",
-    "nfl|6904|rotoballer|231910|1798158072000",
-    "nfl|7042|rotoballer|231885|1798144213000",
-    "nfl|7525|rotoballer|231900|1798156288000",
-    "nfl|7525|rotowire|655095|1798175494000",
-    "nfl|7569|rotoballer|231893|1798155531000",
-    "nfl|7569|rotowire|655094|1798174671000",
-    "nfl|8150|rotoballer|231895|1798155256000",
-    "nfl|9225|rotoballer|231902|1798156613000",
-    "nfl|9225|rotowire|655098|1798177173000",
-    "nfl|9758|rotowire|655096|1798176369000"
+    "nfl|11604|fantasy_pros|629072|1798184735643",
+    "nfl|12509|fantasy_pros|629069|1798184735680",
+    "nfl|13287|fantasy_pros|629076|1798184735584",
+    "nfl|4018|rotowire|655104|1798202007000",
+    "nfl|7547|fantasy_pros|629075|1798184735596",
+    "nfl|8205|fantasy_pros|629074|1798184735612",
+    "nfl|9482|fantasy_pros|629071|1798184735655"
   ],
   "schema_version": 1,
   "source": {
@@ -41,6 +19,152 @@
     "provider": "Sleeper"
   },
   "stories": [
+    {
+      "analysis": "With Zach Charbonnet (concussion) ruled out for the contest, and both Jadarian Price (knee) and George Holani (knee) on IR, Mixon will provide Seattle with some needed Week 16 backfield depth. Per Rapoport, Emmanuel Wilson should be the team's lead back versus Los Angeles, but in his first regular-season game since the 2024 campaign, Mixon will be available in a complementary role, with Velus Jones also on hand. The veteran back's Friday workload isn't easy to forecast, plus Charbonnet could be back next week, but the 9-5 Seahawks' backfield situation is nonetheless one to continue monitoring, considering how much it's been impacted by injuries thus far.",
+      "description": "The Seahawks plan to elevate Mixon from their practice squad ahead of Friday night's game against the Rams, Ian Rapoport of NFL Network reports.",
+      "metadata": {
+        "analysis": "With Zach Charbonnet (concussion) ruled out for the contest, and both Jadarian Price (knee) and George Holani (knee) on IR, Mixon will provide Seattle with some needed Week 16 backfield depth. Per Rapoport, Emmanuel Wilson should be the team's lead back versus Los Angeles, but in his first regular-season game since the 2024 campaign, Mixon will be available in a complementary role, with Velus Jones also on hand. The veteran back's Friday workload isn't easy to forecast, plus Charbonnet could be back next week, but the 9-5 Seahawks' backfield situation is nonetheless one to continue monitoring, considering how much it's been impacted by injuries thus far.",
+        "description": "The Seahawks plan to elevate Mixon from their practice squad ahead of Friday night's game against the Rams, Ian Rapoport of NFL Network reports.",
+        "title": "Joe Mixon - Slated to be elevated from practice squad",
+        "topic_id": "1442167920586137600"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4018",
+      "player_name": "Joe Mixon",
+      "position": "RB",
+      "published": 1798202007000,
+      "source": "rotowire",
+      "source_key": "655104",
+      "story_id": "nfl|4018|rotowire|655104|1798202007000",
+      "title": "Joe Mixon - Slated to be elevated from practice squad",
+      "url": null
+    },
+    {
+      "analysis": "Harris is continuing to work his way back, but he was unable to practice on Thursday. ",
+      "description": "Tre' Harris did not practice on Thursday. ",
+      "metadata": {
+        "analysis": "Harris is continuing to work his way back, but he was unable to practice on Thursday. ",
+        "description": "Tre' Harris did not practice on Thursday. ",
+        "title": "Tre' Harris (back) misses practice Thursday ",
+        "topic_id": "1442094939369390080",
+        "url": "https://www.fantasypros.com/nfl/news/629069/tre-harris-back-misses-practice-thursday.php"
+      },
+      "nfl_team": "LAC",
+      "player_id": "12509",
+      "player_name": "Tre' Harris",
+      "position": "WR",
+      "published": 1798184735680,
+      "source": "fantasy_pros",
+      "source_key": "629069",
+      "story_id": "nfl|12509|fantasy_pros|629069|1798184735680",
+      "title": "Tre' Harris (back) misses practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629069/tre-harris-back-misses-practice-thursday.php"
+    },
+    {
+      "analysis": "Mayer remains off the fantasy radar when Brock Bowers is healthy. ",
+      "description": "Michael Mayer did not practice on Thursday. ",
+      "metadata": {
+        "analysis": "Mayer remains off the fantasy radar when Brock Bowers is healthy. ",
+        "description": "Michael Mayer did not practice on Thursday. ",
+        "title": "Michael Mayer (knee) misses practice Thursday ",
+        "topic_id": "1442094939264532480",
+        "url": "https://www.fantasypros.com/nfl/news/629071/michael-mayer-knee-misses-practice-thursday.php"
+      },
+      "nfl_team": "LV",
+      "player_id": "9482",
+      "player_name": "Michael Mayer",
+      "position": "TE",
+      "published": 1798184735655,
+      "source": "fantasy_pros",
+      "source_key": "629071",
+      "story_id": "nfl|9482|fantasy_pros|629071|1798184735655",
+      "title": "Michael Mayer (knee) misses practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629071/michael-mayer-knee-misses-practice-thursday.php"
+    },
+    {
+      "analysis": "Bowers will remain a high-end TE1 heading into Sunday's game against the Titans. ",
+      "description": "Brock Bowers was a full participant in practice on Thursday. ",
+      "metadata": {
+        "analysis": "Bowers will remain a high-end TE1 heading into Sunday's game against the Titans. ",
+        "description": "Brock Bowers was a full participant in practice on Thursday. ",
+        "title": "Brock Bowers (ankle) logs full practice Thursday ",
+        "topic_id": "1442094939210006528",
+        "url": "https://www.fantasypros.com/nfl/news/629072/brock-bowers-ankle-logs-full-practice-thursday.php"
+      },
+      "nfl_team": "LV",
+      "player_id": "11604",
+      "player_name": "Brock Bowers",
+      "position": "TE",
+      "published": 1798184735643,
+      "source": "fantasy_pros",
+      "source_key": "629072",
+      "story_id": "nfl|11604|fantasy_pros|629072|1798184735643",
+      "title": "Brock Bowers (ankle) logs full practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629072/brock-bowers-ankle-logs-full-practice-thursday.php"
+    },
+    {
+      "analysis": "Pacheco remains up in the air heading into Monday's game against the Giants. ",
+      "description": "Isiah Pacheco was limited in practice on Thursday. ",
+      "metadata": {
+        "analysis": "Pacheco remains up in the air heading into Monday's game against the Giants. ",
+        "description": "Isiah Pacheco was limited in practice on Thursday. ",
+        "title": "Isiah Pacheco (ankle) limited in practice Thursday ",
+        "topic_id": "1442094939079983104",
+        "url": "https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php"
+      },
+      "nfl_team": "DET",
+      "player_id": "8205",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "published": 1798184735612,
+      "source": "fantasy_pros",
+      "source_key": "629074",
+      "story_id": "nfl|8205|fantasy_pros|629074|1798184735612",
+      "title": "Isiah Pacheco (ankle) limited in practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php"
+    },
+    {
+      "analysis": "Brown remains up in the air heading into Monday's game against the Giants. ",
+      "description": "Amon-Ra St. Brown did not practice on Thursday. ",
+      "metadata": {
+        "analysis": "Brown remains up in the air heading into Monday's game against the Giants. ",
+        "description": "Amon-Ra St. Brown did not practice on Thursday. ",
+        "title": "Amon-Ra St. Brown (ribs) misses practice Thursday ",
+        "topic_id": "1442094939021262848",
+        "url": "https://www.fantasypros.com/nfl/news/629075/amon-ra-st-brown-ribs-misses-practice-thursday.php"
+      },
+      "nfl_team": "DET",
+      "player_id": "7547",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "published": 1798184735596,
+      "source": "fantasy_pros",
+      "source_key": "629075",
+      "story_id": "nfl|7547|fantasy_pros|629075|1798184735596",
+      "title": "Amon-Ra St. Brown (ribs) misses practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629075/amon-ra-st-brown-ribs-misses-practice-thursday.php"
+    },
+    {
+      "analysis": "Love is on track to have a chance to return in Week 16. ",
+      "description": "Jeremiyah Love was limited in practice on Thursday. ",
+      "metadata": {
+        "analysis": "Love is on track to have a chance to return in Week 16. ",
+        "description": "Jeremiyah Love was limited in practice on Thursday. ",
+        "title": "Jeremiyah Love (ankle) limited in practice Thursday ",
+        "topic_id": "1442094938970931200",
+        "url": "https://www.fantasypros.com/nfl/news/629076/jeremiyah-love-ankle-limited-practice-thursday.php"
+      },
+      "nfl_team": "ARI",
+      "player_id": "13287",
+      "player_name": "Jeremiyah Love",
+      "position": "RB",
+      "published": 1798184735584,
+      "source": "fantasy_pros",
+      "source_key": "629076",
+      "story_id": "nfl|13287|fantasy_pros|629076|1798184735584",
+      "title": "Jeremiyah Love (ankle) limited in practice Thursday ",
+      "url": "https://www.fantasypros.com/nfl/news/629076/jeremiyah-love-ankle-limited-practice-thursday.php"
+    },
     {
       "analysis": "Goedert had a reasonably productive return from a three-game absence because of a shoulder injury, tying for second in receptions while also slotting in as the runner-up in receiving yards for the Eagles on the night. Goedert was working with Tanner McKee as his quarterback, as Joe Milton (IR, ankle) is unavailable the rest of the way. As such, the veteran tight end's production may be somewhat capped over the final two games, but Goedert will have some extra time to reestablish his chemistry with McKee before a Week 17 road matchup against the 49ers on Sunday, Jan. 3.",
       "description": "Goedert secured all three targets for 39 yards in the Eagles' 17-13 loss to the Texans on Thursday.",
@@ -122,10 +246,10 @@
       "url": null
     },
     {
-      "analysis": "Despite not taking any sacks while facing a pass defense that had  struggled at times this season, Stroud finished with a season low in passing yards on a night when Tank Dell (abdomen) was inactive but Kayshon Boutte returned from a four-game absence. However, the veteran signal-caller did throw multiple TD passes for the first time in four games, recording impressive scoring strikes to Foster Moreau (16 yards) and Marvin Harrison (29 yards) in the first and fourth quarters, respectively, while rolling right to evade pressure. The latter score proved to be the game winner, and it came after Stroud had tweaked his ankle on the prior possession and had it taped up on the sideline. The late TD affords Stroud some momentum heading into a Week 17 road matchup against the Packers on Monday night, Jan. 4, a game he'll have several extra days to get healthy for.",
+      "analysis": "Despite not taking any sacks while facing a pass defense that had  struggled at times this season, Stroud finished with a season low in passing yards on a night when Tank Dell (abdomen) was inactive but Kayshon Boutte returned from a four-game absence. However, the veteran signal-caller did throw multiple TD passes for the first time in four games, recording impressive scoring strikes to Foster Moreau (16 yards) and Marvin Harrison (29 yards) in the first and fourth quarters, respectively, while rolling right to evade pressure. The latter score proved to be the game-winner, and it came after Stroud had tweaked his ankle on the prior possession and had it taped up on the sideline. The late TD affords Stroud some momentum heading into a Week 17 road matchup against the Packers on Monday night, Jan. 4, a game he'll have several extra days to get healthy for.",
       "description": "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday.",
       "metadata": {
-        "analysis": "Despite not taking any sacks while facing a pass defense that had  struggled at times this season, Stroud finished with a season low in passing yards on a night when Tank Dell (abdomen) was inactive but Kayshon Boutte returned from a four-game absence. However, the veteran signal-caller did throw multiple TD passes for the first time in four games, recording impressive scoring strikes to Foster Moreau (16 yards) and Marvin Harrison (29 yards) in the first and fourth quarters, respectively, while rolling right to evade pressure. The latter score proved to be the game winner, and it came after Stroud had tweaked his ankle on the prior possession and had it taped up on the sideline. The late TD affords Stroud some momentum heading into a Week 17 road matchup against the Packers on Monday night, Jan. 4, a game he'll have several extra days to get healthy for.",
+        "analysis": "Despite not taking any sacks while facing a pass defense that had  struggled at times this season, Stroud finished with a season low in passing yards on a night when Tank Dell (abdomen) was inactive but Kayshon Boutte returned from a four-game absence. However, the veteran signal-caller did throw multiple TD passes for the first time in four games, recording impressive scoring strikes to Foster Moreau (16 yards) and Marvin Harrison (29 yards) in the first and fourth quarters, respectively, while rolling right to evade pressure. The latter score proved to be the game-winner, and it came after Stroud had tweaked his ankle on the prior possession and had it taped up on the sideline. The late TD affords Stroud some momentum heading into a Week 17 road matchup against the Packers on Monday night, Jan. 4, a game he'll have several extra days to get healthy for.",
         "description": "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday.",
         "title": "C.J. Stroud - Two TD strikes in win",
         "topic_id": "1442060957273583616"
@@ -127567,89 +127691,6 @@
       "story_id": "nfl|6813|rotowire|649703|1795621151000",
       "title": "Jonathan Taylor - Getting new QB for Week 12",
       "url": null
-    },
-    {
-      "analysis": "The Steelers announced late Tuesday that Mason Rudolph would start Friday's game against the Broncos and that Rodgers would be inactive for the same contest, and Rodgers is seemingly none too pleased with the decision. Per Gerry Dulac of the Pittsburgh Post-Gazette, the situation been \"brewing for a while\" and \"reached the point of no return\" following the late-night announcement, leaving Rodgers' future with the Steelers uncertain. According to Adam Schefter of ESPN, Rodgers' absence Wednesday was excused, as the Steelers are giving the veteran signal-caller some time to process his benching.",
-      "description": "Rodgers wasn't present at the Steelers' facility Wednesday morning and isn't expected to participate in practice, NFL reporter Jordan Schultz.",
-      "metadata": {
-        "analysis": "The Steelers announced late Tuesday that Mason Rudolph would start Friday's game against the Broncos and that Rodgers would be inactive for the same contest, and Rodgers is seemingly none too pleased with the decision. Per Gerry Dulac of the Pittsburgh Post-Gazette, the situation been \"brewing for a while\" and \"reached the point of no return\" following the late-night announcement, leaving Rodgers' future with the Steelers uncertain. According to Adam Schefter of ESPN, Rodgers' absence Wednesday was excused, as the Steelers are giving the veteran signal-caller some time to process his benching.",
-        "description": "Rodgers wasn't present at the Steelers' facility Wednesday morning and isn't expected to participate in practice, NFL reporter Jordan Schultz.",
-        "title": "Aaron Rodgers - Absent from team facility Wednesday",
-        "topic_id": "1431323850116714496"
-      },
-      "nfl_team": "PIT",
-      "player_id": "96",
-      "player_name": "Aaron Rodgers",
-      "position": "QB",
-      "published": 1795616439000,
-      "source": "rotowire",
-      "source_key": "649702",
-      "story_id": "nfl|96|rotowire|649702|1795616439000",
-      "title": "Aaron Rodgers - Absent from team facility Wednesday",
-      "url": null
-    },
-    {
-      "analysis": "Goedert will be a low-end TE1 play for fantasy managers in a favorable matchup against the Cowboys on Thursday. ",
-      "description": "Dallas Goedert was a full participant in practice on Tuesday. ",
-      "metadata": {
-        "analysis": "Goedert will be a low-end TE1 play for fantasy managers in a favorable matchup against the Cowboys on Thursday. ",
-        "description": "Dallas Goedert was a full participant in practice on Tuesday. ",
-        "title": "Dallas Goedert (shin) logs full practice Tuesday ",
-        "topic_id": "1431220665872035840",
-        "url": "https://www.fantasypros.com/nfl/news/622433/dallas-goedert-shin-logs-full-practice-tuesday.php"
-      },
-      "nfl_team": "PHI",
-      "player_id": "5022",
-      "player_name": "Dallas Goedert",
-      "position": "TE",
-      "published": 1795592106845,
-      "source": "fantasy_pros",
-      "source_key": "622433",
-      "story_id": "nfl|5022|fantasy_pros|622433|1795592106845",
-      "title": "Dallas Goedert (shin) logs full practice Tuesday ",
-      "url": "https://www.fantasypros.com/nfl/news/622433/dallas-goedert-shin-logs-full-practice-tuesday.php"
-    },
-    {
-      "analysis": "Barkley is on track to be a full-go for Thursday's game against the Cowboys. He'll be an RB2 play for fantasy managers. ",
-      "description": "Saquon Barkley was a full participant in practice on Tuesday. ",
-      "metadata": {
-        "analysis": "Barkley is on track to be a full-go for Thursday's game against the Cowboys. He'll be an RB2 play for fantasy managers. ",
-        "description": "Saquon Barkley was a full participant in practice on Tuesday. ",
-        "title": "Saquon Barkley (neck/illness) logs full practice Tuesday ",
-        "topic_id": "1431220665746206720",
-        "url": "https://www.fantasypros.com/nfl/news/622435/saquon-barkley-neckillness-logs-full-practice-tuesday.php"
-      },
-      "nfl_team": "PHI",
-      "player_id": "4866",
-      "player_name": "Saquon Barkley",
-      "position": "RB",
-      "published": 1795592106813,
-      "source": "fantasy_pros",
-      "source_key": "622435",
-      "story_id": "nfl|4866|fantasy_pros|622435|1795592106813",
-      "title": "Saquon Barkley (neck/illness) logs full practice Tuesday ",
-      "url": "https://www.fantasypros.com/nfl/news/622435/saquon-barkley-neckillness-logs-full-practice-tuesday.php"
-    },
-    {
-      "analysis": "Bryant will be a full-go for Friday's game against the Steelers. ",
-      "description": "Pat Bryant was a full participant in practice on Tuesday. ",
-      "metadata": {
-        "analysis": "Bryant will be a full-go for Friday's game against the Steelers. ",
-        "description": "Pat Bryant was a full participant in practice on Tuesday. ",
-        "title": "Pat Bryant (ankle) logs full practice Tuesday ",
-        "topic_id": "1431220665691680768",
-        "url": "https://www.fantasypros.com/nfl/news/622436/pat-bryant-ankle-logs-full-practice-tuesday.php"
-      },
-      "nfl_team": "DEN",
-      "player_id": "12492",
-      "player_name": "Pat Bryant",
-      "position": "WR",
-      "published": 1795592106803,
-      "source": "fantasy_pros",
-      "source_key": "622436",
-      "story_id": "nfl|12492|fantasy_pros|622436|1795592106803",
-      "title": "Pat Bryant (ankle) logs full practice Tuesday ",
-      "url": "https://www.fantasypros.com/nfl/news/622436/pat-bryant-ankle-logs-full-practice-tuesday.php"
     }
   ]
 }
