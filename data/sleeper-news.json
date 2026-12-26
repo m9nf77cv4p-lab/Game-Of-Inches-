@@ -1,100 +1,40 @@
 {
-  "last_checked_at": "2026-12-26T18:23:55Z",
+  "last_checked_at": "2026-12-26T22:13:52Z",
   "league_id": "1312075409780649984",
-  "monitored_player_count": 301,
+  "monitored_player_count": 300,
   "new_story_ids": [
-    "nfl|10213|rotoballer|232083|1798282699000",
-    "nfl|10236|fantasy_pros|629212|1798294846379",
-    "nfl|11292|rotoballer|232075|1798281686000",
-    "nfl|11435|fantasy_pros|629236|1798305347044",
-    "nfl|11539|rotoballer|232067|1798280531000",
-    "nfl|11562|rotoballer|232059|1798278312000",
-    "nfl|11566|rotoballer|232088|1798283660000",
-    "nfl|11576|rotoballer|232090|1798284072000",
-    "nfl|11579|rotoballer|232063|1798279211000",
-    "nfl|11581|rotowire|655285|1798300842000",
-    "nfl|11583|rotoballer|232077|1798282154000",
-    "nfl|11584|rotoballer|232100|1798284417000",
-    "nfl|11586|fantasy_pros|629228|1798303547076",
-    "nfl|11603|fantasy_pros|629235|1798305347055",
-    "nfl|11625|rotoballer|232094|1798284320000",
-    "nfl|11637|fantasy_pros|629211|1798294245990",
-    "nfl|11637|rotowire|655291|1798302825000",
-    "nfl|11646|rotoballer|232061|1798278556000",
-    "nfl|11834|rotoballer|232070|1798281128000",
-    "nfl|12499|rotoballer|232079|1798282014000",
-    "nfl|12506|rotoballer|232052|1798275916000",
-    "nfl|12512|rotoballer|232050|1798274593000",
-    "nfl|12524|rotoballer|232049|1798274057000",
-    "nfl|12526|rotoballer|232081|1798282932000",
-    "nfl|12533|rotoballer|232093|1798284438000",
-    "nfl|12535|rotoballer|232058|1798277830000",
-    "nfl|12718|fantasy_pros|629225|1798302946524",
-    "nfl|13269|rotoballer|232085|1798283597000",
-    "nfl|13276|rotoballer|232092|1798284556000",
-    "nfl|13278|fantasy_pros|629220|1798299946744",
-    "nfl|13278|rotowire|655302|1798306468000",
-    "nfl|13281|rotoballer|232066|1798280597000",
-    "nfl|13298|rotoballer|232053|1798275611000",
-    "nfl|13301|rotoballer|232104|1798286898000",
-    "nfl|13320|rotoballer|232113|1798289308000",
-    "nfl|13346|rotoballer|232051|1798275110000",
-    "nfl|13414|rotoballer|232064|1798279100000",
-    "nfl|13421|rotoballer|232091|1798284011000",
-    "nfl|13670|rotoballer|232060|1798278672000",
-    "nfl|1373|rotoballer|232087|1798283899000",
-    "nfl|1479|rotoballer|232057|1798277304000",
-    "nfl|1945|fantasy_pros|629246|1798306246926",
-    "nfl|1945|rotoballer|232111|1798288933000",
-    "nfl|1945|rotowire|655301|1798305938000",
-    "nfl|2133|rotoballer|232055|1798276213000",
-    "nfl|2133|rotowire|655275|1798292865000",
-    "nfl|2449|rotoballer|232097|1798284797000",
-    "nfl|3214|rotoballer|232086|1798283302000",
-    "nfl|3271|fantasy_pros|629223|1798302946552",
-    "nfl|3271|rotowire|655295|1798304519000",
-    "nfl|3634|rotowire|655287|1798301647000",
-    "nfl|4018|fantasy_pros|629232|1798304747164",
-    "nfl|4018|rotowire|655276|1798297727000",
-    "nfl|4039|fantasy_pros|629234|1798304747130",
-    "nfl|4039|rotowire|655282|1798299735000",
-    "nfl|4177|rotoballer|232080|1798282572000",
-    "nfl|421|fantasy_pros|629227|1798303547092",
-    "nfl|4943|fantasy_pros|629238|1798305646980",
-    "nfl|4983|fantasy_pros|629214|1798295145487",
-    "nfl|4984|fantasy_pros|629216|1798295746092",
-    "nfl|5119|rotoballer|232098|1798284671000",
-    "nfl|5870|rotoballer|232105|1798287011000",
-    "nfl|7002|rotoballer|232072|1798281515000",
-    "nfl|7042|fantasy_pros|629206|1798292745829",
-    "nfl|7526|rotowire|655277|1798298124000",
-    "nfl|7543|rotoballer|232062|1798278912000",
-    "nfl|7547|rotoballer|232112|1798289472000",
-    "nfl|7547|rotowire|655299|1798305476000",
-    "nfl|7553|rotoballer|232102|1798285992000",
-    "nfl|7594|rotoballer|232073|1798281932000",
-    "nfl|7600|fantasy_pros|629242|1798305947272",
-    "nfl|7600|rotoballer|232108|1798287973000",
-    "nfl|7600|rotowire|655300|1798305692000",
-    "nfl|7611|rotoballer|232076|1798282211000",
-    "nfl|7694|rotoballer|232069|1798281197000",
-    "nfl|7694|rotoballer|232084|1798282632000",
-    "nfl|8119|rotoballer|232110|1798288272000",
-    "nfl|8134|fantasy_pros|629213|1798294846363",
-    "nfl|8138|fantasy_pros|629215|1798295746106",
-    "nfl|8144|rotoballer|232065|1798279997000",
-    "nfl|8146|rotoballer|232095|1798284316000",
-    "nfl|8150|fantasy_pros|629226|1798303547111",
-    "nfl|8154|rotoballer|232056|1798276932000",
-    "nfl|8154|rotoballer|232101|1798284972000",
-    "nfl|8155|rotoballer|232089|1798284132000",
-    "nfl|8210|rotoballer|232106|1798287432000",
-    "nfl|8676|fantasy_pros|629233|1798304747145",
-    "nfl|8676|rotowire|655281|1798299488000",
-    "nfl|9228|rotoballer|232074|1798281794000",
-    "nfl|9229|rotoballer|232068|1798280412000",
-    "nfl|9488|fantasy_pros|629237|1798305347031",
-    "nfl|9501|rotoballer|232082|1798282872000"
+    "nfl|10859|rotoballer|232146|1798301411000",
+    "nfl|11584|rotoballer|232131|1798294213000",
+    "nfl|11635|rotoballer|232121|1798292712000",
+    "nfl|12507|rotoballer|232116|1798291994000",
+    "nfl|12524|rotoballer|232136|1798297099000",
+    "nfl|12534|rotoballer|232130|1798293500000",
+    "nfl|12535|rotoballer|232144|1798301113000",
+    "nfl|3163|rotoballer|232140|1798300632000",
+    "nfl|3198|rotoballer|232125|1798293232000",
+    "nfl|3257|rotoballer|232122|1798293072000",
+    "nfl|4018|rotowire|655318|1798322965000",
+    "nfl|4033|rotoballer|232126|1798293195000",
+    "nfl|4147|rotowire|655308|1798316065000",
+    "nfl|5012|rotoballer|232128|1798293672000",
+    "nfl|5870|rotowire|655314|1798319111000",
+    "nfl|5995|rotoballer|232123|1798293431000",
+    "nfl|6797|rotoballer|232114|1798291811000",
+    "nfl|6803|rotowire|655317|1798322076000",
+    "nfl|7547|fantasy_pros|629258|1798312247629",
+    "nfl|7547|fantasy_pros|629267|1798321548521",
+    "nfl|7547|rotowire|655312|1798318355000",
+    "nfl|8148|rotoballer|232143|1798301171000",
+    "nfl|8205|fantasy_pros|629272|1798322748789",
+    "nfl|8205|rotoballer|232148|1798302611000",
+    "nfl|8205|rotowire|655313|1798318514000",
+    "nfl|9221|rotoballer|232139|1798300699000",
+    "nfl|9224|fantasy_pros|629260|1798312847621",
+    "nfl|9224|fantasy_pros|629262|1798315847911",
+    "nfl|9224|rotowire|655307|1798315723000",
+    "nfl|9511|rotoballer|232118|1798292175000",
+    "nfl|9754|rotoballer|232120|1798292891000",
+    "nfl|9997|rotoballer|232129|1798293611000"
   ],
   "schema_version": 1,
   "source": {
@@ -104,6 +44,251 @@
     "provider": "Sleeper"
   },
   "stories": [
+    {
+      "analysis": "Mixon saw his first regular-season action since 2024 on Friday against the Rams and carried seven times for 13 yards while catching his only target for four yards. He worked behind Emanuel Wilson, as Zach Charbonnet was sidelined due to a concussion. It remains to be seen if Mixon will be elevated again for Week 17 if Charbonnet is able to return, as Seattle also has Velus Jones on the 53-man roster. It's worth noting that Mixon logged more offensive snaps (10) than Jones (six) on Friday.",
+      "description": "Mixon reverted to Seattle's practice squad Saturday, per the NFL's transaction log.",
+      "metadata": {
+        "analysis": "Mixon saw his first regular-season action since 2024 on Friday against the Rams and carried seven times for 13 yards while catching his only target for four yards. He worked behind Emanuel Wilson, as Zach Charbonnet was sidelined due to a concussion. It remains to be seen if Mixon will be elevated again for Week 17 if Charbonnet is able to return, as Seattle also has Velus Jones on the 53-man roster. It's worth noting that Mixon logged more offensive snaps (10) than Jones (six) on Friday.",
+        "description": "Mixon reverted to Seattle's practice squad Saturday, per the NFL's transaction log.",
+        "title": "Joe Mixon - Moves back to practice squad",
+        "topic_id": "1442675060060995584"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4018",
+      "player_name": "Joe Mixon",
+      "position": "RB",
+      "published": 1798322965000,
+      "source": "rotowire",
+      "source_key": "655318",
+      "story_id": "nfl|4018|rotowire|655318|1798322965000",
+      "title": "Joe Mixon - Moves back to practice squad",
+      "url": null
+    },
+    {
+      "analysis": "Pacheco was limited in practice during the week. He will return to backup Jahmyr Gibbs if he is cleared. ",
+      "description": "Isiah Pacheco is listed as questionable for Monday's game against the Giants. ",
+      "metadata": {
+        "analysis": "Pacheco was limited in practice during the week. He will return to backup Jahmyr Gibbs if he is cleared. ",
+        "description": "Isiah Pacheco is listed as questionable for Monday's game against the Giants. ",
+        "title": "Isiah Pacheco (ankle) listed questionable for Week 16",
+        "topic_id": "1442673808304529408",
+        "url": "https://www.fantasypros.com/nfl/news/629272/isiah-pacheco-ankle-listed-questionable-week-16.php"
+      },
+      "nfl_team": "DET",
+      "player_id": "8205",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "published": 1798322748789,
+      "source": "fantasy_pros",
+      "source_key": "629272",
+      "story_id": "nfl|8205|fantasy_pros|629272|1798322748789",
+      "title": "Isiah Pacheco (ankle) listed questionable for Week 16",
+      "url": "https://www.fantasypros.com/nfl/news/629272/isiah-pacheco-ankle-listed-questionable-week-16.php"
+    },
+    {
+      "analysis": "Aiyuk is working through a lower-body injury, so the Commanders opted to elevate wide receiver Nick DeGennaro from the practice squad to the active roster for Saturday night's contest. Aiyuk has yet to appear in a game since signing with Washington's practice squad in November, and his next opportunity to do so is Week 17 against the Jaguars on Saturday, Jan. 2.",
+      "description": "Aiyuk (lower body) was not elevated from the practice squad to the active roster ahead of Saturday's game against the Vikings, Ben Standig of The Team 980 Washington D.C. reports.",
+      "metadata": {
+        "analysis": "Aiyuk is working through a lower-body injury, so the Commanders opted to elevate wide receiver Nick DeGennaro from the practice squad to the active roster for Saturday night's contest. Aiyuk has yet to appear in a game since signing with Washington's practice squad in November, and his next opportunity to do so is Week 17 against the Jaguars on Saturday, Jan. 2.",
+        "description": "Aiyuk (lower body) was not elevated from the practice squad to the active roster ahead of Saturday's game against the Vikings, Ben Standig of The Team 980 Washington D.C. reports.",
+        "title": "Brandon Aiyuk - Not elevated for Week 16",
+        "topic_id": "1442672543327584256"
+      },
+      "nfl_team": "WAS",
+      "player_id": "6803",
+      "player_name": "Brandon Aiyuk",
+      "position": "WR",
+      "published": 1798322076000,
+      "source": "rotowire",
+      "source_key": "655317",
+      "story_id": "nfl|6803|rotowire|655317|1798322076000",
+      "title": "Brandon Aiyuk - Not elevated for Week 16",
+      "url": null
+    },
+    {
+      "analysis": "St. Brown struggled to practice any further than a limited basis on a shortened week for head coach Dan Campbell after suffering the injury in Week 15 against the Minnesota Vikings. If the pass-catcher is unable to suit up, Jameson Williams would slide into a WR1 role while Isaac TeSlaa and Tay Martin would see increased snaps against the Giants Monday night.",
+      "description": "Amon-Ra St. Brown (ribs) is questionable for Week 16 for the Detroit Lions against the New York Giants according to Adam Schefter.",
+      "metadata": {
+        "analysis": "St. Brown struggled to practice any further than a limited basis on a shortened week for head coach Dan Campbell after suffering the injury in Week 15 against the Minnesota Vikings. If the pass-catcher is unable to suit up, Jameson Williams would slide into a WR1 role while Isaac TeSlaa and Tay Martin would see increased snaps against the Giants Monday night.",
+        "description": "Amon-Ra St. Brown (ribs) is questionable for Week 16 for the Detroit Lions against the New York Giants according to Adam Schefter.",
+        "title": "Amon-Ra St. Brown (ribs) questionable for Week 16",
+        "topic_id": "1442668774015664128",
+        "url": "https://www.fantasypros.com/nfl/news/629267/amon-ra-st-brown-ribs-questionable-week-16.php"
+      },
+      "nfl_team": "DET",
+      "player_id": "7547",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "published": 1798321548521,
+      "source": "fantasy_pros",
+      "source_key": "629267",
+      "story_id": "nfl|7547|fantasy_pros|629267|1798321548521",
+      "title": "Amon-Ra St. Brown (ribs) questionable for Week 16",
+      "url": "https://www.fantasypros.com/nfl/news/629267/amon-ra-st-brown-ribs-questionable-week-16.php"
+    },
+    {
+      "analysis": "Jones will take over as the Falcons' starter for Andy Dalton despite the latter leading Atlanta to a come-from-behind victory against the Commanders in Week 15. The decision to start Jones on Sunday (and the final two games of the regular season) will give the Falcons the opportunity to evaluate the veteran quarterback and determine whether to bring him back for 2027.",
+      "description": "Jones was elevated from Atlanta's practice squad Saturday ahead of Sunday's game against the Buccaneers.",
+      "metadata": {
+        "analysis": "Jones will take over as the Falcons' starter for Andy Dalton despite the latter leading Atlanta to a come-from-behind victory against the Commanders in Week 15. The decision to start Jones on Sunday (and the final two games of the regular season) will give the Falcons the opportunity to evaluate the veteran quarterback and determine whether to bring him back for 2027.",
+        "description": "Jones was elevated from Atlanta's practice squad Saturday ahead of Sunday's game against the Buccaneers.",
+        "title": "Daniel Jones - Elevated from practice squad",
+        "topic_id": "1442659958930829312"
+      },
+      "nfl_team": "ATL",
+      "player_id": "5870",
+      "player_name": "Daniel Jones",
+      "position": "QB",
+      "published": 1798319111000,
+      "source": "rotowire",
+      "source_key": "655314",
+      "story_id": "nfl|5870|rotowire|655314|1798319111000",
+      "title": "Daniel Jones - Elevated from practice squad",
+      "url": null
+    },
+    {
+      "analysis": "Pacheco's practice reps were limited all week due to an ankle injury that he picked up during the Lions' Week 14 win over the Titans. Sione Vaki and Jacob Saylors would both be in line for a slight bump in offensive snaps behind RB1 Jahmyr Gibbs if Pacheco is unable to play Monday.",
+      "description": "Pacheco (ankle) is listed as questionable for Monday's game against the Giants.",
+      "metadata": {
+        "analysis": "Pacheco's practice reps were limited all week due to an ankle injury that he picked up during the Lions' Week 14 win over the Titans. Sione Vaki and Jacob Saylors would both be in line for a slight bump in offensive snaps behind RB1 Jahmyr Gibbs if Pacheco is unable to play Monday.",
+        "description": "Pacheco (ankle) is listed as questionable for Monday's game against the Giants.",
+        "title": "Isiah Pacheco - Tagged as questionable for Week 16",
+        "topic_id": "1442656184812191744"
+      },
+      "nfl_team": "DET",
+      "player_id": "8205",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "published": 1798318514000,
+      "source": "rotowire",
+      "source_key": "655313",
+      "story_id": "nfl|8205|rotowire|655313|1798318514000",
+      "title": "Isiah Pacheco - Tagged as questionable for Week 16",
+      "url": null
+    },
+    {
+      "analysis": "St. Brown's practice reps during Week 16 prep were limited by a broken rib that he suffered against the Vikings in Week 15. The questionable tag for Monday Night Football will put fantasy managers in a bit of a bind with limited alternatives available if St. Brown doesn't play. In that event, Jameson Williams, Isaac TeSlaa and Tay Martin would serve as Detroit's top wide receivers, and Sam LaPorta and Jahmyr Gibbs would also be in line for more targets from Jared Goff.",
+      "description": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants.",
+      "metadata": {
+        "analysis": "St. Brown's practice reps during Week 16 prep were limited by a broken rib that he suffered against the Vikings in Week 15. The questionable tag for Monday Night Football will put fantasy managers in a bit of a bind with limited alternatives available if St. Brown doesn't play. In that event, Jameson Williams, Isaac TeSlaa and Tay Martin would serve as Detroit's top wide receivers, and Sam LaPorta and Jahmyr Gibbs would also be in line for more targets from Jared Goff.",
+        "description": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants.",
+        "title": "Amon-Ra St. Brown - Questionable for MNF",
+        "topic_id": "1442656184799608832"
+      },
+      "nfl_team": "DET",
+      "player_id": "7547",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "published": 1798318355000,
+      "source": "rotowire",
+      "source_key": "655312",
+      "story_id": "nfl|7547|rotowire|655312|1798318355000",
+      "title": "Amon-Ra St. Brown - Questionable for MNF",
+      "url": null
+    },
+    {
+      "analysis": "Bengals head coach Zac Taylor continually expressed optimism during Week 16 prep that Brown would play Saturday, but the fourth-year running back will end up being sidelined due to an ankle injury. Brown's absence means Perine will be Cincinnati's top running back, while Tahj Brooks should also see some work out of the backfield against a Colts defense that ranks 28th in the NFL in rushing yards allowed per game (131.5) this season. Also in the backfield mix versus Indy is practice squad elevation Kendall Milton. Across 14 games this season, Perine has turned 88 carries into 319 yards (3.6 YPC) and three touchdowns while adding 19 catches on 22 targets for 184 yards and a score.",
+      "description": "Perine is on track to be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+      "metadata": {
+        "analysis": "Bengals head coach Zac Taylor continually expressed optimism during Week 16 prep that Brown would play Saturday, but the fourth-year running back will end up being sidelined due to an ankle injury. Brown's absence means Perine will be Cincinnati's top running back, while Tahj Brooks should also see some work out of the backfield against a Colts defense that ranks 28th in the NFL in rushing yards allowed per game (131.5) this season. Also in the backfield mix versus Indy is practice squad elevation Kendall Milton. Across 14 games this season, Perine has turned 88 carries into 319 yards (3.6 YPC) and three touchdowns while adding 19 catches on 22 targets for 184 yards and a score.",
+        "description": "Perine is on track to be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+        "title": "Samaje Perine - Cincinnati's RB1 sans Brown",
+        "topic_id": "1442646117178146816"
+      },
+      "nfl_team": "CIN",
+      "player_id": "4147",
+      "player_name": "Samaje Perine",
+      "position": "RB",
+      "published": 1798316065000,
+      "source": "rotowire",
+      "source_key": "655308",
+      "story_id": "nfl|4147|rotowire|655308|1798316065000",
+      "title": "Samaje Perine - Cincinnati's RB1 sans Brown",
+      "url": null
+    },
+    {
+      "analysis": "Brown had originally been expected to suit up, but suffered an issue during pregame testing on his ankle. Samaje Perine will slide into an RB1 role against the Colts Saturday.",
+      "description": "Chase Brown (ankle) is officially inactive for Week 16 for the Cincinnati Bengals against the Indianapolis Colts according to Ian Rapoport.",
+      "metadata": {
+        "analysis": "Brown had originally been expected to suit up, but suffered an issue during pregame testing on his ankle. Samaje Perine will slide into an RB1 role against the Colts Saturday.",
+        "description": "Chase Brown (ankle) is officially inactive for Week 16 for the Cincinnati Bengals against the Indianapolis Colts according to Ian Rapoport.",
+        "title": "Chase Brown (ankle) inactive for Week 16",
+        "topic_id": "1442644863920148480",
+        "url": "https://www.fantasypros.com/nfl/news/629262/chase-brown-ankle-inactive-week-16.php"
+      },
+      "nfl_team": "CIN",
+      "player_id": "9224",
+      "player_name": "Chase Brown",
+      "position": "RB",
+      "published": 1798315847911,
+      "source": "fantasy_pros",
+      "source_key": "629262",
+      "story_id": "nfl|9224|fantasy_pros|629262|1798315847911",
+      "title": "Chase Brown (ankle) inactive for Week 16",
+      "url": "https://www.fantasypros.com/nfl/news/629262/chase-brown-ankle-inactive-week-16.php"
+    },
+    {
+      "analysis": "After logging a pair of limited practices Tuesday and Wednesday, Brown was deemed a full participant Thursday, before approaching Week 16 action with a questionable designation. Now that he's been made inactive Saturday, look for Samaje Perine to lead the Bengals' backfield versus Indy, with Tahj Brooks and Kendall Milton available to mix in. Brown's next chance to see game action will arrive next Thursday against the Ravens.",
+      "description": "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports.",
+      "metadata": {
+        "analysis": "After logging a pair of limited practices Tuesday and Wednesday, Brown was deemed a full participant Thursday, before approaching Week 16 action with a questionable designation. Now that he's been made inactive Saturday, look for Samaje Perine to lead the Bengals' backfield versus Indy, with Tahj Brooks and Kendall Milton available to mix in. Brown's next chance to see game action will arrive next Thursday against the Ravens.",
+        "description": "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports.",
+        "title": "Chase Brown - Inactive for Saturday's game",
+        "topic_id": "1442644857939062784"
+      },
+      "nfl_team": "CIN",
+      "player_id": "9224",
+      "player_name": "Chase Brown",
+      "position": "RB",
+      "published": 1798315723000,
+      "source": "rotowire",
+      "source_key": "655307",
+      "story_id": "nfl|9224|rotowire|655307|1798315723000",
+      "title": "Chase Brown - Inactive for Saturday's game",
+      "url": null
+    },
+    {
+      "analysis": "Brown was listed as questionable after being limited in practice all week. He is still managing the ankle injury that had him in doubt to play early in the week, but it appears he will be good to go. ",
+      "description": "Chase Brown is expected to play in Saturday's game against the Colts. ",
+      "metadata": {
+        "analysis": "Brown was listed as questionable after being limited in practice all week. He is still managing the ankle injury that had him in doubt to play early in the week, but it appears he will be good to go. ",
+        "description": "Chase Brown is expected to play in Saturday's game against the Colts. ",
+        "title": "Chase Brown (ankle) expected to play Saturday ",
+        "topic_id": "1442632279787593728",
+        "url": "https://www.fantasypros.com/nfl/news/629260/chase-brown-ankle-expected-to-play-saturday.php"
+      },
+      "nfl_team": "CIN",
+      "player_id": "9224",
+      "player_name": "Chase Brown",
+      "position": "RB",
+      "published": 1798312847621,
+      "source": "fantasy_pros",
+      "source_key": "629260",
+      "story_id": "nfl|9224|fantasy_pros|629260|1798312847621",
+      "title": "Chase Brown (ankle) expected to play Saturday ",
+      "url": "https://www.fantasypros.com/nfl/news/629260/chase-brown-ankle-expected-to-play-saturday.php"
+    },
+    {
+      "analysis": "St. Brown remains uncertain heading into Monday's game against the Giants. He will be a risky option for fantasy managers waiting till Monday. ",
+      "description": "Amon-Ra St. Brown will participate in the Lions walkthrough on Saturday.",
+      "metadata": {
+        "analysis": "St. Brown remains uncertain heading into Monday's game against the Giants. He will be a risky option for fantasy managers waiting till Monday. ",
+        "description": "Amon-Ra St. Brown will participate in the Lions walkthrough on Saturday.",
+        "title": "Amon-Ra St. Brown (ribs) will participate in walkthrough Saturday ",
+        "topic_id": "1442629763242917888",
+        "url": "https://www.fantasypros.com/nfl/news/629258/amon-ra-st-brown-ribs-will-participate-walkthrough-saturday.php"
+      },
+      "nfl_team": "DET",
+      "player_id": "7547",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "published": 1798312247629,
+      "source": "fantasy_pros",
+      "source_key": "629258",
+      "story_id": "nfl|7547|fantasy_pros|629258|1798312247629",
+      "title": "Amon-Ra St. Brown (ribs) will participate in walkthrough Saturday ",
+      "url": "https://www.fantasypros.com/nfl/news/629258/amon-ra-st-brown-ribs-will-participate-walkthrough-saturday.php"
+    },
     {
       "analysis": "It was the ninth time in 12 games that Klare failed to record a catch, with the last instance taking place in Week 12 against the Packers, and his 18 offensive snaps were a distant third to fellow tight ends Colby Parkinson (49) and Tyler Higbee (42). Klare's workload on offense figures to remain limited heading into Week 17 against the Buccaneers on Sunday, Jan. 3.",
       "description": "Klare failed to haul in his lone target during the Rams' 20-13 loss to the Seahawks on Friday.",
@@ -499,10 +684,10 @@
       "url": "https://www.fantasypros.com/nfl/news/629225/konata-mumpfield-leads-pass-catchers-week-16-loss-to-seahawks.php"
     },
     {
-      "analysis": "Coleman's 46 offensive snaps were second on the Bills behind DJ Moore (49) and ahead of Khalil Shakir (44 snaps). Coleman's four targets were tied for fourth most on the Bills, but the third-year wide receiver had only one catch to show for it, and he has caught one pass or zero in five of eight outings since the Bills' Week 7 bye. Moore sustained a left knee injury during the third quarter of Friday's game, but he was cleared to return and connected with Josh Allen on a game-winning, 46-yard touchdown pass in the fourth. Still, that injury is worth monitoring, as any missed time for Moore would open up an opportunity for a larger role on offense for Coleman. The Bills will remain on the road for Week 17 against the Dolphins on Sunday, Jan. 3.",
+      "analysis": "Coleman's 46 offensive snaps were second on the Bills behind DJ Moore (49) and ahead of Khalil Shakir (44 snaps). Coleman's four targets were tied for fourth most on the Bills, but the third-year wide receiver had only one catch to show for it, and he has caught one pass or zero in five of eight outings since the Bills' Week 7 bye. Moore sustained a left knee injury during the third quarter of Friday's game, but he was cleared to return and connected with Josh Allen on a game-winning, 46-yard touchdown pass in the fourth. Still, that injury is worth monitoring, as any missed time for Moore would open up an opportunity for a larger role on offense for Coleman, especially if the team clinches the No. 1 seed early and decides to rest Moore and other top players. The Bills will remain on the road for Week 17 against the Dolphins on Sunday, Jan. 3.",
       "description": "Coleman caught one of four targets for 12 yards during the Bills' 24-20 win over the Broncos on Friday.",
       "metadata": {
-        "analysis": "Coleman's 46 offensive snaps were second on the Bills behind DJ Moore (49) and ahead of Khalil Shakir (44 snaps). Coleman's four targets were tied for fourth most on the Bills, but the third-year wide receiver had only one catch to show for it, and he has caught one pass or zero in five of eight outings since the Bills' Week 7 bye. Moore sustained a left knee injury during the third quarter of Friday's game, but he was cleared to return and connected with Josh Allen on a game-winning, 46-yard touchdown pass in the fourth. Still, that injury is worth monitoring, as any missed time for Moore would open up an opportunity for a larger role on offense for Coleman. The Bills will remain on the road for Week 17 against the Dolphins on Sunday, Jan. 3.",
+        "analysis": "Coleman's 46 offensive snaps were second on the Bills behind DJ Moore (49) and ahead of Khalil Shakir (44 snaps). Coleman's four targets were tied for fourth most on the Bills, but the third-year wide receiver had only one catch to show for it, and he has caught one pass or zero in five of eight outings since the Bills' Week 7 bye. Moore sustained a left knee injury during the third quarter of Friday's game, but he was cleared to return and connected with Josh Allen on a game-winning, 46-yard touchdown pass in the fourth. Still, that injury is worth monitoring, as any missed time for Moore would open up an opportunity for a larger role on offense for Coleman, especially if the team clinches the No. 1 seed early and decides to rest Moore and other top players. The Bills will remain on the road for Week 17 against the Dolphins on Sunday, Jan. 3.",
         "description": "Coleman caught one of four targets for 12 yards during the Bills' 24-20 win over the Broncos on Friday.",
         "title": "Keon Coleman - Only one catch on Christmas",
         "topic_id": "1442590746547847169"
@@ -517,6 +702,26 @@
       "story_id": "nfl|11637|rotowire|655291|1798302825000",
       "title": "Keon Coleman - Only one catch on Christmas",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Detroit Lions running back Isiah Pacheco (ankle) is officially questionable to play against the New York Giants on Monday Night Football in Week 16, according to an official announcement from the team. Pacheco was listed as a limited participant on all three iterations of the Lions' injury report this week. The 27-year-old lacks standalone value in fantasy football as long as Jahmyr Gibbs is healthy, so there aren't too many managers sweating this injury designation. Nevertheless, whether he's available could impact the backfield split, with Gibbs presumably in line to share some of his touches if Pacheco ends up playing. There could also be some extra opportunities available for the backfield as a whole if wide receiver Amon-Ra St. Brown (rib) sits out this week. The Lions' official list of inactive players will be published at 6:45 p.m. EST on Monday.",
+      "metadata": {
+        "description": "Detroit Lions running back Isiah Pacheco (ankle) is officially questionable to play against the New York Giants on Monday Night Football in Week 16, according to an official announcement from the team. Pacheco was listed as a limited participant on all three iterations of the Lions' injury report this week. The 27-year-old lacks standalone value in fantasy football as long as Jahmyr Gibbs is healthy, so there aren't too many managers sweating this injury designation. Nevertheless, whether he's available could impact the backfield split, with Gibbs presumably in line to share some of his touches if Pacheco ends up playing. There could also be some extra opportunities available for the backfield as a whole if wide receiver Amon-Ra St. Brown (rib) sits out this week. The Lions' official list of inactive players will be published at 6:45 p.m. EST on Monday.",
+        "title": "Isiah Pacheco Questionable to Face the Giants in Week 16",
+        "topic_id": "1442666250328109056",
+        "url": "https://www.rotoballer.com/player-news/isiah-pacheco-questionable-to-face-the-giants-in-week-16/2031789"
+      },
+      "nfl_team": "DET",
+      "player_id": "8205",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "published": 1798302611000,
+      "source": "rotoballer",
+      "source_key": "232148",
+      "story_id": "nfl|8205|rotoballer|232148|1798302611000",
+      "title": "Isiah Pacheco Questionable to Face the Giants in Week 16",
+      "url": "https://www.rotoballer.com/player-news/isiah-pacheco-questionable-to-face-the-giants-in-week-16/2031789"
     },
     {
       "analysis": "Raymond's 30 offensive snaps were third most on the Bears on Friday, and while his three targets were his lowest since Week 8, he actually finished tied for third in that category behind Colston Loveland (five) and Luther Burden (four). In six games since the Bears' Week 10 bye, Raymond has caught 15 of 29 targets for 150 yards and a touchdown while operating as Chicago's WR3 behind Burden and Rome Odunze. The Bears will remain home for Week 17 against the Lions, who Raymond played five seasons for from 2021 to 2025.",
@@ -539,6 +744,66 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Detroit Lions tight end Sam LaPorta has had an underwhelming 2026 season for fantasy managers, recording 54 catches for 585 yards and four touchdowns on 83 targets across 14 games. The 25-year-old has been held under 30 receiving yards in three straight games, and he's logged just one touchdown catch since Week 5. However, LaPorta could see an increased workload in Week 16 against the New York Giants, as star Lions wide receiver Amon-Ra St. Brown (rib) is questionable to play due to a broken rib. St. Brown left Detroit's Week 15 win over the Minnesota Vikings early due to the injury, and LaPorta saw his highest target volume (8) since Week 4. If St. Brown is inactive, LaPorta profiles as a must-start tight end. If St. Brown plays, LaPorta is a low-end top-12 tight end option at best in Week 16.",
+      "metadata": {
+        "description": "Detroit Lions tight end Sam LaPorta has had an underwhelming 2026 season for fantasy managers, recording 54 catches for 585 yards and four touchdowns on 83 targets across 14 games. The 25-year-old has been held under 30 receiving yards in three straight games, and he's logged just one touchdown catch since Week 5. However, LaPorta could see an increased workload in Week 16 against the New York Giants, as star Lions wide receiver Amon-Ra St. Brown (rib) is questionable to play due to a broken rib. St. Brown left Detroit's Week 15 win over the Minnesota Vikings early due to the injury, and LaPorta saw his highest target volume (8) since Week 4. If St. Brown is inactive, LaPorta profiles as a must-start tight end. If St. Brown plays, LaPorta is a low-end top-12 tight end option at best in Week 16.",
+        "title": "Sam LaPorta Could See Heavy Target Volume in Week 16, Remains a Risky Start",
+        "topic_id": "1442662475127357440",
+        "url": "https://www.rotoballer.com/player-news/sam-laporta-could-see-heavy-target-volume-in-week-16-remains-a-risky-start/2031779"
+      },
+      "nfl_team": "DET",
+      "player_id": "10859",
+      "player_name": "Sam LaPorta",
+      "position": "TE",
+      "published": 1798301411000,
+      "source": "rotoballer",
+      "source_key": "232146",
+      "story_id": "nfl|10859|rotoballer|232146|1798301411000",
+      "title": "Sam LaPorta Could See Heavy Target Volume in Week 16, Remains a Risky Start",
+      "url": "https://www.rotoballer.com/player-news/sam-laporta-could-see-heavy-target-volume-in-week-16-remains-a-risky-start/2031779"
+    },
+    {
+      "analysis": null,
+      "description": "Detroit Lions wide receiver Jameson Williams has been the number two option in his team's passing game for most of the 2026 season. However, Lions WR1 Amon-Ra St. Brown (rib) suffered a broken rib in Week 15 that is threatening his availability for the team's Week 16 matchup against the New York Giants. Williams has been hot lately, recording 12 catches for 210 yards and a touchdown on 18 targets over his last two games. The 25-year-old is always a big-play threat, as he leads all qualified wideouts with an average of 16.7 yards per reception. If St. Brown is inactive against the Giants, Williams could also see one of his highest target-volume games of the year. Williams profiles as a borderline fantasy WR1 option without St. Brown, and a low-end fantasy WR2 if St. Brown is active in Week 16.",
+      "metadata": {
+        "description": "Detroit Lions wide receiver Jameson Williams has been the number two option in his team's passing game for most of the 2026 season. However, Lions WR1 Amon-Ra St. Brown (rib) suffered a broken rib in Week 15 that is threatening his availability for the team's Week 16 matchup against the New York Giants. Williams has been hot lately, recording 12 catches for 210 yards and a touchdown on 18 targets over his last two games. The 25-year-old is always a big-play threat, as he leads all qualified wideouts with an average of 16.7 yards per reception. If St. Brown is inactive against the Giants, Williams could also see one of his highest target-volume games of the year. Williams profiles as a borderline fantasy WR1 option without St. Brown, and a low-end fantasy WR2 if St. Brown is active in Week 16.",
+        "title": "Jameson Williams Could Be Poised for Significant Target Volume in Week 16",
+        "topic_id": "1442661216458649600",
+        "url": "https://www.rotoballer.com/player-news/jameson-williams-could-be-poised-for-significant-target-volume-in-week-16/2031777"
+      },
+      "nfl_team": "DET",
+      "player_id": "8148",
+      "player_name": "Jameson Williams",
+      "position": "WR",
+      "published": 1798301171000,
+      "source": "rotoballer",
+      "source_key": "232143",
+      "story_id": "nfl|8148|rotoballer|232143|1798301171000",
+      "title": "Jameson Williams Could Be Poised for Significant Target Volume in Week 16",
+      "url": "https://www.rotoballer.com/player-news/jameson-williams-could-be-poised-for-significant-target-volume-in-week-16/2031777"
+    },
+    {
+      "analysis": null,
+      "description": "Across 14 games in 2026, Detroit Lions wide receiver Isaac TeSlaa has recorded 16 catches for 273 yards and two touchdowns on just 36 targets. However, the 24-year-old could be poised for a larger role in Week 16 against the New York Giants, as star Lions wideout Amon-Ra St. Brown (rib) is battling a broken rib and is officially questionable to play. Across the three games this season in which he's seen at least five targets, TeSlaa has posted eight catches for 140 yards and a touchdown. The Giants are also tied for 28th in the NFL in passing touchdowns allowed (27) and are dealing with some key injuries in their secondary. If St. Brown is inactive, TeSlaa profiles as an intriguing streamer option for fantasy managers in Week 16. If St. Brown plays, TeSlaa is better left on fantasy benches.",
+      "metadata": {
+        "description": "Across 14 games in 2026, Detroit Lions wide receiver Isaac TeSlaa has recorded 16 catches for 273 yards and two touchdowns on just 36 targets. However, the 24-year-old could be poised for a larger role in Week 16 against the New York Giants, as star Lions wideout Amon-Ra St. Brown (rib) is battling a broken rib and is officially questionable to play. Across the three games this season in which he's seen at least five targets, TeSlaa has posted eight catches for 140 yards and a touchdown. The Giants are also tied for 28th in the NFL in passing touchdowns allowed (27) and are dealing with some key injuries in their secondary. If St. Brown is inactive, TeSlaa profiles as an intriguing streamer option for fantasy managers in Week 16. If St. Brown plays, TeSlaa is better left on fantasy benches.",
+        "title": "Isaac TeSlaa's Week 16 Outlook Dependent on Health of Teammate",
+        "topic_id": "1442661216454455296",
+        "url": "https://www.rotoballer.com/player-news/isaac-teslaas-week-16-outlook-dependent-on-health-of-teammate/2031775"
+      },
+      "nfl_team": "DET",
+      "player_id": "12535",
+      "player_name": "Isaac TeSlaa",
+      "position": "WR",
+      "published": 1798301113000,
+      "source": "rotoballer",
+      "source_key": "232144",
+      "story_id": "nfl|12535|rotoballer|232144|1798301113000",
+      "title": "Isaac TeSlaa's Week 16 Outlook Dependent on Health of Teammate",
+      "url": "https://www.rotoballer.com/player-news/isaac-teslaas-week-16-outlook-dependent-on-health-of-teammate/2031775"
+    },
+    {
       "analysis": "Lloyd was a healthy scratch from Weeks 13 to 15, but he suited up as the Packers' RB3 on Friday behind Josh Jacobs and Chris Brooks while Kaleb Johnson (coach's decision) was inactive. Jacobs (47 offensive snaps) and Brooks (19 snaps) split backfield duties on Christmas Day, but Lloyd did not see the field in any capacity, even on special teams. Lloyd's lack of playing time is unlikely to change for Week 17 against the Texans on Monday, Jan. 4, unless an opportunity opens up ahead of him on the running back depth chart.",
       "description": "Lloyd did not play a single snap during the Packers' 21-19 loss to the Bears on Friday.",
       "metadata": {
@@ -557,6 +822,46 @@
       "story_id": "nfl|11581|rotowire|655285|1798300842000",
       "title": "MarShawn Lloyd - Observer for Christmas Day loss",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "After a one-game absence due to an ankle injury, Detroit Lions running back Jahmyr Gibbs returned in Week 15 and collected over 150 scrimmage yards and two touchdowns against the Minnesota Vikings. The 24-year-old has put up monstrous numbers in 2026, recording 2,031 yards from scrimmage and 21 touchdowns on 344 touches across 13 games. In Week 16, Gibbs and the Lions will take on a New York Giants defense that currently ranks 25th in the NFL in yards per carry allowed (4.5) and 30th in carries of 20-plus yards allowed (15). Detroit may also be without star wide receiver Amon-Ra St. Brown (rib), which would likely increase Gibbs' role in his team's passing game. Gibbs remains an elite running back option for fantasy managers in Week 16.",
+      "metadata": {
+        "description": "After a one-game absence due to an ankle injury, Detroit Lions running back Jahmyr Gibbs returned in Week 15 and collected over 150 scrimmage yards and two touchdowns against the Minnesota Vikings. The 24-year-old has put up monstrous numbers in 2026, recording 2,031 yards from scrimmage and 21 touchdowns on 344 touches across 13 games. In Week 16, Gibbs and the Lions will take on a New York Giants defense that currently ranks 25th in the NFL in yards per carry allowed (4.5) and 30th in carries of 20-plus yards allowed (15). Detroit may also be without star wide receiver Amon-Ra St. Brown (rib), which would likely increase Gibbs' role in his team's passing game. Gibbs remains an elite running back option for fantasy managers in Week 16.",
+        "title": "Jahmyr Gibbs Could Be Poised for Massive Workload in Week 16",
+        "topic_id": "1442658699783970816",
+        "url": "https://www.rotoballer.com/player-news/jahmyr-gibbs-could-be-poised-for-massive-workload-in-week-16/2031766"
+      },
+      "nfl_team": "DET",
+      "player_id": "9221",
+      "player_name": "Jahmyr Gibbs",
+      "position": "RB",
+      "published": 1798300699000,
+      "source": "rotoballer",
+      "source_key": "232139",
+      "story_id": "nfl|9221|rotoballer|232139|1798300699000",
+      "title": "Jahmyr Gibbs Could Be Poised for Massive Workload in Week 16",
+      "url": "https://www.rotoballer.com/player-news/jahmyr-gibbs-could-be-poised-for-massive-workload-in-week-16/2031766"
+    },
+    {
+      "analysis": null,
+      "description": "Across 14 games in 2026, Detroit Lions quarterback Jared Goff has completed 68.4% of his pass attempts for 3,740 yards, 24 touchdowns, and five interceptions. While the 32-year-old is averaging a highly efficient 8.2 yards per attempt, he's thrown just four touchdown passes over the last four weeks and has attempted more than 30 passes in just two games since Week 7. Goff is already playing without both of his starting offensive tackles, and he may also be without top wide receiver Amon-Ra St. Brown (rib) in Week 16 against the New York Giants. The Giants are tied for 28th in the NFL in passing touchdowns allowed (27) and are dealing with some key injuries in the secondary themselves. Still, Detroit could focus its offense even more heavily on the ground game and star running back Jahmyr Gibbs in Week 16. Goff profiles as a low-end fantasy QB1 on Monday night.",
+      "metadata": {
+        "description": "Across 14 games in 2026, Detroit Lions quarterback Jared Goff has completed 68.4% of his pass attempts for 3,740 yards, 24 touchdowns, and five interceptions. While the 32-year-old is averaging a highly efficient 8.2 yards per attempt, he's thrown just four touchdown passes over the last four weeks and has attempted more than 30 passes in just two games since Week 7. Goff is already playing without both of his starting offensive tackles, and he may also be without top wide receiver Amon-Ra St. Brown (rib) in Week 16 against the New York Giants. The Giants are tied for 28th in the NFL in passing touchdowns allowed (27) and are dealing with some key injuries in the secondary themselves. Still, Detroit could focus its offense even more heavily on the ground game and star running back Jahmyr Gibbs in Week 16. Goff profiles as a low-end fantasy QB1 on Monday night.",
+        "title": "Jared Goff's Pass Volume May Be Limited Again in Week 16",
+        "topic_id": "1442658699783970817",
+        "url": "https://www.rotoballer.com/player-news/jared-goffs-pass-volume-may-be-limited-again-in-week-16/2031764"
+      },
+      "nfl_team": "DET",
+      "player_id": "3163",
+      "player_name": "Jared Goff",
+      "position": "QB",
+      "published": 1798300632000,
+      "source": "rotoballer",
+      "source_key": "232140",
+      "story_id": "nfl|3163|rotoballer|232140|1798300632000",
+      "title": "Jared Goff's Pass Volume May Be Limited Again in Week 16",
+      "url": "https://www.rotoballer.com/player-news/jared-goffs-pass-volume-may-be-limited-again-in-week-16/2031764"
     },
     {
       "analysis": "Klare has made minimal impact on offense to this point, finishing with less than 30 receiving yards in each of his 12 games. The tight end can remain off rosters in all formats entering a Week 17 contest against the Tampa Bay Buccaneers.",
@@ -658,6 +963,26 @@
       "story_id": "nfl|4018|rotowire|655276|1798297727000",
       "title": "Joe Mixon - Eight touches in 2026 debut",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Cleveland Browns quarterback Shedeur Sanders failed to meet expectations in Week 15, but he should be able to bounce back as a viable fantasy football streamer for Sunday's Week 16 contest against the Baltimore Ravens. Last week, the former fifth-round pick threw for just 208 passing yards with zero touchdowns, two interceptions, and a lost fumble. However, in the two weeks prior, he completed 81.5% of his pass attempts with 444 passing yards, 98 rushing yards, three touchdowns, and one interception. The 24-year-old gets a decent matchup this week against the Ravens, who have allowed the eighth-most fantasy points to quarterbacks in 2026. In even better news, Baltimore's defense ranks last in the NFL in interceptions, which bodes well for Sanders' chances to play turnover-free football. He's absolutely in the streaming conversation this week as the overall QB17 in RotoBaller's fantasy rankings.",
+      "metadata": {
+        "description": "Cleveland Browns quarterback Shedeur Sanders failed to meet expectations in Week 15, but he should be able to bounce back as a viable fantasy football streamer for Sunday's Week 16 contest against the Baltimore Ravens. Last week, the former fifth-round pick threw for just 208 passing yards with zero touchdowns, two interceptions, and a lost fumble. However, in the two weeks prior, he completed 81.5% of his pass attempts with 444 passing yards, 98 rushing yards, three touchdowns, and one interception. The 24-year-old gets a decent matchup this week against the Ravens, who have allowed the eighth-most fantasy points to quarterbacks in 2026. In even better news, Baltimore's defense ranks last in the NFL in interceptions, which bodes well for Sanders' chances to play turnover-free football. He's absolutely in the streaming conversation this week as the overall QB17 in RotoBaller's fantasy rankings.",
+        "title": "Shedeur Sanders a Solid Bet to Bounce Back in Week 16",
+        "topic_id": "1442643599001939968",
+        "url": "https://www.rotoballer.com/player-news/shedeur-sanders-a-solid-bet-to-bounce-back-in-week-16/2031714"
+      },
+      "nfl_team": "CLE",
+      "player_id": "12524",
+      "player_name": "Shedeur Sanders",
+      "position": "QB",
+      "published": 1798297099000,
+      "source": "rotoballer",
+      "source_key": "232136",
+      "story_id": "nfl|12524|rotoballer|232136|1798297099000",
+      "title": "Shedeur Sanders a Solid Bet to Bounce Back in Week 16",
+      "url": "https://www.rotoballer.com/player-news/shedeur-sanders-a-solid-bet-to-bounce-back-in-week-16/2031714"
     },
     {
       "analysis": "Cook III made the most of his opportunities against a Denver defense that made it a priority to hold him in check on the ground, recording over 90 offensive yards in 10 of his last 11 games despite failing to reach the end zone for the second consecutive contest. The running back remains a dynamic RB1 option entering a Week 17 matchup against the Miami Dolphins.",
@@ -786,6 +1111,186 @@
       "url": "https://www.fantasypros.com/nfl/news/629211/keon-coleman-catches-pass-week-16.php"
     },
     {
+      "analysis": null,
+      "description": "Tampa Bay Buccaneers running back Bucky Irving remains active on social media after stepping away from football last week. On Saturday, Irving posted a reel with the title \"Bucky Irving is HIM.\" Irving added a caption of his own, writing, \"Keep proving em wrong.\" Irving seems to have a new post every day with a different inspirational message, although it's hard to read between the lines and decipher the messages behind each of his posts. It's hard to believe that it has been less than two weeks since Irving shocked the world with an Instagram post that indicated he was stepping away from the NFL. The Buccaneers have expressed a willingness to work with Irving so that he could perhaps return in the future, but they're reportedly prioritizing the personal and mental health side of the situation by making sure that he's safe, first and foremost. In the meantime, the Bucs, who have been eliminated from playoff contention, will proceed with Sean Tucker as their primary running back in Week 16 against Atlanta.",
+      "metadata": {
+        "description": "Tampa Bay Buccaneers running back Bucky Irving remains active on social media after stepping away from football last week. On Saturday, Irving posted a reel with the title \"Bucky Irving is HIM.\" Irving added a caption of his own, writing, \"Keep proving em wrong.\" Irving seems to have a new post every day with a different inspirational message, although it's hard to read between the lines and decipher the messages behind each of his posts. It's hard to believe that it has been less than two weeks since Irving shocked the world with an Instagram post that indicated he was stepping away from the NFL. The Buccaneers have expressed a willingness to work with Irving so that he could perhaps return in the future, but they're reportedly prioritizing the personal and mental health side of the situation by making sure that he's safe, first and foremost. In the meantime, the Bucs, who have been eliminated from playoff contention, will proceed with Sean Tucker as their primary running back in Week 16 against Atlanta.",
+        "title": "Bucky Irving Shares a Reel Titled \"Bucky Irving is HIM\"",
+        "topic_id": "1442632273781329920",
+        "url": "https://www.rotoballer.com/player-news/bucky-irving-continues-to-be-active-on-social-media-saturday-shares-a-reel-titled-bucky/2031650"
+      },
+      "nfl_team": "TB",
+      "player_id": "11584",
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "published": 1798294213000,
+      "source": "rotoballer",
+      "source_key": "232131",
+      "story_id": "nfl|11584|rotoballer|232131|1798294213000",
+      "title": "Bucky Irving Shares a Reel Titled \"Bucky Irving is HIM\"",
+      "url": "https://www.rotoballer.com/player-news/bucky-irving-continues-to-be-active-on-social-media-saturday-shares-a-reel-titled-bucky/2031650"
+    },
+    {
+      "analysis": null,
+      "description": "Baltimore Ravens tight end Mark Andrews has officially become fantasy irrelevant. The once top-3 fantasy tight end has fallen off over the past few years, and he is hitting rock bottom this season. Andrews is still getting a respectable 4.5 targets per game; however, he's converting them into only 1.33 yards per route run, which ranks in the 36th percentile among qualified tight ends. Since Week 10, Andrews' fantasy points in half-PPR leagues are 12.2, 2.4, 3, 0.9, and 3.8. The switch to Jacoby Brissett has clearly hurt Andrews' fantasy value, and it's unlikely to rebound in Week 16 against the Cleveland Browns. The Browns are about league-average in fantasy points allowed to tight ends, at 10.3 half-PPR points per game. RotoBaller ranks Andrews TE33 for Week 16, and he shouldn't be rostered in any leagues right now.",
+      "metadata": {
+        "description": "Baltimore Ravens tight end Mark Andrews has officially become fantasy irrelevant. The once top-3 fantasy tight end has fallen off over the past few years, and he is hitting rock bottom this season. Andrews is still getting a respectable 4.5 targets per game; however, he's converting them into only 1.33 yards per route run, which ranks in the 36th percentile among qualified tight ends. Since Week 10, Andrews' fantasy points in half-PPR leagues are 12.2, 2.4, 3, 0.9, and 3.8. The switch to Jacoby Brissett has clearly hurt Andrews' fantasy value, and it's unlikely to rebound in Week 16 against the Cleveland Browns. The Browns are about league-average in fantasy points allowed to tight ends, at 10.3 half-PPR points per game. RotoBaller ranks Andrews TE33 for Week 16, and he shouldn't be rostered in any leagues right now.",
+        "title": "Mark Andrews Should Be Benched in Week 16",
+        "topic_id": "1442629756662075393",
+        "url": "https://www.rotoballer.com/player-news/mark-andrews-should-be-benched-in-week-16/2031666"
+      },
+      "nfl_team": "BAL",
+      "player_id": "5012",
+      "player_name": "Mark Andrews",
+      "position": "TE",
+      "published": 1798293672000,
+      "source": "rotoballer",
+      "source_key": "232128",
+      "story_id": "nfl|5012|rotoballer|232128|1798293672000",
+      "title": "Mark Andrews Should Be Benched in Week 16",
+      "url": "https://www.rotoballer.com/player-news/mark-andrews-should-be-benched-in-week-16/2031666"
+    },
+    {
+      "analysis": null,
+      "description": "Baltimore Ravens wide receiver Zay Flowers will continue his top-15 wide receiver season in Week 16 against the Cleveland Browns. This season, Flowers has consistently delivered for his fantasy owners, scoring 10 or more fantasy points in 8 of his team's games. Last week against the Steelers, he scored only 7.4 half-PPR fantasy points, but it was his first game in the past four weeks with fewer than 12 half-PPR fantasy points. In Baltimore's previous matchup with Cleveland this year, Flowers scored 9.7 half-PPR fantasy points despite 11 targets. At that time, Tyler Huntley was under center for the Ravens, and the team has since upgraded to Jacoby Brissett. Cleveland has been a tough test for opposing wide receivers this season, allowing only 24.5 fantasy points per game to wide receivers. RotoBaller ranks Flowers as the WR12 for Week 16, and he should be started in all leagues.",
+      "metadata": {
+        "description": "Baltimore Ravens wide receiver Zay Flowers will continue his top-15 wide receiver season in Week 16 against the Cleveland Browns. This season, Flowers has consistently delivered for his fantasy owners, scoring 10 or more fantasy points in 8 of his team's games. Last week against the Steelers, he scored only 7.4 half-PPR fantasy points, but it was his first game in the past four weeks with fewer than 12 half-PPR fantasy points. In Baltimore's previous matchup with Cleveland this year, Flowers scored 9.7 half-PPR fantasy points despite 11 targets. At that time, Tyler Huntley was under center for the Ravens, and the team has since upgraded to Jacoby Brissett. Cleveland has been a tough test for opposing wide receivers this season, allowing only 24.5 fantasy points per game to wide receivers. RotoBaller ranks Flowers as the WR12 for Week 16, and he should be started in all leagues.",
+        "title": "Zay Flowers Looks to Bounce Back Against Browns in Week 16",
+        "topic_id": "1442629756662075392",
+        "url": "https://www.rotoballer.com/player-news/zay-flowers-looks-to-bounce-back-against-browns-in-week-16/2031664"
+      },
+      "nfl_team": "BAL",
+      "player_id": "9997",
+      "player_name": "Zay Flowers",
+      "position": "WR",
+      "published": 1798293611000,
+      "source": "rotoballer",
+      "source_key": "232129",
+      "story_id": "nfl|9997|rotoballer|232129|1798293611000",
+      "title": "Zay Flowers Looks to Bounce Back Against Browns in Week 16",
+      "url": "https://www.rotoballer.com/player-news/zay-flowers-looks-to-bounce-back-against-browns-in-week-16/2031664"
+    },
+    {
+      "analysis": null,
+      "description": "Drew Rosenhaus, the agent for Green Bay Packers linebacker Zaire Franklin, says that his client didn't intentionally try to injure Chicago Bears running back Kyle Monangai (knee) in Friday's Christmas Day game, according to Adam Schefter of ESPN. \"Regarding the play with Zaire and Kyle Monangai, Zaire thought Monangai was still running during a live play. By no means did he intend to injure Monangai. Any injury was completely incidental. Zaire has an outstanding track record of playing the game the right way. He's a Walter Payton Man of the Year and one of the highest character players in the NFL. Zaire wishes Monangai a full and speedy recovery,\" Rosenhaus said in a statement. Monangai was helped to the injury tent with a towel over his head after he was injured in the fourth quarter in the Bears' 21-19 win at Soldier Field before eventually being carted to the locker room. The Bears will continue to evaluate Monangai over the weekend, but sources told the NFL Network's Ian Rapoport that Monangai's left knee is believed to be intact. However, there is concern that he could have damage to his meniscus and MCL, which could bring his 2026 season to a premature end. Franklin's incident is being reviewed by the league office, but it remains unknown if a suspension will come of it for the Packers' linebacker. \"If I'm going to take him out, I'm not going to do it like that,\" Franklin said. \"It's going to be between the white lines, eye to eye. That's just the type of person I am. All that other s---, I don't really respect, and you know, it is what it is.\"",
+      "metadata": {
+        "description": "Drew Rosenhaus, the agent for Green Bay Packers linebacker Zaire Franklin, says that his client didn't intentionally try to injure Chicago Bears running back Kyle Monangai (knee) in Friday's Christmas Day game, according to Adam Schefter of ESPN. \"Regarding the play with Zaire and Kyle Monangai, Zaire thought Monangai was still running during a live play. By no means did he intend to injure Monangai. Any injury was completely incidental. Zaire has an outstanding track record of playing the game the right way. He's a Walter Payton Man of the Year and one of the highest character players in the NFL. Zaire wishes Monangai a full and speedy recovery,\" Rosenhaus said in a statement. Monangai was helped to the injury tent with a towel over his head after he was injured in the fourth quarter in the Bears' 21-19 win at Soldier Field before eventually being carted to the locker room. The Bears will continue to evaluate Monangai over the weekend, but sources told the NFL Network's Ian Rapoport that Monangai's left knee is believed to be intact. However, there is concern that he could have damage to his meniscus and MCL, which could bring his 2026 season to a premature end. Franklin's incident is being reviewed by the league office, but it remains unknown if a suspension will come of it for the Packers' linebacker. \"If I'm going to take him out, I'm not going to do it like that,\" Franklin said. \"It's going to be between the white lines, eye to eye. That's just the type of person I am. All that other s---, I don't really respect, and you know, it is what it is.\"",
+        "title": "Zaire Franklin Didn't Intend to Injure Kyle Monangai",
+        "topic_id": "1442629756796293120",
+        "url": "https://www.rotoballer.com/player-news/by-no-means-did-he-intend-to-injure-kyle-monangai-any-injury-was-completely-incidental/2031637"
+      },
+      "nfl_team": "CHI",
+      "player_id": "12534",
+      "player_name": "Kyle Monangai",
+      "position": "RB",
+      "published": 1798293500000,
+      "source": "rotoballer",
+      "source_key": "232130",
+      "story_id": "nfl|12534|rotoballer|232130|1798293500000",
+      "title": "Zaire Franklin Didn't Intend to Injure Kyle Monangai",
+      "url": "https://www.rotoballer.com/player-news/by-no-means-did-he-intend-to-injure-kyle-monangai-any-injury-was-completely-incidental/2031637"
+    },
+    {
+      "analysis": null,
+      "description": "Baltimore Ravens running back Justice Hill should have another week of solid production in Week 16 against the Cleveland Browns. Hill is the RB26 averaging 11.56 fantasy points since Week 10 in half-PPR leagues. Hill has produced largely by breaking off long runs and converting his targets into solid receiving production. Since Week 10, Hill has averaged 8.18 yards per carry, which ranks in the 100th percentile for running backs; he also averages 1.74 yards per route run, which ranks in the 85th percentile for running backs. The Browns have been one of the best defenses against receiving backs, allowing only 4.8 receiving fantasy points to running backs this season; however, over the last two weeks, they have allowed 8.3 receiving fantasy points to running backs. RotoBaller ranks Hill RB44 in Week 16, and he should be considered for flex spots in deeper leagues.",
+      "metadata": {
+        "description": "Baltimore Ravens running back Justice Hill should have another week of solid production in Week 16 against the Cleveland Browns. Hill is the RB26 averaging 11.56 fantasy points since Week 10 in half-PPR leagues. Hill has produced largely by breaking off long runs and converting his targets into solid receiving production. Since Week 10, Hill has averaged 8.18 yards per carry, which ranks in the 100th percentile for running backs; he also averages 1.74 yards per route run, which ranks in the 85th percentile for running backs. The Browns have been one of the best defenses against receiving backs, allowing only 4.8 receiving fantasy points to running backs this season; however, over the last two weeks, they have allowed 8.3 receiving fantasy points to running backs. RotoBaller ranks Hill RB44 in Week 16, and he should be considered for flex spots in deeper leagues.",
+        "title": "Justice Hill Has Flex Appeal for Week 16",
+        "topic_id": "1442627240566214656",
+        "url": "https://www.rotoballer.com/player-news/justice-hill-has-flex-appeal-for-week-16/2031661"
+      },
+      "nfl_team": "BAL",
+      "player_id": "5995",
+      "player_name": "Justice Hill",
+      "position": "RB",
+      "published": 1798293431000,
+      "source": "rotoballer",
+      "source_key": "232123",
+      "story_id": "nfl|5995|rotoballer|232123|1798293431000",
+      "title": "Justice Hill Has Flex Appeal for Week 16",
+      "url": "https://www.rotoballer.com/player-news/justice-hill-has-flex-appeal-for-week-16/2031661"
+    },
+    {
+      "analysis": null,
+      "description": "Baltimore Ravens running back Derrick Henry should see consistent work in Week 16. Henry has started to show his age in the second half of this season, only averaging 14.14 fantasy points per game since Week 10. More concerning is fellow running back Justice Hill's increased involvement in Baltimore's game planning. Hill is averaging 11.56 fantasy points per game since Week 10 despite playing in only 46.5% of the team's snaps, compared to Henry's 14.14 fantasy points per game on 54.5% of the team's snaps. Henry has only averaged 13.6 rush attempts per game since Week 10. However, Henry should see a heavier workload against a Cleveland defense that has allowed 5.26 yards per carry to opposing running backs over the last two weeks. RotoBaller ranks Henry RB17 for Week 16, and if he falls into the end zone, he could be a top-10 back.",
+      "metadata": {
+        "description": "Baltimore Ravens running back Derrick Henry should see consistent work in Week 16. Henry has started to show his age in the second half of this season, only averaging 14.14 fantasy points per game since Week 10. More concerning is fellow running back Justice Hill's increased involvement in Baltimore's game planning. Hill is averaging 11.56 fantasy points per game since Week 10 despite playing in only 46.5% of the team's snaps, compared to Henry's 14.14 fantasy points per game on 54.5% of the team's snaps. Henry has only averaged 13.6 rush attempts per game since Week 10. However, Henry should see a heavier workload against a Cleveland defense that has allowed 5.26 yards per carry to opposing running backs over the last two weeks. RotoBaller ranks Henry RB17 for Week 16, and if he falls into the end zone, he could be a top-10 back.",
+        "title": "Derrick Henry Could Bounce Back Against Struggling Browns Run Defense",
+        "topic_id": "1442627240650100736",
+        "url": "https://www.rotoballer.com/player-news/derrick-henry-could-bounce-back-against-struggling-browns-run-defense/2031655"
+      },
+      "nfl_team": "BAL",
+      "player_id": "3198",
+      "player_name": "Derrick Henry",
+      "position": "RB",
+      "published": 1798293232000,
+      "source": "rotoballer",
+      "source_key": "232125",
+      "story_id": "nfl|3198|rotoballer|232125|1798293232000",
+      "title": "Derrick Henry Could Bounce Back Against Struggling Browns Run Defense",
+      "url": "https://www.rotoballer.com/player-news/derrick-henry-could-bounce-back-against-struggling-browns-run-defense/2031655"
+    },
+    {
+      "analysis": null,
+      "description": "Los Angeles Chargers tight end David Njoku (foot) is questionable for his team's Week 16 matchup against the Miami Dolphins on Sunday. Njoku had limited participation in Wednesday's practice, but was a full participant in the team's final two practices, putting him on track to play this week. The 30-year-old veteran has offered the most fantasy appeal among his team's tight end group this season. He has seen 14 targets over the last three weeks, and he's finished as a top-18 tight end twice in that stretch. Njoku enters Week 16 as RotoBaller's PPR TE21 in an above-average matchup against the Dolphins. RotoBaller ranks the Dolphins' defense as the 11th-easiest matchup for fantasy tight ends this week, allowing 10.5 fantasy points to the position on average. Njoku should be viewed as a borderline TE2 but should be left out of lineups in normal one-tight-end leagues.",
+      "metadata": {
+        "description": "Los Angeles Chargers tight end David Njoku (foot) is questionable for his team's Week 16 matchup against the Miami Dolphins on Sunday. Njoku had limited participation in Wednesday's practice, but was a full participant in the team's final two practices, putting him on track to play this week. The 30-year-old veteran has offered the most fantasy appeal among his team's tight end group this season. He has seen 14 targets over the last three weeks, and he's finished as a top-18 tight end twice in that stretch. Njoku enters Week 16 as RotoBaller's PPR TE21 in an above-average matchup against the Dolphins. RotoBaller ranks the Dolphins' defense as the 11th-easiest matchup for fantasy tight ends this week, allowing 10.5 fantasy points to the position on average. Njoku should be viewed as a borderline TE2 but should be left out of lineups in normal one-tight-end leagues.",
+        "title": "David Njoku a Low-End TE2 in Week 16 vs. Dolphins",
+        "topic_id": "1442627240696238080",
+        "url": "https://www.rotoballer.com/player-news/david-njoku-a-low-end-te2-in-week-16-vs-dolphins/2031653"
+      },
+      "nfl_team": "LAC",
+      "player_id": "4033",
+      "player_name": "David Njoku",
+      "position": "TE",
+      "published": 1798293195000,
+      "source": "rotoballer",
+      "source_key": "232126",
+      "story_id": "nfl|4033|rotoballer|232126|1798293195000",
+      "title": "David Njoku a Low-End TE2 in Week 16 vs. Dolphins",
+      "url": "https://www.rotoballer.com/player-news/david-njoku-a-low-end-te2-in-week-16-vs-dolphins/2031653"
+    },
+    {
+      "analysis": null,
+      "description": "Baltimore Ravens quarterback Jacoby Brissett will once again face a long day against another top-10 fantasy defense against quarterbacks. The Ravens face the Browns at home in Week 16, and recent trends suggest bad news for Brissett. Since he was traded from the Cardinals to the Ravens, he has faced, in order, the 16th, 21st, 9th, 6th, and 3rd ranked fantasy defenses against quarterbacks. The Browns are only allowing 14.8 fantasy points to opposing quarterbacks. The Cleveland defense is weak against the run game, allowing the sixth-highest yards per carry at 4.61; this likely leads the Ravens to lean more on Derrick Henry and Justice Hill in the run game and could negatively impact Brissett's fantasy production. Brissett is the QB20 over the last two weeks, averaging 14.43 fantasy points, which is somewhat surprising given his tough schedule. RotoBaller ranks Brissett QB24 for Week 16, and he can be started in superflex leagues but should be avoided in any league with fewer than 14 teams.",
+      "metadata": {
+        "description": "Baltimore Ravens quarterback Jacoby Brissett will once again face a long day against another top-10 fantasy defense against quarterbacks. The Ravens face the Browns at home in Week 16, and recent trends suggest bad news for Brissett. Since he was traded from the Cardinals to the Ravens, he has faced, in order, the 16th, 21st, 9th, 6th, and 3rd ranked fantasy defenses against quarterbacks. The Browns are only allowing 14.8 fantasy points to opposing quarterbacks. The Cleveland defense is weak against the run game, allowing the sixth-highest yards per carry at 4.61; this likely leads the Ravens to lean more on Derrick Henry and Justice Hill in the run game and could negatively impact Brissett's fantasy production. Brissett is the QB20 over the last two weeks, averaging 14.43 fantasy points, which is somewhat surprising given his tough schedule. RotoBaller ranks Brissett QB24 for Week 16, and he can be started in superflex leagues but should be avoided in any league with fewer than 14 teams.",
+        "title": "Fade Jacoby Brissett Against Another Top-10 Defense",
+        "topic_id": "1442625981251612672",
+        "url": "https://www.rotoballer.com/player-news/fade-jacoby-brissett-against-another-top-10-defense/2031648"
+      },
+      "nfl_team": "BAL",
+      "player_id": "3257",
+      "player_name": "Jacoby Brissett",
+      "position": "QB",
+      "published": 1798293072000,
+      "source": "rotoballer",
+      "source_key": "232122",
+      "story_id": "nfl|3257|rotoballer|232122|1798293072000",
+      "title": "Fade Jacoby Brissett Against Another Top-10 Defense",
+      "url": "https://www.rotoballer.com/player-news/fade-jacoby-brissett-against-another-top-10-defense/2031648"
+    },
+    {
+      "analysis": null,
+      "description": "Los Angeles Chargers wideout Quentin Johnston has shown signs of fantasy life since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Johnston has seen 17 targets in his last two games, more than he saw in his previous five matchups combined (14). Johnston enters Week 16 as RotoBaller's PPR WR41 in an intriguing matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 7th-hardest matchup for fantasy receivers this week, allowing 25 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. After his recent outburst of fantasy success, Johnston should be viewed as a WR4 with flex appeal in deeper leagues.",
+      "metadata": {
+        "description": "Los Angeles Chargers wideout Quentin Johnston has shown signs of fantasy life since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Johnston has seen 17 targets in his last two games, more than he saw in his previous five matchups combined (14). Johnston enters Week 16 as RotoBaller's PPR WR41 in an intriguing matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 7th-hardest matchup for fantasy receivers this week, allowing 25 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. After his recent outburst of fantasy success, Johnston should be viewed as a WR4 with flex appeal in deeper leagues.",
+        "title": "Quentin Johnston Is a Worthy Flex Option in Deeper Leagues in Week 16",
+        "topic_id": "1442624722759057408",
+        "url": "https://www.rotoballer.com/player-news/quentin-johnston-is-a-worthy-flex-option-in-deeper-leagues-in-week-16-vs-dolphins/2031645"
+      },
+      "nfl_team": "LAC",
+      "player_id": "9754",
+      "player_name": "Quentin Johnston",
+      "position": "WR",
+      "published": 1798292891000,
+      "source": "rotoballer",
+      "source_key": "232120",
+      "story_id": "nfl|9754|rotoballer|232120|1798292891000",
+      "title": "Quentin Johnston Is a Worthy Flex Option in Deeper Leagues in Week 16",
+      "url": "https://www.rotoballer.com/player-news/quentin-johnston-is-a-worthy-flex-option-in-deeper-leagues-in-week-16-vs-dolphins/2031645"
+    },
+    {
       "analysis": "While there had been some hope that the veteran WR, who last played in Week 6, would be able to return to action in Week 16, McVay said that Adams \"just wasn't ready yet.\" With the Rams on a short week, Adams will have added healing time ahead of the team's Jan. 3 game at Tampa Bay, but as  Barshop and ESPN's Brady Henderson point out, if the Vikings beat the Commanders on Saturday night, Los Angeles would be eliminated from playoff contention. If that scenario transpires, the Rams would then have little incentive to play Adams in Week 17 if he's anything less than 100 percent.",
       "description": "When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he \"still felt that grabbing\" in his hamstring, Sarah Barshop of ESPN.com reports.",
       "metadata": {
@@ -827,6 +1332,46 @@
       "url": "https://www.fantasypros.com/nfl/news/629206/tyler-bass-misses-field-goal-week-16.php"
     },
     {
+      "analysis": null,
+      "description": "Los Angeles Chargers wideout Ladd McConkey has begun to hit his stride over the last five weeks, and he's the WR19 during that stretch while scoring over 17 fantasy points in three of those five games. In addition, the Chargers' offense has taken a step in the right direction since handing over the play-calling duties to interim offensive coordinator Shane Day. McConkey enters Week 16 as RotoBaller's PPR WR17 in an intriguing matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 7th-hardest matchup for fantasy receivers this week, allowing 25 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. McConkey should be viewed as a solid WR2 and can be plugged into lineups with confidence.",
+      "metadata": {
+        "description": "Los Angeles Chargers wideout Ladd McConkey has begun to hit his stride over the last five weeks, and he's the WR19 during that stretch while scoring over 17 fantasy points in three of those five games. In addition, the Chargers' offense has taken a step in the right direction since handing over the play-calling duties to interim offensive coordinator Shane Day. McConkey enters Week 16 as RotoBaller's PPR WR17 in an intriguing matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 7th-hardest matchup for fantasy receivers this week, allowing 25 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. McConkey should be viewed as a solid WR2 and can be plugged into lineups with confidence.",
+        "title": "Ladd McConkey Carries WR2 Value in Intriguing Week 16 Matchup",
+        "topic_id": "1442624722754863104",
+        "url": "https://www.rotoballer.com/player-news/ladd-mcconkey-carries-wr2-value-in-intriguing-week-16-matchup/2031642"
+      },
+      "nfl_team": "LAC",
+      "player_id": "11635",
+      "player_name": "Ladd McConkey",
+      "position": "WR",
+      "published": 1798292712000,
+      "source": "rotoballer",
+      "source_key": "232121",
+      "story_id": "nfl|11635|rotoballer|232121|1798292712000",
+      "title": "Ladd McConkey Carries WR2 Value in Intriguing Week 16 Matchup",
+      "url": "https://www.rotoballer.com/player-news/ladd-mcconkey-carries-wr2-value-in-intriguing-week-16-matchup/2031642"
+    },
+    {
+      "analysis": null,
+      "description": "Los Angeles Chargers running back Keaton Mitchell has taken a back seat in the team's backfield since interim offensive coordinator Shane Day took over play-calling duties in Week 14. Mitchell has seen two carries in that two-game stretch as the team has made Omarion Hampton the featured back, who has seen 28 carries. In addition, Kimani Vidal (knee) is questionable to return this week and will likely eat into Mitchell's workload. As a result, Mitchell enters Week 16 as RotoBaller's PPR RB65 in a favorable matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 6th-easiest matchup for fantasy running backs this week, allowing 23.8 fantasy points to the position on average. However, Mitchell likely won't get enough volume to take advantage of the plus matchup. Mitchell remains off flex radars and off fantasy rosters heading into Week 16.",
+      "metadata": {
+        "description": "Los Angeles Chargers running back Keaton Mitchell has taken a back seat in the team's backfield since interim offensive coordinator Shane Day took over play-calling duties in Week 14. Mitchell has seen two carries in that two-game stretch as the team has made Omarion Hampton the featured back, who has seen 28 carries. In addition, Kimani Vidal (knee) is questionable to return this week and will likely eat into Mitchell's workload. As a result, Mitchell enters Week 16 as RotoBaller's PPR RB65 in a favorable matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 6th-easiest matchup for fantasy running backs this week, allowing 23.8 fantasy points to the position on average. However, Mitchell likely won't get enough volume to take advantage of the plus matchup. Mitchell remains off flex radars and off fantasy rosters heading into Week 16.",
+        "title": "Keaton Mitchell Offers Little Fantasy Appeal in Week 16",
+        "topic_id": "1442623464702738432",
+        "url": "https://www.rotoballer.com/player-news/keaton-mitchell-offers-little-fantasy-appeal-in-all-league-formats-in-week-16-vs-dolphins/2031635"
+      },
+      "nfl_team": "LAC",
+      "player_id": "9511",
+      "player_name": "Keaton Mitchell",
+      "position": "RB",
+      "published": 1798292175000,
+      "source": "rotoballer",
+      "source_key": "232118",
+      "story_id": "nfl|9511|rotoballer|232118|1798292175000",
+      "title": "Keaton Mitchell Offers Little Fantasy Appeal in Week 16",
+      "url": "https://www.rotoballer.com/player-news/keaton-mitchell-offers-little-fantasy-appeal-in-all-league-formats-in-week-16-vs-dolphins/2031635"
+    },
+    {
       "analysis": "Nix has been productive behind center of late, passing for over 310 yards in each of his last three games. The signal-caller will look for another impactful performance in a Week 17 matchup against the New England Patriots.",
       "description": "Bo Nix completed 28-of-46 pass attempts for 311 yards and one touchdown while also rushing once for no gain in the Broncos' 24-20 Week 16 loss to the Bills.",
       "metadata": {
@@ -846,6 +1391,46 @@
       "story_id": "nfl|11563|fantasy_pros|629205|1798292145771",
       "title": "Bo Nix surpasses 300 passing yards in Week 16 loss to Bills",
       "url": "https://www.fantasypros.com/nfl/news/629205/bo-nix-surpasses-300-passing-yards-week-16-loss-to-bills.php"
+    },
+    {
+      "analysis": null,
+      "description": "Los Angeles Chargers running back Omarion Hampton has been the team's featured tailback since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Hampton has seen 93 percent of the team's running back carries and the most targets in the backfield. However, Hampton's increased role hasn't produced as much fantasy success as most managers would've hoped. The 23-year-old enters Week 16 as RotoBaller's PPR RB12 in a favorable matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 6th-easiest matchup for fantasy running backs this week, allowing 23.8 fantasy points to the position on average. In addition, the Dolphins' defense has been a run funnel for teams playing from ahead and has seen the third-most carries this season. Hampton should be viewed as a borderline RB1 and can be confidently plugged into lineups.",
+      "metadata": {
+        "description": "Los Angeles Chargers running back Omarion Hampton has been the team's featured tailback since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Hampton has seen 93 percent of the team's running back carries and the most targets in the backfield. However, Hampton's increased role hasn't produced as much fantasy success as most managers would've hoped. The 23-year-old enters Week 16 as RotoBaller's PPR RB12 in a favorable matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 6th-easiest matchup for fantasy running backs this week, allowing 23.8 fantasy points to the position on average. In addition, the Dolphins' defense has been a run funnel for teams playing from ahead and has seen the third-most carries this season. Hampton should be viewed as a borderline RB1 and can be confidently plugged into lineups.",
+        "title": "Omarion Hampton a Low-End RB1 in Favorable Week 16 Matchup vs. Dolphins",
+        "topic_id": "1442622205975330816",
+        "url": "https://www.rotoballer.com/player-news/omarion-hampton-a-low-end-rb1-in-favorable-week-16-matchup-vs-dolphins/2031631"
+      },
+      "nfl_team": "LAC",
+      "player_id": "12507",
+      "player_name": "Omarion Hampton",
+      "position": "RB",
+      "published": 1798291994000,
+      "source": "rotoballer",
+      "source_key": "232116",
+      "story_id": "nfl|12507|rotoballer|232116|1798291994000",
+      "title": "Omarion Hampton a Low-End RB1 in Favorable Week 16 Matchup vs. Dolphins",
+      "url": "https://www.rotoballer.com/player-news/omarion-hampton-a-low-end-rb1-in-favorable-week-16-matchup-vs-dolphins/2031631"
+    },
+    {
+      "analysis": null,
+      "description": "Los Angeles Chargers quarterback Justin Herbert has shown signs of fantasy life since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Herbert is the QB4, averaging 28 points per game over the last two weeks. He has had more multi-touchdown games during that stretch than in his previous 11 games this season. As a result, Herbert enters Week 16 as RotoBaller's QB12 in a below-average matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 13th-hardest matchup for fantasy quarterbacks this week, allowing 18.1 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. In single-quarterback leagues, Herbert can be started with confidence after his recent performances.",
+      "metadata": {
+        "description": "Los Angeles Chargers quarterback Justin Herbert has shown signs of fantasy life since the team switched play-calling duties to interim offensive coordinator Shane Day in Week 14. Herbert is the QB4, averaging 28 points per game over the last two weeks. He has had more multi-touchdown games during that stretch than in his previous 11 games this season. As a result, Herbert enters Week 16 as RotoBaller's QB12 in a below-average matchup against the Miami Dolphins. RotoBaller ranks the Dolphins' defense as the 13th-hardest matchup for fantasy quarterbacks this week, allowing 18.1 fantasy points to the position on average. However, the Dolphins' surface-level passing yardage totals are likely skewed by opponents' low pass volume against them. In single-quarterback leagues, Herbert can be started with confidence after his recent performances.",
+        "title": "Justin Herbert Offers QB1 Appeal in Week 16 vs. Dolphins",
+        "topic_id": "1442620947180830720",
+        "url": "https://www.rotoballer.com/player-news/justin-herbert-offers-qb1-appeal-in-week-16-vs-dolphins/2031629"
+      },
+      "nfl_team": "LAC",
+      "player_id": "6797",
+      "player_name": "Justin Herbert",
+      "position": "QB",
+      "published": 1798291811000,
+      "source": "rotoballer",
+      "source_key": "232114",
+      "story_id": "nfl|6797|rotoballer|232114|1798291811000",
+      "title": "Justin Herbert Offers QB1 Appeal in Week 16 vs. Dolphins",
+      "url": "https://www.rotoballer.com/player-news/justin-herbert-offers-qb1-appeal-in-week-16-vs-dolphins/2031629"
     },
     {
       "analysis": "Bryant continues a dynamic stretch in the Denver offense of late, recording four or more receptions, over 75 receiving yards, and one or more receiving touchdowns in each of his last four games. The wideout has provided head coach Sean Payton with one of the more explosive pass-catching options to this point, with a Week 17 matchup against the New England Patriots up next.",
@@ -131233,647 +131818,6 @@
       "source_key": "649976",
       "story_id": "nfl|9488|rotowire|649976|1795731268000",
       "title": "Jaxon Smith-Njigba - Listed as limited again",
-      "url": null
-    },
-    {
-      "analysis": "Schultz wasn't listed on Wednesday's injury report, which indicates that the illness is a new concern for the veteran tight end. A full session Friday would likely be enough for him to avoid an injury designation ahead of Sunday's game against the Ravens. Brevin Jordan (finger/foot), Foster Moreau and Marlin Klein would all be in line for larger roles on offense in the event that Schultz is not cleared to play in Week 12.",
-      "description": "Schultz (illness) was a limited participant in Thursday's practice.",
-      "metadata": {
-        "analysis": "Schultz wasn't listed on Wednesday's injury report, which indicates that the illness is a new concern for the veteran tight end. A full session Friday would likely be enough for him to avoid an injury designation ahead of Sunday's game against the Ravens. Brevin Jordan (finger/foot), Foster Moreau and Marlin Klein would all be in line for larger roles on offense in the event that Schultz is not cleared to play in Week 12.",
-        "description": "Schultz (illness) was a limited participant in Thursday's practice.",
-        "title": "Dalton Schultz - Limited by illness Thursday",
-        "topic_id": "1431804565098864641"
-      },
-      "nfl_team": "HOU",
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "published": 1795731037000,
-      "source": "rotowire",
-      "source_key": "649975",
-      "story_id": "nfl|5001|rotowire|649975|1795731037000",
-      "title": "Dalton Schultz - Limited by illness Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Harrison has missed the Texans' last two contests, but after a limited practice Wednesday, the wideout's full participation Thursday sets the stage for him to return to action Sunday against the Ravens. Given Harrison's modest production over three outings since arriving in a trade with the Cardinals, he profiles as a speculative fantasy lineup option in Week 12, with Nico Collins, Xavier Hutchinson, Tank Dell and possibly Kayshon Boutte (hip, 'DNP' Thursday) also in Houston's WR mix.",
-      "description": "Harrison (hamstring) was a full participant in Thursday's practice.",
-      "metadata": {
-        "analysis": "Harrison has missed the Texans' last two contests, but after a limited practice Wednesday, the wideout's full participation Thursday sets the stage for him to return to action Sunday against the Ravens. Given Harrison's modest production over three outings since arriving in a trade with the Cardinals, he profiles as a speculative fantasy lineup option in Week 12, with Nico Collins, Xavier Hutchinson, Tank Dell and possibly Kayshon Boutte (hip, 'DNP' Thursday) also in Houston's WR mix.",
-        "description": "Harrison (hamstring) was a full participant in Thursday's practice.",
-        "title": "Marvin Harrison - Turns in full practice Thursday",
-        "topic_id": "1431804565107253248"
-      },
-      "nfl_team": "HOU",
-      "player_id": "11628",
-      "player_name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "published": 1795731008000,
-      "source": "rotowire",
-      "source_key": "649974",
-      "story_id": "nfl|11628|rotowire|649974|1795731008000",
-      "title": "Marvin Harrison - Turns in full practice Thursday",
-      "url": null
-    },
-    {
-      "analysis": "After not practicing Wednesday, Evans' upgrade in listing one day later generally is a good sign that he has a chance to suit up Sunday versus the Seahawks. In his return from a three-game absence this past Sunday against the Vikings in Mexico City, he logged just 43 percent of the snaps but reeled off six catches (on seven targets) for 109 yards and one touchdown.",
-      "description": "Evans (Achilles) was listed as limited on Thursday's practice report, Matt Maiocco of NBC Sports Bay Area reports.",
-      "metadata": {
-        "analysis": "After not practicing Wednesday, Evans' upgrade in listing one day later generally is a good sign that he has a chance to suit up Sunday versus the Seahawks. In his return from a three-game absence this past Sunday against the Vikings in Mexico City, he logged just 43 percent of the snaps but reeled off six catches (on seven targets) for 109 yards and one touchdown.",
-        "description": "Evans (Achilles) was listed as limited on Thursday's practice report, Matt Maiocco of NBC Sports Bay Area reports.",
-        "title": "Mike Evans - Listed as limited Thursday",
-        "topic_id": "1431803306916745216"
-      },
-      "nfl_team": "SF",
-      "player_id": "2216",
-      "player_name": "Mike Evans",
-      "position": "WR",
-      "published": 1795730906000,
-      "source": "rotowire",
-      "source_key": "649973",
-      "story_id": "nfl|2216|rotowire|649973|1795730906000",
-      "title": "Mike Evans - Listed as limited Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Boutte has missed the first two practices of Week 12 prep while managing a hip injury that he sustained during the Texans' 26-3 win over the Colts in Week 11. If he doesn't practice Friday, then Boutte should be considered on the doubtful side of playing Sunday against the Ravens. Tank Dell, Marvin Harrison and Nikko Remigio would all be in line for larger roles in the Texans' offense in the event that Boutte doesn't play against Baltimore.",
-      "description": "Boutte (hip) did not participate in Thursday's practice session.",
-      "metadata": {
-        "analysis": "Boutte has missed the first two practices of Week 12 prep while managing a hip injury that he sustained during the Texans' 26-3 win over the Colts in Week 11. If he doesn't practice Friday, then Boutte should be considered on the doubtful side of playing Sunday against the Ravens. Tank Dell, Marvin Harrison and Nikko Remigio would all be in line for larger roles in the Texans' offense in the event that Boutte doesn't play against Baltimore.",
-        "description": "Boutte (hip) did not participate in Thursday's practice session.",
-        "title": "Kayshon Boutte - Misses Thursday's practice",
-        "topic_id": "1431803306853830657"
-      },
-      "nfl_team": "HOU",
-      "player_id": "9504",
-      "player_name": "Kayshon Boutte",
-      "position": "WR",
-      "published": 1795730766000,
-      "source": "rotowire",
-      "source_key": "649971",
-      "story_id": "nfl|9504|rotowire|649971|1795730766000",
-      "title": "Kayshon Boutte - Misses Thursday's practice",
-      "url": null
-    },
-    {
-      "analysis": "Bateman was limited in Wednesday's session due to a groin injury, but his full practice Thursday puts the sixth-year wide receiver on track to play against the Texans on Sunday. He hauled in his second touchdown of the year in a Week 11 loss to the Panthers and is up to a 25-403-2 receiving line on 42 targets through 11 regular-season games.",
-      "description": "Bateman (groin) was a full participant in Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-      "metadata": {
-        "analysis": "Bateman was limited in Wednesday's session due to a groin injury, but his full practice Thursday puts the sixth-year wide receiver on track to play against the Texans on Sunday. He hauled in his second touchdown of the year in a Week 11 loss to the Panthers and is up to a 25-403-2 receiving line on 42 targets through 11 regular-season games.",
-        "description": "Bateman (groin) was a full participant in Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-        "title": "Rashod Bateman - Full participant in Thursday's session",
-        "topic_id": "1431803306853830656"
-      },
-      "nfl_team": "BAL",
-      "player_id": "7571",
-      "player_name": "Rashod Bateman",
-      "position": "WR",
-      "published": 1795730624000,
-      "source": "rotowire",
-      "source_key": "649970",
-      "story_id": "nfl|7571|rotowire|649970|1795730624000",
-      "title": "Rashod Bateman - Full participant in Thursday's session",
-      "url": null
-    },
-    {
-      "analysis": "Purdy has kicked off Week 12 prep with back-to-back DNPs due to an ankle injury, giving him just one more chance to mix into drills Friday before the 49ers potentially tag him with a designation for Sunday's showdown with the Seahawks. There's been no indication that Purdy is in danger of missing that contest, but if it comes to pass, Mac Jones is available to start under center.",
-      "description": "Purdy (ankle) was listed as a non-participant on Thursday's injury report, Eric Branch of the San Francisco Chronicle reports.",
-      "metadata": {
-        "analysis": "Purdy has kicked off Week 12 prep with back-to-back DNPs due to an ankle injury, giving him just one more chance to mix into drills Friday before the 49ers potentially tag him with a designation for Sunday's showdown with the Seahawks. There's been no indication that Purdy is in danger of missing that contest, but if it comes to pass, Mac Jones is available to start under center.",
-        "description": "Purdy (ankle) was listed as a non-participant on Thursday's injury report, Eric Branch of the San Francisco Chronicle reports.",
-        "title": "Brock Purdy - Another DNP",
-        "topic_id": "1431802048197697536"
-      },
-      "nfl_team": "SF",
-      "player_id": "8183",
-      "player_name": "Brock Purdy",
-      "position": "QB",
-      "published": 1795730513000,
-      "source": "rotowire",
-      "source_key": "649969",
-      "story_id": "nfl|8183|rotowire|649969|1795730513000",
-      "title": "Brock Purdy - Another DNP",
-      "url": null
-    },
-    {
-      "analysis": "Flowers was limited at practice Wednesday, but the wide receiver's quick return to all activity one day later clears the way for him to suit up Sunday against the Texans. In his last outing, Flowers (who has recorded a fantasy-friendly 57-785-3 line on 82 targets through 10 games), was on the field for 88 percent of his team's snaps on offense in a 35-33 loss to the Panthers in Week 11 en route to catching eight of his game-high 11 targets for 97 yards.",
-      "description": "Flowers (ankle) was listed as a full participant in Thursday's practice.",
-      "metadata": {
-        "analysis": "Flowers was limited at practice Wednesday, but the wide receiver's quick return to all activity one day later clears the way for him to suit up Sunday against the Texans. In his last outing, Flowers (who has recorded a fantasy-friendly 57-785-3 line on 82 targets through 10 games), was on the field for 88 percent of his team's snaps on offense in a 35-33 loss to the Panthers in Week 11 en route to catching eight of his game-high 11 targets for 97 yards.",
-        "description": "Flowers (ankle) was listed as a full participant in Thursday's practice.",
-        "title": "Zay Flowers - Logs full practice Thursday",
-        "topic_id": "1431800789856165888"
-      },
-      "nfl_team": "BAL",
-      "player_id": "9997",
-      "player_name": "Zay Flowers",
-      "position": "WR",
-      "published": 1795730348000,
-      "source": "rotowire",
-      "source_key": "649968",
-      "story_id": "nfl|9997|rotowire|649968|1795730348000",
-      "title": "Zay Flowers - Logs full practice Thursday",
-      "url": null
-    },
-    {
-      "analysis": "The Bears found themselves down 35-24 with 8:20 remaining in the fourth quarter, but some heroics by Williams resulted in two touchdowns for the visitors down the stretch, including a six-yard dot to WR Rome Odunze with three seconds left. Overall, Williams attempted a season-high 44 passes, completing 30 of them for 345 yards, two touchdowns and no interceptions. He also had three carries for 15 yards. In the aftermath of the contest, Williams appears to have sustained an injury, but its nature isn't known just yet.",
-      "description": "Williams is having an X-ray performed after Thursday's 39-35 win at Detroit, Brad Biggs of the Chicago Tribune reports.",
-      "metadata": {
-        "analysis": "The Bears found themselves down 35-24 with 8:20 remaining in the fourth quarter, but some heroics by Williams resulted in two touchdowns for the visitors down the stretch, including a six-yard dot to WR Rome Odunze with three seconds left. Overall, Williams attempted a season-high 44 passes, completing 30 of them for 345 yards, two touchdowns and no interceptions. He also had three carries for 15 yards. In the aftermath of the contest, Williams appears to have sustained an injury, but its nature isn't known just yet.",
-        "description": "Williams is having an X-ray performed after Thursday's 39-35 win at Detroit, Brad Biggs of the Chicago Tribune reports.",
-        "title": "Caleb Williams - Getting X-ray after Thursday's win",
-        "topic_id": "1431800789826805760"
-      },
-      "nfl_team": "CHI",
-      "player_id": "11560",
-      "player_name": "Caleb Williams",
-      "position": "QB",
-      "published": 1795730054000,
-      "source": "rotowire",
-      "source_key": "649967",
-      "story_id": "nfl|11560|rotowire|649967|1795730054000",
-      "title": "Caleb Williams - Getting X-ray after Thursday's win",
-      "url": null
-    },
-    {
-      "analysis": "After logging a limited listing Wednesday, Henry's upgrade to 'full' Thursday has him trending in the right direction as Sunday's game against the Texans approaches. Either way, Friday's final injury report will dictate whether or not the Ravens' lead back carries an injury designation heading into the weekend.",
-      "description": "Henry (concussion) was listed as a full participant in Thursday's practice.",
-      "metadata": {
-        "analysis": "After logging a limited listing Wednesday, Henry's upgrade to 'full' Thursday has him trending in the right direction as Sunday's game against the Texans approaches. Either way, Friday's final injury report will dictate whether or not the Ravens' lead back carries an injury designation heading into the weekend.",
-        "description": "Henry (concussion) was listed as a full participant in Thursday's practice.",
-        "title": "Derrick Henry - Upgrades to full practice Thursday",
-        "topic_id": "1431799531221041152"
-      },
-      "nfl_team": "BAL",
-      "player_id": "3198",
-      "player_name": "Derrick Henry",
-      "position": "RB",
-      "published": 1795729809000,
-      "source": "rotowire",
-      "source_key": "649966",
-      "story_id": "nfl|3198|rotowire|649966|1795729809000",
-      "title": "Derrick Henry - Upgrades to full practice Thursday",
-      "url": null
-    },
-    {
-      "analysis": "For s second week in a row, Waller is dealing with a knee injury, but his listing to begin this week implies he's a bit healthier after kicking off Week 11 prep with a DNP. He'll have two more opportunities to practice in full Friday and Saturday before the Panthers potentially make a call on his status for Monday's game at Tampa Bay.",
-      "description": "Waller (knee) was listed as limited on Thursday's estimated injury report, Mike Kaye of ESPN.com reports.",
-      "metadata": {
-        "analysis": "For s second week in a row, Waller is dealing with a knee injury, but his listing to begin this week implies he's a bit healthier after kicking off Week 11 prep with a DNP. He'll have two more opportunities to practice in full Friday and Saturday before the Panthers potentially make a call on his status for Monday's game at Tampa Bay.",
-        "description": "Waller (knee) was listed as limited on Thursday's estimated injury report, Mike Kaye of ESPN.com reports.",
-        "title": "Darren Waller - Limited listing Thursday",
-        "topic_id": "1431797015259414528"
-      },
-      "nfl_team": "CAR",
-      "player_id": "2505",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "published": 1795729438000,
-      "source": "rotowire",
-      "source_key": "649965",
-      "story_id": "nfl|2505|rotowire|649965|1795729438000",
-      "title": "Darren Waller - Limited listing Thursday",
-      "url": null
-    },
-    {
-      "analysis": "After McMillan didn't participate in Wednesday's unofficial practice due to a sore foot, head coach Dave Canales told Kaye that the team is \"optimistic\" that the wide receiver will play Monday at Tampa Bay. McMillan will have two more chances to mix into drills this week before the Panthers potentially tag him with a designation for Week 12 action.",
-      "description": "McMillan (foot) was listed as a DNP on Thursday's practice estimate, Mike Kaye of ESPN.com reports.",
-      "metadata": {
-        "analysis": "After McMillan didn't participate in Wednesday's unofficial practice due to a sore foot, head coach Dave Canales told Kaye that the team is \"optimistic\" that the wide receiver will play Monday at Tampa Bay. McMillan will have two more chances to mix into drills this week before the Panthers potentially tag him with a designation for Week 12 action.",
-        "description": "McMillan (foot) was listed as a DNP on Thursday's practice estimate, Mike Kaye of ESPN.com reports.",
-        "title": "Tetairoa McMillan - Listed DNP on Thursday",
-        "topic_id": "1431793239907659776"
-      },
-      "nfl_team": "CAR",
-      "player_id": "12526",
-      "player_name": "Tetairoa McMillan",
-      "position": "WR",
-      "published": 1795728389000,
-      "source": "rotowire",
-      "source_key": "649962",
-      "story_id": "nfl|12526|rotowire|649962|1795728389000",
-      "title": "Tetairoa McMillan - Listed DNP on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Likely suffered a strained groin last Friday, and while it didn't stop him from suiting up for this past Sunday's win against the Jaguars, he gathered in just one of three targets for 35 yards on a 76 percent snap share. He now has managed back-to-back limited listings to begin Week 12 prep, and Friday's practice report will reveal if he has a designation for Sunday's contest at Indianapolis.",
-      "description": "Likely (groin) was listed as limited on Thursday's practice report, Dan Salomone of the Giants' official site reports.",
-      "metadata": {
-        "analysis": "Likely suffered a strained groin last Friday, and while it didn't stop him from suiting up for this past Sunday's win against the Jaguars, he gathered in just one of three targets for 35 yards on a 76 percent snap share. He now has managed back-to-back limited listings to begin Week 12 prep, and Friday's practice report will reveal if he has a designation for Sunday's contest at Indianapolis.",
-        "description": "Likely (groin) was listed as limited on Thursday's practice report, Dan Salomone of the Giants' official site reports.",
-        "title": "Isaiah Likely - Another limited listing",
-        "topic_id": "1431788206126301184"
-      },
-      "nfl_team": "NYG",
-      "player_id": "8131",
-      "player_name": "Isaiah Likely",
-      "position": "TE",
-      "published": 1795727355000,
-      "source": "rotowire",
-      "source_key": "649960",
-      "story_id": "nfl|8131|rotowire|649960|1795727355000",
-      "title": "Isaiah Likely - Another limited listing",
-      "url": null
-    },
-    {
-      "analysis": "Herbert, who landed in the NFL's concussion protocol in the wake of this past Sunday's 27-24 loss to the Jets, didn't practice Wednesday, either. He thus is looking iffy, at best, for this weekend's game against the Patriots, especially given the Chargers' 1-9 record. If Herbert is inactive versus New England, DJ Uiagalelei would be in line to start at QB in his place, with Jake Browning available to back him up.",
-      "description": "Herbert (concussion) was officially deemed a non-participant in Thursday's practice.",
-      "metadata": {
-        "analysis": "Herbert, who landed in the NFL's concussion protocol in the wake of this past Sunday's 27-24 loss to the Jets, didn't practice Wednesday, either. He thus is looking iffy, at best, for this weekend's game against the Patriots, especially given the Chargers' 1-9 record. If Herbert is inactive versus New England, DJ Uiagalelei would be in line to start at QB in his place, with Jake Browning available to back him up.",
-        "description": "Herbert (concussion) was officially deemed a non-participant in Thursday's practice.",
-        "title": "Justin Herbert - Misses another practice Thursday",
-        "topic_id": "1431786947218513920"
-      },
-      "nfl_team": "LAC",
-      "player_id": "6797",
-      "player_name": "Justin Herbert",
-      "position": "QB",
-      "published": 1795726858000,
-      "source": "rotowire",
-      "source_key": "649959",
-      "story_id": "nfl|6797|rotowire|649959|1795726858000",
-      "title": "Justin Herbert - Misses another practice Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Mike Reiss of ESPN.com relayed earlier this week that Patriots head coach Mike Vrabel doesn't anticipate Brown playing Sunday against the Chargers, and the wideout's consecutive 'DNP' listings Wednesday and Thursday haven't changed that narrative. Friday's final injury report will clarify whether Brown has any chance of playing this weekend, but on the plus side for the Patriots, it's possible that fellow WR Romeo Doubs (shoulder) is activated off IR ahead of Week 12 action.",
-      "description": "Brown (hamstring) was listed as a non-participant on Thursday's practice estimate.",
-      "metadata": {
-        "analysis": "Mike Reiss of ESPN.com relayed earlier this week that Patriots head coach Mike Vrabel doesn't anticipate Brown playing Sunday against the Chargers, and the wideout's consecutive 'DNP' listings Wednesday and Thursday haven't changed that narrative. Friday's final injury report will clarify whether Brown has any chance of playing this weekend, but on the plus side for the Patriots, it's possible that fellow WR Romeo Doubs (shoulder) is activated off IR ahead of Week 12 action.",
-        "description": "Brown (hamstring) was listed as a non-participant on Thursday's practice estimate.",
-        "title": "A.J. Brown - Estimated as 'DNP' on Thursday",
-        "topic_id": "1431784430560620544"
-      },
-      "nfl_team": "NE",
-      "player_id": "5859",
-      "player_name": "A.J. Brown",
-      "position": "WR",
-      "published": 1795726371000,
-      "source": "rotowire",
-      "source_key": "649957",
-      "story_id": "nfl|5859|rotowire|649957|1795726371000",
-      "title": "A.J. Brown - Estimated as 'DNP' on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Cooper also logged a 'DNP' on Wednesday's practice estimate, so what -- if anything -- he's able to do Friday will be pivotal with regard to his status for Sunday's game against the Dolphins. If Cooper is sidelined for a second straight time this weekend, Adonai Mitchell and Isaiah Williams, in that order, will be next up for added opportunities at WR for the Jets.",
-      "description": "Cooper (ankle/groin) was listed as a non-participant in practice Thursday.",
-      "metadata": {
-        "analysis": "Cooper also logged a 'DNP' on Wednesday's practice estimate, so what -- if anything -- he's able to do Friday will be pivotal with regard to his status for Sunday's game against the Dolphins. If Cooper is sidelined for a second straight time this weekend, Adonai Mitchell and Isaiah Williams, in that order, will be next up for added opportunities at WR for the Jets.",
-        "description": "Cooper (ankle/groin) was listed as a non-participant in practice Thursday.",
-        "title": "Omar Cooper - Another 'DNP' on Thursday",
-        "topic_id": "1431781913391005697"
-      },
-      "nfl_team": "NYJ",
-      "player_id": "13276",
-      "player_name": "Omar Cooper Jr.",
-      "position": "WR",
-      "published": 1795725803000,
-      "source": "rotowire",
-      "source_key": "649955",
-      "story_id": "nfl|13276|rotowire|649955|1795725803000",
-      "title": "Omar Cooper - Another 'DNP' on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Diggs had an excused absence Wednesday but avoided the injury report entirely one day later, setting him up to continue to serve as Washington's clear-cut No. 1 wide receiver. Since Terry McLaurin was lost for the season due to a torn patellar tendon that he suffered in Week 6 at San Francisco, Diggs has compiled a 16-217-2 line on 27 targets over the last four games.",
-      "description": "Diggs (personal) was removed from the Commanders' injury report Thursday.",
-      "metadata": {
-        "analysis": "Diggs had an excused absence Wednesday but avoided the injury report entirely one day later, setting him up to continue to serve as Washington's clear-cut No. 1 wide receiver. Since Terry McLaurin was lost for the season due to a torn patellar tendon that he suffered in Week 6 at San Francisco, Diggs has compiled a 16-217-2 line on 27 targets over the last four games.",
-        "description": "Diggs (personal) was removed from the Commanders' injury report Thursday.",
-        "title": "Stefon Diggs - Off injury report",
-        "topic_id": "1431781913391005696"
-      },
-      "nfl_team": "WAS",
-      "player_id": "2449",
-      "player_name": "Stefon Diggs",
-      "position": "WR",
-      "published": 1795725728000,
-      "source": "rotowire",
-      "source_key": "649954",
-      "story_id": "nfl|2449|rotowire|649954|1795725728000",
-      "title": "Stefon Diggs - Off injury report",
-      "url": null
-    },
-    {
-      "analysis": "Back-to-back 'DNPs' Wednesday and Thursday cloud Tuten's status for Sunday's game against the Titans, with the running back's Friday practice participation level looming large in terms of his Week 12 availability. If Tuten isn't active versus Tennessee, Chris Rodriguez will be in line for an increased workload in the Jacksonville backfield, with LeQuint Allen and Ameer Abdullah also in the mix.",
-      "description": "Tuten (ankle/foot) didn't practice Thursday, Ryan O'Halloran of The Florida Times-Union reports.",
-      "metadata": {
-        "analysis": "Back-to-back 'DNPs' Wednesday and Thursday cloud Tuten's status for Sunday's game against the Titans, with the running back's Friday practice participation level looming large in terms of his Week 12 availability. If Tuten isn't active versus Tennessee, Chris Rodriguez will be in line for an increased workload in the Jacksonville backfield, with LeQuint Allen and Ameer Abdullah also in the mix.",
-        "description": "Tuten (ankle/foot) didn't practice Thursday, Ryan O'Halloran of The Florida Times-Union reports.",
-        "title": "Bhayshul Tuten - Logs another 'DNP' on Thursday",
-        "topic_id": "1431780655452139520"
-      },
-      "nfl_team": "JAX",
-      "player_id": "12490",
-      "player_name": "Bhayshul Tuten",
-      "position": "RB",
-      "published": 1795725352000,
-      "source": "rotowire",
-      "source_key": "649953",
-      "story_id": "nfl|12490|rotowire|649953|1795725352000",
-      "title": "Bhayshul Tuten - Logs another 'DNP' on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Burks has been listed on Commanders practice reports with a foot injury since Week 8, but he's missed only one contest (Week 9 against the Rams) in four chances during that span. Friday's report will determine if Burks has a designation ahead of Sunday's contest at Arizona.",
-      "description": "Burks (foot) was listed as limited on Thursday's injury report.",
-      "metadata": {
-        "analysis": "Burks has been listed on Commanders practice reports with a foot injury since Week 8, but he's missed only one contest (Week 9 against the Rams) in four chances during that span. Friday's report will determine if Burks has a designation ahead of Sunday's contest at Arizona.",
-        "description": "Burks (foot) was listed as limited on Thursday's injury report.",
-        "title": "Treylon Burks - Limited again Thursday",
-        "topic_id": "1431780655447945216"
-      },
-      "nfl_team": "WAS",
-      "player_id": "8135",
-      "player_name": "Treylon Burks",
-      "position": "WR",
-      "published": 1795725331000,
-      "source": "rotowire",
-      "source_key": "649952",
-      "story_id": "nfl|8135|rotowire|649952|1795725331000",
-      "title": "Treylon Burks - Limited again Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Washington wasn't on Wednesday's injury report, so his addition to it a day later is certainly of note. It remains to be seen if the WR, who is coming off consecutive big games for the Jaguars, is managing a shoulder issue stemming from Week 11 action or was hurt in Thursday's practice. Friday's report will reveal both Washington's participation level to close the week, as well as his game status for a 1:00 p.m. ET matchup versus the Titans on Sunday.",
-      "description": "Washington (shoulder) was listed as a limited participant in Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
-      "metadata": {
-        "analysis": "Washington wasn't on Wednesday's injury report, so his addition to it a day later is certainly of note. It remains to be seen if the WR, who is coming off consecutive big games for the Jaguars, is managing a shoulder issue stemming from Week 11 action or was hurt in Thursday's practice. Friday's report will reveal both Washington's participation level to close the week, as well as his game status for a 1:00 p.m. ET matchup versus the Titans on Sunday.",
-        "description": "Washington (shoulder) was listed as a limited participant in Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
-        "title": "Parker Washington - Added to Week 12 injury report",
-        "topic_id": "1431778138374828032"
-      },
-      "nfl_team": "JAX",
-      "player_id": "9487",
-      "player_name": "Parker Washington",
-      "position": "WR",
-      "published": 1795724965000,
-      "source": "rotowire",
-      "source_key": "649951",
-      "story_id": "nfl|9487|rotowire|649951|1795724965000",
-      "title": "Parker Washington - Added to Week 12 injury report",
-      "url": null
-    },
-    {
-      "analysis": "Beck thus appears to be trending toward a second straight absence Sunday against the Commanders due to the back spasms that flared up late last week. If the Cardinals ultimately rule out Beck on Friday's practice report, Josh Johnson again will be under center for Arizona this weekend.",
-      "description": "Beck (back) was listed as a non-participant on Thursday's injury report, Darren Urban of the Cardinals' official site reports.",
-      "metadata": {
-        "analysis": "Beck thus appears to be trending toward a second straight absence Sunday against the Commanders due to the back spasms that flared up late last week. If the Cardinals ultimately rule out Beck on Friday's practice report, Josh Johnson again will be under center for Arizona this weekend.",
-        "description": "Beck (back) was listed as a non-participant on Thursday's injury report, Darren Urban of the Cardinals' official site reports.",
-        "title": "Carson Beck - Stays DNP on Thursday",
-        "topic_id": "1431774363677388800"
-      },
-      "nfl_team": "ARI",
-      "player_id": "13272",
-      "player_name": "Carson Beck",
-      "position": "QB",
-      "published": 1795723881000,
-      "source": "rotowire",
-      "source_key": "649947",
-      "story_id": "nfl|13272|rotowire|649947|1795723881000",
-      "title": "Carson Beck - Stays DNP on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Per Ross Jackson of WWL-TV, Johnson -- who logged a 'DNP' on Wednesday's practice estimate -- wasn't spotted at Thursday's session. The tight end thus has one more chance to practice before the Saints' Week 12 injury designations are assigned. If Johnson ends up limited or out this weekend, Noah Fant and Oscar Delp would be in line for added snaps in the team's offense this weekendi.",
-      "description": "Coach Kellen Moore said Thursday that Johnson (hamstring/wrist) is considered day-to-day ahead of Sunday's game against the Bengals, Katherine Terrell of ESPN.com reports.",
-      "metadata": {
-        "analysis": "Per Ross Jackson of WWL-TV, Johnson -- who logged a 'DNP' on Wednesday's practice estimate -- wasn't spotted at Thursday's session. The tight end thus has one more chance to practice before the Saints' Week 12 injury designations are assigned. If Johnson ends up limited or out this weekend, Noah Fant and Oscar Delp would be in line for added snaps in the team's offense this weekendi.",
-        "description": "Coach Kellen Moore said Thursday that Johnson (hamstring/wrist) is considered day-to-day ahead of Sunday's game against the Bengals, Katherine Terrell of ESPN.com reports.",
-        "title": "Juwan Johnson - Day-to-day ahead of Sunday's contest",
-        "topic_id": "1431773105281323008"
-      },
-      "nfl_team": "NO",
-      "player_id": "7002",
-      "player_name": "Juwan Johnson",
-      "position": "TE",
-      "published": 1795723551000,
-      "source": "rotowire",
-      "source_key": "649946",
-      "story_id": "nfl|7002|rotowire|649946|1795723551000",
-      "title": "Juwan Johnson - Day-to-day ahead of Sunday's contest",
-      "url": null
-    },
-    {
-      "analysis": "Pittman last played in Week 4 but is slated to be back in the lineup versus Denver after logging 'full' practice listings Tuesday through Thursday. In his return, Pittman will bolster a Pittsburgh WR corps that also features DK Metcalf, Germie Bernard and Roman Wilson, with the veteran pass catcher's Week 12 fantasy upside hinging on how well he connects with newly-installed starting QB Mason Rudolph. Prior to his absence, Pittman recorded a 7-89-0 line on 12 targets through three contests.",
-      "description": "Pittman (foot), who was activated from IR on Thursday, doesn't carry an injury designation for Friday's game against the Broncos, Mike DeFabo of The Athletic reports.",
-      "metadata": {
-        "analysis": "Pittman last played in Week 4 but is slated to be back in the lineup versus Denver after logging 'full' practice listings Tuesday through Thursday. In his return, Pittman will bolster a Pittsburgh WR corps that also features DK Metcalf, Germie Bernard and Roman Wilson, with the veteran pass catcher's Week 12 fantasy upside hinging on how well he connects with newly-installed starting QB Mason Rudolph. Prior to his absence, Pittman recorded a 7-89-0 line on 12 targets through three contests.",
-        "description": "Pittman (foot), who was activated from IR on Thursday, doesn't carry an injury designation for Friday's game against the Broncos, Mike DeFabo of The Athletic reports.",
-        "title": "Michael Pittman - Cleared for Friday's game",
-        "topic_id": "1431770587482591232"
-      },
-      "nfl_team": "PIT",
-      "player_id": "6819",
-      "player_name": "Michael Pittman Jr.",
-      "position": "WR",
-      "published": 1795722806000,
-      "source": "rotowire",
-      "source_key": "649945",
-      "story_id": "nfl|6819|rotowire|649945|1795722806000",
-      "title": "Michael Pittman - Cleared for Friday's game",
-      "url": null
-    },
-    {
-      "analysis": "Murray appears to be drawing closer to being active for the first time since Week 8, but he may need to practice fully Friday in order to avoid a designation ahead of Sunday's contest against the Falcons. He's missed the last three games due to a Grade 2 hamstring strain, and he likely will slot in as Kirk Cousins' direct backup once the former is healthy enough to suit up.",
-      "description": "Murray (hamstring) was listed as limited on Thursday's injury report.",
-      "metadata": {
-        "analysis": "Murray appears to be drawing closer to being active for the first time since Week 8, but he may need to practice fully Friday in order to avoid a designation ahead of Sunday's contest against the Falcons. He's missed the last three games due to a Grade 2 hamstring strain, and he likely will slot in as Kirk Cousins' direct backup once the former is healthy enough to suit up.",
-        "description": "Murray (hamstring) was listed as limited on Thursday's injury report.",
-        "title": "Kyler Murray - Listed as limited again",
-        "topic_id": "1431768071168589824"
-      },
-      "nfl_team": "MIN",
-      "player_id": "5849",
-      "player_name": "Kyler Murray",
-      "position": "QB",
-      "published": 1795722466000,
-      "source": "rotowire",
-      "source_key": "649944",
-      "story_id": "nfl|5849|rotowire|649944|1795722466000",
-      "title": "Kyler Murray - Listed as limited again",
-      "url": null
-    },
-    {
-      "analysis": "Addison's next listing on an injury report that isn't a DNP will be his first since Nov. 13, when he suffered a thumb injury that required surgery and so far has sidelined him for two games. Head coach Kevin O'Connell relayed to Ben Goessling of The Minnesota Star Tribune on Monday that Addison is \"progressing well\" in his recovery but is unlikely to play Sunday against the Falcons. Ultimately, Addison's status for Week 12 may be clarified once the Vikings post Friday's practice report.",
-      "description": "Addison (thumb) was listed as a non-participant on Thursday's injury report.",
-      "metadata": {
-        "analysis": "Addison's next listing on an injury report that isn't a DNP will be his first since Nov. 13, when he suffered a thumb injury that required surgery and so far has sidelined him for two games. Head coach Kevin O'Connell relayed to Ben Goessling of The Minnesota Star Tribune on Monday that Addison is \"progressing well\" in his recovery but is unlikely to play Sunday against the Falcons. Ultimately, Addison's status for Week 12 may be clarified once the Vikings post Friday's practice report.",
-        "description": "Addison (thumb) was listed as a non-participant on Thursday's injury report.",
-        "title": "Jordan Addison - Another DNP on Thursday",
-        "topic_id": "1431765554439401472"
-      },
-      "nfl_team": "MIN",
-      "player_id": "9756",
-      "player_name": "Jordan Addison",
-      "position": "WR",
-      "published": 1795721803000,
-      "source": "rotowire",
-      "source_key": "649942",
-      "story_id": "nfl|9756|rotowire|649942|1795721803000",
-      "title": "Jordan Addison - Another DNP on Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Bowers, who was inactive versus Denver in Week 11, logged his third straight limited practice Wednesday, which offers hope that the star TE will be available this weekend against the Browns. Per McFadden, Bowers' right ankle was heavily wrapped up Thursday, which wasn't the case the day before. The Raiders' upcoming injury report will clarify his official participation level in Wednesday' session, in any case.",
-      "description": "Bowers (ankle) was on the field for Thursday's practice, Ryan McFadden of ESPN.com reports.",
-      "metadata": {
-        "analysis": "Bowers, who was inactive versus Denver in Week 11, logged his third straight limited practice Wednesday, which offers hope that the star TE will be available this weekend against the Browns. Per McFadden, Bowers' right ankle was heavily wrapped up Thursday, which wasn't the case the day before. The Raiders' upcoming injury report will clarify his official participation level in Wednesday' session, in any case.",
-        "description": "Bowers (ankle) was on the field for Thursday's practice, Ryan McFadden of ESPN.com reports.",
-        "title": "Brock Bowers - Practicing again Thursday",
-        "topic_id": "1431764295795871744"
-      },
-      "nfl_team": "LV",
-      "player_id": "11604",
-      "player_name": "Brock Bowers",
-      "position": "TE",
-      "published": 1795721542000,
-      "source": "rotowire",
-      "source_key": "649941",
-      "story_id": "nfl|11604|rotowire|649941|1795721542000",
-      "title": "Brock Bowers - Practicing again Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Pittman has tended to a foot injury for most of the season and spent the last six games on injured reserve. He so far has logged full listings on both of the Steelers' Week 12 practice reports, and Thursday's report will determine if he has a designation for Friday's game against the Broncos. With QB Aaron Rodgers getting waived Wednesday, Mason Rudolph is slated to lead Pittsburgh's offense.",
-      "description": "The Steelers activated Pittman (foot) from injured reserve Thursday.",
-      "metadata": {
-        "analysis": "Pittman has tended to a foot injury for most of the season and spent the last six games on injured reserve. He so far has logged full listings on both of the Steelers' Week 12 practice reports, and Thursday's report will determine if he has a designation for Friday's game against the Broncos. With QB Aaron Rodgers getting waived Wednesday, Mason Rudolph is slated to lead Pittsburgh's offense.",
-        "description": "The Steelers activated Pittman (foot) from injured reserve Thursday.",
-        "title": "Michael Pittman - Activated from IR",
-        "topic_id": "1431761778919866368"
-      },
-      "nfl_team": "PIT",
-      "player_id": "6819",
-      "player_name": "Michael Pittman Jr.",
-      "position": "WR",
-      "published": 1795720951000,
-      "source": "rotowire",
-      "source_key": "649940",
-      "story_id": "nfl|6819|rotowire|649940|1795720951000",
-      "title": "Michael Pittman - Activated from IR",
-      "url": null
-    },
-    {
-      "analysis": "Herbert was placed in the concussion protocol following this past Sunday's 27-24 loss to the Jets, and a likely DNP on Thursday after not practicing Wednesday may put him on the outside looking in to gaining clearance ahead of Week 12 action. If Herbert doesn't suit up Sunday against the Patriots, DJ Uiagalelei is in line to start for the Chargers, with Jake Browning backing him up.",
-      "description": "Herbert (concussion) didn't participate during the portion of Thursday's practice open to the media, Noah Furtado of The Athletic reports.",
-      "metadata": {
-        "analysis": "Herbert was placed in the concussion protocol following this past Sunday's 27-24 loss to the Jets, and a likely DNP on Thursday after not practicing Wednesday may put him on the outside looking in to gaining clearance ahead of Week 12 action. If Herbert doesn't suit up Sunday against the Patriots, DJ Uiagalelei is in line to start for the Chargers, with Jake Browning backing him up.",
-        "description": "Herbert (concussion) didn't participate during the portion of Thursday's practice open to the media, Noah Furtado of The Athletic reports.",
-        "title": "Justin Herbert - Not seen Thursday",
-        "topic_id": "1431755487266742272"
-      },
-      "nfl_team": "LAC",
-      "player_id": "6797",
-      "player_name": "Justin Herbert",
-      "position": "QB",
-      "published": 1795719554000,
-      "source": "rotowire",
-      "source_key": "649937",
-      "story_id": "nfl|6797|rotowire|649937|1795719554000",
-      "title": "Justin Herbert - Not seen Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Loveland was carted to the locker room with the knee injury and will not continue, catching his only target for five yards prior to exiting. ",
-      "description": "Colston Loveland (knee) has been ruled out for the remainder of the game for the Chicago Bears.",
-      "metadata": {
-        "analysis": "Loveland was carted to the locker room with the knee injury and will not continue, catching his only target for five yards prior to exiting. ",
-        "description": "Colston Loveland (knee) has been ruled out for the remainder of the game for the Chicago Bears.",
-        "title": "Colston Loveland (knee) ruled out",
-        "topic_id": "1431752976162099200",
-        "url": "https://www.fantasypros.com/nfl/news/622706/colston-loveland-knee-ruled-out.php"
-      },
-      "nfl_team": "CHI",
-      "player_id": "12517",
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "published": 1795719019509,
-      "source": "fantasy_pros",
-      "source_key": "622706",
-      "story_id": "nfl|12517|fantasy_pros|622706|1795719019509",
-      "title": "Colston Loveland (knee) ruled out",
-      "url": "https://www.fantasypros.com/nfl/news/622706/colston-loveland-knee-ruled-out.php"
-    },
-    {
-      "analysis": "After Loveland was rolled up on in the middle of the first quarter, he was favoring his left knee as made his way to the sideline, where he visited the sideline tent before being carted to the locker room. Now that he officially won't return to this Week 12 contest, rookie third-round pick Sam Roush and veteran Stephen Carlson are the team's healthy and available tight ends.",
-      "description": "Loveland (knee) has been ruled out from returning to Thursday's game in Detroit.",
-      "metadata": {
-        "analysis": "After Loveland was rolled up on in the middle of the first quarter, he was favoring his left knee as made his way to the sideline, where he visited the sideline tent before being carted to the locker room. Now that he officially won't return to this Week 12 contest, rookie third-round pick Sam Roush and veteran Stephen Carlson are the team's healthy and available tight ends.",
-        "description": "Loveland (knee) has been ruled out from returning to Thursday's game in Detroit.",
-        "title": "Colston Loveland - Won't return Thursday",
-        "topic_id": "1431752969732251648"
-      },
-      "nfl_team": "CHI",
-      "player_id": "12517",
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "published": 1795718703000,
-      "source": "rotowire",
-      "source_key": "649932",
-      "story_id": "nfl|12517|rotowire|649932|1795718703000",
-      "title": "Colston Loveland - Won't return Thursday",
-      "url": null
-    },
-    {
-      "analysis": "It's the second straight missed practice for Dotson, who is dealing with a hamstring issue. That's not a good sign ahead of Sunday's Week 12 clash against Minnesota, but Dotson will have one more chance to get on the practice field Friday. If he ends up being sidelined Sunday, Olamide Zaccheaus could take on a larger offensive snap share, as could Zachariah Branch, though he's also looking iffy to suit up due to a hamstring issue of his own.",
-      "description": "Dotson (hamstring) did not participate in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
-      "metadata": {
-        "analysis": "It's the second straight missed practice for Dotson, who is dealing with a hamstring issue. That's not a good sign ahead of Sunday's Week 12 clash against Minnesota, but Dotson will have one more chance to get on the practice field Friday. If he ends up being sidelined Sunday, Olamide Zaccheaus could take on a larger offensive snap share, as could Zachariah Branch, though he's also looking iffy to suit up due to a hamstring issue of his own.",
-        "description": "Dotson (hamstring) did not participate in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
-        "title": "Jahan Dotson - Misses practice again Thursday",
-        "topic_id": "1431750452990464000"
-      },
-      "nfl_team": "ATL",
-      "player_id": "8119",
-      "player_name": "Jahan Dotson",
-      "position": "WR",
-      "published": 1795718143000,
-      "source": "rotowire",
-      "source_key": "649931",
-      "story_id": "nfl|8119|rotowire|649931|1795718143000",
-      "title": "Jahan Dotson - Misses practice again Thursday",
-      "url": null
-    },
-    {
-      "analysis": "Loveland limped off the field in the middle of the first quarter and immediately went to the sideline tent. The nature of his injury isn't known, but he had one catch (on one target) for five yards and lost a fumble prior to his exit.",
-      "description": "Loveland (undisclosed) went to the medical tent during Thursday's game at Detroit, Sean Hammond of the Chicago Tribune reports.",
-      "metadata": {
-        "analysis": "Loveland limped off the field in the middle of the first quarter and immediately went to the sideline tent. The nature of his injury isn't known, but he had one catch (on one target) for five yards and lost a fumble prior to his exit.",
-        "description": "Loveland (undisclosed) went to the medical tent during Thursday's game at Detroit, Sean Hammond of the Chicago Tribune reports.",
-        "title": "Colston Loveland - Goes to medical tent",
-        "topic_id": "1431749194699264000"
-      },
-      "nfl_team": "CHI",
-      "player_id": "12517",
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "published": 1795717988000,
-      "source": "rotowire",
-      "source_key": "649930",
-      "story_id": "nfl|12517|rotowire|649930|1795717988000",
-      "title": "Colston Loveland - Goes to medical tent",
-      "url": null
-    },
-    {
-      "analysis": "Stevenson hurt his knee in Week 9 against Green Bay and initially appeared slated to miss multiple games. However, he surprisingly was able to suit up in Week 10 against Detroit in Munich, Germany, though he logged just a 44 percent offensive snap share and gained only five yards on seven touches. Stevenson is now off the injury report entirely to begin Week 12 prep following New England's Week 11 bye, suggesting that the knee issue is no longer a concern. The veteran running back commented Wednesday on his ability to suit up in Week 10, attributing it to \"a bunch of recovery\" and sharing, \"(The trainers) did a good job of just getting me available again... Leg wasn't feeling 100 percent, but I was well enough to go out there and participate with the team and try to help them out a little bit,\" per Sophie Weller of Patriots Wire. With no practice restrictions to begin Week 12 prep, Stevenson should be set to suit up this Sunday  in Los Angeles against the Chargers, when he'll be taking handoffs from QB Tommy DeVito.",
-      "description": "Stevenson was not listed on the Patriots' practice report Wednesday.",
-      "metadata": {
-        "analysis": "Stevenson hurt his knee in Week 9 against Green Bay and initially appeared slated to miss multiple games. However, he surprisingly was able to suit up in Week 10 against Detroit in Munich, Germany, though he logged just a 44 percent offensive snap share and gained only five yards on seven touches. Stevenson is now off the injury report entirely to begin Week 12 prep following New England's Week 11 bye, suggesting that the knee issue is no longer a concern. The veteran running back commented Wednesday on his ability to suit up in Week 10, attributing it to \"a bunch of recovery\" and sharing, \"(The trainers) did a good job of just getting me available again... Leg wasn't feeling 100 percent, but I was well enough to go out there and participate with the team and try to help them out a little bit,\" per Sophie Weller of Patriots Wire. With no practice restrictions to begin Week 12 prep, Stevenson should be set to suit up this Sunday  in Los Angeles against the Chargers, when he'll be taking handoffs from QB Tommy DeVito.",
-        "description": "Stevenson was not listed on the Patriots' practice report Wednesday.",
-        "title": "Rhamondre Stevenson - Not on initial Week 12 practice report",
-        "topic_id": "1431749194778955776"
-      },
-      "nfl_team": "NE",
-      "player_id": "7611",
-      "player_name": "Rhamondre Stevenson",
-      "position": "RB",
-      "published": 1795717881000,
-      "source": "rotowire",
-      "source_key": "649929",
-      "story_id": "nfl|7611|rotowire|649929|1795717881000",
-      "title": "Rhamondre Stevenson - Not on initial Week 12 practice report",
       "url": null
     }
   ]
