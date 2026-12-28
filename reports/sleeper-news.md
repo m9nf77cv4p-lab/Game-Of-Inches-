@@ -2,266 +2,253 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6640**
-- Newly captured: **111**
+- Stored stories: **6661**
+- Newly captured: **103**
 
 ## Latest news
 
-- **NEW — Chris Bell** — Chris Bell catches four passes in Week 16 (2026-12-28T07:05:09.240000Z)
-  - It was Caleb Douglas who stole the show for Miami with 180 receiving yards. Bell remains off the fantasy radar. 
-  - Source: https://www.fantasypros.com/nfl/news/629613/chris-bell-catches-four-passes-week-16.php
-- **NEW — Greg Dulcich** — Greg Dulcich catches one pass in Week 16 (2026-12-28T07:05:09.219000Z)
-  - Dulcich remains a touchdown dependent TE2 for fantasy managers. 
-  - Source: https://www.fantasypros.com/nfl/news/629614/greg-dulcich-catches-one-pass-week-16.php
-- **NEW — Caleb Douglas** — Caleb Douglas explodes for 180 yards in Week 16 (2026-12-28T06:55:09.294000Z)
-  - As part of a huge afternoon, Douglas recorded 180 of the 233 yards thrown by Malik Willis. It included a 71-yard catch and run. Douglas will be on the WR3 radar next week against the Bills. 
-  - Source: https://www.fantasypros.com/nfl/news/629612/caleb-douglas-explodes-180-yards-week-16.php
-- **NEW — Malik Willis** — Malik Willis throws two interceptions in Week 16 (2026-12-28T06:55:08.995000Z)
-  - Willis had another rough afternoon with two interceptions to zero touchdown passes. He connected with Caleb Douglas for 180 yards, but otherwise struggled the rest of the afternoon. He'll face the Bills next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629608/malik-willis-throws-two-interceptions-week-16.php
-- **NEW — Ollie Gordon II** — Ollie Gordon II finds the end zone in Week 16 (2026-12-28T06:55:08.981000Z)
-  - Gordon returned from his ankle injury to lead the backfield for Miami. He found the end zone on a 19-yard score. He'll be an RB2/RB3 against the Bills next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629609/ollie-gordon-ii-finds-end-zone-week-16.php
-- **NEW — Kaytron Allen** — Kaytron Allen scores touchdown in Week 16 (2026-12-28T06:55:08.964000Z)
-  - Allen found the end zone at the goal line. He led the Dolphins backfield when Ollie Gordon II was sidelined. He is off the fantasy radar with Gordon healthy. 
-  - Source: https://www.fantasypros.com/nfl/news/629610/kaytron-allen-scores-touchdown-week-16.php
-- **NEW — Justin Herbert** — Justin Herbert totals two touchdowns in Week 16 (2026-12-28T06:45:09.096000Z)
-  - Herbert also added a rushing touchdown. The Chargers came out on top in the tank bowl. Herbert found Quentin Johnston in the end zone for his lone passing score. He'll face the Chiefs next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629599/justin-herbert-totals-two-touchdowns-week-16.php
-- **NEW — Omarion Hampton** — Omarion Hampton sees 23 carries in Week 16 (2026-12-28T06:45:09.080000Z)
-  - Hampton continues to handle a workhorse role to end the season. The opportunity didn't result in much production this week. He'll remain a volume-based RB2 play next week against the Chiefs. 
-  - Source: https://www.fantasypros.com/nfl/news/629600/omarion-hampton-sees-23-carries-week-16.php
-- **NEW — Keaton Mitchell** — Keaton Mitchell sees four carries in Week 16 (2026-12-28T06:45:09.068000Z)
-  - Mitchell remains off the fantasy radar in his current role. 
-  - Source: https://www.fantasypros.com/nfl/news/629601/keaton-mitchell-sees-four-carries-week-16.php
-- **NEW — Ladd McConkey** — Ladd McConkey totals 52 yards in Week 16 (2026-12-28T06:45:09.054000Z)
-  - McConkey bounced back from his performance last week. It still wasn't a big game on a scoreless afternoon. He'll be on the WR3 radar next week against the Chiefs. 
-  - Source: https://www.fantasypros.com/nfl/news/629602/ladd-mcconkey-totals-52-yards-week-16.php
-- **NEW — Quentin Johnston** — Quentin Johnston catches touchdown in Week 16 (2026-12-28T06:45:09.040000Z)
-  - Johnston led the Chargers in targets and receptions on the afternoon, while catching the lone touchdown thrown by Justin Herbert. He'll be on the WR4 radar next week against the Chiefs. 
-  - Source: https://www.fantasypros.com/nfl/news/629603/quentin-johnston-catches-touchdown-week-16.php
-- **NEW — David Njoku** — David Njoku catches two passes in Week 16 (2026-12-28T06:45:09.030000Z)
-  - Njoku remains off the fantasy radar in his current role. 
-  - Source: https://www.fantasypros.com/nfl/news/629604/david-njoku-catches-two-passes-week-16.php
-- **NEW — Jordyn Tyson** — Jordyn Tyson totals 86 yards in Week 16 (2026-12-28T06:35:08.907000Z)
-  - Tyson led the team in targets, receptions and yards on the day. It was a big afternoon for the rookie. He'll be a WR3/WR4 heading into next week against the Falcons. 
-  - Source: https://www.fantasypros.com/nfl/news/629594/jordyn-tyson-totals-86-yards-week-16.php
-- **NEW — Devaughn Vele** — Devaughn Vele quiet in Week 16 (2026-12-28T06:35:08.895000Z)
-  - Vele remains off the fantasy radar in his current role. 
-  - Source: https://www.fantasypros.com/nfl/news/629595/devaughn-vele-quiet-week-16.php
-- **NEW — Juwan Johnson** — Juwan Johnson makes most of lone catch in Week 16 (2026-12-28T06:35:08.883000Z)
-  - It was only one target and catch for Johnson, but he certainly made the most of it. He had seen more volume previously in the starts for Spencer Rattler. He'll be a TE2 next week against the Falcons. 
-  - Source: https://www.fantasypros.com/nfl/news/629596/juwan-johnson-makes-most-lone-catch-week-16.php
-- **NEW — Chad Ryland** — Chad Ryland makes three field goals in Week 16 (2026-12-28T06:25:08.905000Z)
-  - Ryland connected on field goals from 29, 54 and 62 yards out as part of an impressive afternoon for him. 
-  - Source: https://www.fantasypros.com/nfl/news/629587/chad-ryland-makes-three-field-goals-week-16.php
-- **NEW — Spencer Rattler** — Spencer Rattler tosses three touchdowns in Week 16 (2026-12-28T06:25:08.895000Z)
-  - Rattler started the afternoon with a 42-yard touchdown pass to Juwan Johnson. He also completed a 64-yard pass to Chris Olave and also found him in the end zone. He'll be a QB2 play next week against the Falcons. 
-  - Source: https://www.fantasypros.com/nfl/news/629589/spencer-rattler-tosses-three-touchdowns-week-16.php
-- **NEW — Travis Etienne Jr.** — Travis Etienne Jr. runs for 55 yards in Week 16 (2026-12-28T06:25:08.880000Z)
-  - It was another scoreless afternoon for Etienne with Audric Estime scoring twice. Etienne is a touchdown dependent RB3 heading into next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629590/travis-etienne-jr-runs-55-yards-week-16.php
-- **NEW — Audric Estime** — Audric Estime finds the end zone twice in Week 16 (2026-12-28T06:25:08.867000Z)
-  - Estime scored two rushing touchdowns for the second straight week. He was the hot hand on the day as he also led the backfield in carries and rushing yards. He'll be on the upside RB3 radar next week against the Falcons. 
-  - Source: https://www.fantasypros.com/nfl/news/629591/audric-estime-finds-end-zone-twice-week-16.php
-- **NEW — Alvin Kamara** — Alvin Kamara hauls in receiving score in Week 16 (2026-12-28T06:25:08.853000Z)
-  - While he found the end zone this week, Kamara remains off the fantasy radar in his current role. 
-  - Source: https://www.fantasypros.com/nfl/news/629592/alvin-kamara-hauls-receiving-score-week-16.php
-- **NEW — Chris Olave** — Chris Olave hauls in touchdown in Week 16 (2026-12-28T06:25:08.839000Z)
-  - Olave made the most of his three receptions with one of them going for 64 yards and another being a touchdown. He'll be a WR1 heading into next week against the Falcons. 
-  - Source: https://www.fantasypros.com/nfl/news/629593/chris-olave-hauls-touchdown-week-16.php
-- **NEW — J.K. Dobbins** — J.K. Dobbins - Leading rusher in Week 16 win (2026-12-28T06:13:17Z)
-  - Dobbins led the Jaguars in rushing yards Sunday night, churning out 24 more than Bhayshul Tuten on two fewer carries. The reinvigorated Dobbins has hit the ground running since joining the Jaguars, rushing for 179 yards on 36 carries for a healthy clip of 5.0 YPC. That average is right in line with his career mark of 4.9 YPC, but Dobbins ran for just 3.3 YPC in 10 games with the Broncos this season prior to being waived by Denver. He's poised to maintain a prominent role in Jacksonville's ground game Saturday against the Commanders.
-- **NEW — Carson Beck** — Carson Beck throws three interceptions in Week 16 (2026-12-28T06:10:09.361000Z)
-  - It was an ugly first start back for Beck to say the least. He threw two interceptions early and struggled all afternoon. He remains off the fantasy radar. 
-  - Source: https://www.fantasypros.com/nfl/news/629581/carson-beck-throws-three-interceptions-week-16.php
-- **NEW — Tyler Allgeier** — Tyler Allgeier finds the end zone in Week 16 (2026-12-28T06:10:09.350000Z)
-  - Allgeier spent the afternoon in a committee with the return of Jeremiyah Love. It was Love who saw more carries, but Allgeier ran for more yards and found the end zone. He'll be on the flex radar next week against the Raiders. 
-  - Source: https://www.fantasypros.com/nfl/news/629582/tyler-allgeier-finds-end-zone-week-16.php
-- **NEW — Jeremiyah Love** — Jeremiyah Love flashes in return in Week 16 (2026-12-28T06:10:09.339000Z)
-  - The play of the day from Love came on a dump off pass where he made a defender miss and ran for 32 yards. He led the backfield in carries and targets in a committee with Tyler Allgeier. Love will be on the RB3/flex radar next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629583/jeremiyah-love-flashes-return-week-16.php
-- **NEW — Harrison Wallace III** — Harrison Wallace III totals 42 yards in Week 16 (2026-12-28T06:10:09.330000Z)
-  - Wallace was unable to repeat his big performances from the previous two games as it was an ugly afternoon for Carson Beck. Wallace will be on the WR3/WR4 radar next week against the Raiders. 
-  - Source: https://www.fantasypros.com/nfl/news/629584/harrison-wallace-iii-totals-42-yards-week-16.php
-- **NEW — Reggie Virgil** — Reggie Virgil sees seven targets in Week 16 (2026-12-28T06:10:09.318000Z)
-  - Virgil saw plenty of looks, but he was unable to turn them into anything on a day where Carson Beck struggled all game. He will be on the WR4/WR5 radar next week against the Raiders. 
-  - Source: https://www.fantasypros.com/nfl/news/629585/reggie-virgil-sees-seven-targets-week-16.php
-- **NEW — Trey McBride** — Trey McBride quiet in Week 16 (2026-12-28T06:10:09.307000Z)
-  - It was an ugly day for the entire Cardinals passing offense. McBride led the team with nine targets, but hauled in just two of them. He will look to bounce back against the Raiders next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629586/trey-mcbride-quiet-week-16.php
-- **NEW — Jakobi Meyers** — Jakobi Meyers - Paces team's receivers in Week 16 win (2026-12-28T06:09:58Z)
-  - Meyers scored his fourth touchdown of the campaign on a five-yard catch in the second quarter and led the Jaguars in receiving yards Sunday night. The veteran wideout finished without a catch from backup QB Quinn Ewers when Trevor Lawrence sat out the Week 15 win over Houston while in concussion protocol, but Meyers has been excellent across his last five games with Lawrence, catching 32 of 49 targets for 316 yards and two touchdowns. Three of those five games came while Parker Washington was sidelined by a shoulder injury, but Washington caught just one of seven targets against Dallas, so Meyers has shown a superior recent rapport with Lawrence heading into a Week 17 home game against the Commanders.
-- **NEW — Dak Prescott** — Dak Prescott - Three TDs, two INTs in Week 16 loss (2026-12-28T06:08:36Z)
-  - Prescott connected with George Pickens for second-quarter touchdown passes of four and 13 yards, then found Brevyn Spann-Ford for a five-yard touchdown to put Dallas ahead in the third quarter. Jacksonville scored 10 unanswered points in the fourth quarter as Prescott cooled down, and CeeDee Lamb (concussion) was unable to complete Dallas' final drive, which ended in a turnover on downs as the Cowboys' comeback bid came up short. Prescott has thrown 31 touchdown passes heading into a Week 17 home game against the Giants, but he also has 11 interceptions and has been picked off multiple times on four occasions.
-- **NEW — CeeDee Lamb** — CeeDee Lamb suffers concussion in Week 16 (2026-12-28T06:00:08.731000Z)
-  - Lamb suffered the injury on a diving catch attempt late in the fourth quarter. He will have to clear the concussion protocol to be able to play in Week 17. 
-  - Source: https://www.fantasypros.com/nfl/news/629580/ceedee-lamb-suffers-concussion-week-16.php
-- **NEW — Parker Washington** — Parker Washington - One catch on seven targets in Week 16 (2026-12-28T05:45:55Z)
-  - Washington couldn't get on the same page with Trevor Lawrence in their first action together since Week 11. Lawrence made his return Sunday after a one-game absence due to a concussion, and Washington missed the preceding three games due to a shoulder injury. Washington has been held to a single catch on three occasions this season but has topped 60 yards in seven of 12 appearances. After Jacksonville leaned heavily on the run in Sunday's win, a more pass-oriented approach may be required in Saturday's home game against the Commanders.
-- **NEW — Trevor Lawrence** — Trevor Lawrence - Season-low 141 passing yards in return (2026-12-28T05:44:19Z)
-  - Lawrence had scuffled to a 2:6 TD:INT over his previous four starts before missing the Week 15 win over Houston while in concussion protocol, and Sunday's season-low total for passing yards against a weak Dallas defense certainly doesn't qualify as a slump-snapper. He nonetheless did enough to improve Jacksonville's record to 11-4, throwing touchdown passes of five yards to Jakobi Meyers and seven yards to Ameer Abdullah. Lawrence's touchdown pass to Abdullah put the Jaguars ahead 27-24 with under 12 minutes remaining in the fourth quarter. Jacksonville's Week 17 home game against the Commanders will present Lawrence with an opportunity to reestablish his rapport with top wide receiver Parker Washington. In their first action together since Week 11, Lawrence and Washington connected only once on seven targets.
-- **NEW — Zay Flowers** — Zay Flowers sees 10 targets in Week 16 (2026-12-28T05:40:08.934000Z)
-  - Flowers led Baltimore in targets on the afternoon, but they didn't result in much production. He remains a high floor WR2 play heading into next week against the Bengals. 
-  - Source: https://www.fantasypros.com/nfl/news/629574/zay-flowers-sees-10-targets-week-16.php
-- **NEW — Ja'Kobi Lane** — Ja'Kobi Lane totals 78 yards in Week 16 (2026-12-28T05:40:08.916000Z)
-  - While it was Zay Flowers who led the team in targets, Lane was the one who flashes with several big catches. He has continued to show flashes as a rookie. He'll be on the WR4 radar next week against the Bengals. 
-  - Source: https://www.fantasypros.com/nfl/news/629575/jakobi-lane-totals-78-yards-week-16.php
-- **NEW — Elijah Sarratt** — Elijah Sarratt hauls in touchdown in Week 16 (2026-12-28T05:40:08.902000Z)
-  - Sarratt was found wide open in the corner of the end zone. He remains off the fantasy radar. 
-  - Source: https://www.fantasypros.com/nfl/news/629576/elijah-sarratt-hauls-touchdown-week-16.php
-- **NEW — Mark Andrews** — Mark Andrews hauls in five passes in Week 16 (2026-12-28T05:40:08.887000Z)
-  - Andrews remains off the fantasy radar in his current role. 
-  - Source: https://www.fantasypros.com/nfl/news/629577/mark-andrews-hauls-five-passes-week-16.php
-- **NEW — Brandon Aubrey** — Brandon Aubrey - Converts long-range FG in loss (2026-12-28T05:37:24Z)
-  - Aubrey was limited to one field-goal try for the third straight game and fourth time in the team's last five contests. The kicker made the most of his only chance Sunday, nailing a 53-yard kick in the first quarter. Aubrey has now gone 24-for-30 on field-goal attempts, including 7-for-12 from 50-plus yards, while making 42 of 45 PATs over 15 games during the 2026 campaign.
-- **NEW — Jacoby Brissett** — Jacoby Brissett sacked seven times in Week 16 (2026-12-28T05:30:08.415000Z)
-  - Brissett was sacked seven times on the day. He helped lead Baltimore to a game-winning field goal drive in overtime, but it was ugly end to the fourth quarter for the Ravens. Brissett is nothing more than a desperate QB2 play next week against the Bengals. 
-  - Source: https://www.fantasypros.com/nfl/news/629571/jacoby-brissett-sacked-seven-times-week-16.php
-- **NEW — Derrick Henry** — Derrick Henry shut down in Week 16 (2026-12-28T05:30:08.402000Z)
-  - Henry also lost a fumble late in the fourth quarter that Cleveland returned for a touchdown to tie the game. To say it was a disappointing week for Henry would be an understatement. He is a touchdown dependent RB2 heading into next week against the Bengals. 
-  - Source: https://www.fantasypros.com/nfl/news/629572/derrick-henry-shut-down-week-16.php
-- **NEW — Justice Hill** — Justice Hill finds the end zone in Week 16 (2026-12-28T05:30:08.391000Z)
-  - On a day where Derrick Henry was completely shut down, Hill found plenty of success with his speed. It included a 24-yard score down the sideline. He'll be on the flex radar next week against the Bengals. 
-  - Source: https://www.fantasypros.com/nfl/news/629573/justice-hill-finds-end-zone-week-16.php
-- **NEW — Cam Little** — Cam Little - Dominant from distance in win (2026-12-28T05:29:22Z)
-  - Little was able to make three or more field-goal tries for the second straight week and sixth time in the team's last eight contests. The kicker was dominant from distance against the Cowboys, making kicks from 55 and 50 yards in the first half before adding a 54-yarder in the fourth quarter. Little has now gone 34-for-36 on field-goal tries, including 8-for-10 from 50-plus yards, while making 40 of 42 extra-point attempts over 15 contests this season.
-- **NEW — Bhayshul Tuten** — Bhayshul Tuten - Scores early in Week 16 win (2026-12-28T05:28:22Z)
-  - Tuten capped the opening drive with an 18-yard rushing touchdown one play after a would-be 18-yard touchdown pass from Trevor Lawrence to Brian Thomas was reversed to an incomplete pass upon review. Jacksonville divvied up carries between Tuten and J.K. Dobbins, who had 89 scrimmage yards on 14 touches. Chris Rodriguez and Ameer Abdullah had one touch apiece, and Abdullah made the most of his lone opportunity with a seven-yard touchdown reception. Tuten remains the top all-around option in a deep Jacksonville backfield heading into Saturday's home game against the Commanders, though he has been a non-factor in the passing game lately, with minus-1 receiving yard in three games since returning from a two-game absence due to an ankle/foot injury that Tuten continues to manage.
-- **NEW — Ryan Flournoy** — Ryan Flournoy - No catches in loss (2026-12-28T05:22:47Z)
-  - Flournoy went without a catch for the second time in the team's last four contests. The wide receiver has now caught 10 of 14 targets for 76 yards over five games since he reeled in six passes for 71 yards and a score in Week 10 against the 49ers. Fellow wideout CeeDee Lamb suffered a concussion Sunday, and if Lamb is unavailable for Week 17, Flournoy would stand to operate in a more prominent role against the Giants.
-- **NEW — Javonte Williams** — Javonte Williams - Flirts with 1,000-yard threshold in Week 16 (2026-12-28T05:22:07Z)
-  - Williams reached 1,000 rushing yards this season on his penultimate carry but lost a yard on his last attempt, dropping his game total to 42 rushing yards and season total to 999 heading into a Week 17 home game against the Giants. He ceded a sizable share of carries to Tyler Goodson, who had eight touches in his return from a knee injury that had sidelined Goodson since Week 9. Hefty volume has helped cover up Williams' underwhelming efficiency throughout the season, as he's averaging just 3.9 yards per carry and 5.7 yards per target. Williams hadn't crossed the 1,000-yard threshold on the ground prior to rushing for 1,201 yards in the 2025 regular season, but he has topped 1,000 scrimmage yards in four of six seasons.
-- **NEW — Harold Fannin Jr.** — Harold Fannin Jr. sees eight targets in Week 16 (2026-12-28T05:20:08.968000Z)
-  - Fannin remains a safety blanket for Shedeur Sanders in the middle of the field. He will remain a steady TE1 next week against the Colts. 
-  - Source: https://www.fantasypros.com/nfl/news/629568/harold-fannin-jr-sees-eight-targets-week-16.php
-- **NEW — Quinshon Judkins** — Quinshon Judkins sees nine carries in Week 16 (2026-12-28T05:20:08.772000Z)
-  - Judkins was making his return from the concussion protocol. He was in a clear committee with Dylan Sampson on the afternoon. He'll be a touchdown dependent RB2 next week against the Colts. 
-  - Source: https://www.fantasypros.com/nfl/news/629564/quinshon-judkins-sees-nine-carries-week-16.php
-- **NEW — Dylan Sampson** — Dylan Sampson totals 12 touches in Week 16 (2026-12-28T05:20:08.760000Z)
-  - Sampson was in a committee with Quinshon Judkins, who made his return from the concussion protocol. He'll be a desperate flex play against the Colts next week. 
-  - Source: https://www.fantasypros.com/nfl/news/629565/dylan-sampson-totals-12-touches-week-16.php
-- **NEW — KC Concepcion Jr.** — KC Concepcion Jr. quiet in Week 16 (2026-12-28T05:20:08.744000Z)
-  - Concepcion finished second on the team with seven targets, but he was unable to do much with them. He will be in the WR3/flex conversation next week against the Colts. 
-
-  - Source: https://www.fantasypros.com/nfl/news/629566/kc-concepcion-jr-quiet-week-16.php
-- **NEW — Denzel Boston** — Denzel Boston hauls in touchdown in Week 16 (2026-12-28T05:20:08.732000Z)
-  - Boston scored the lone offensive touchdown on the day for Cleveland, hauling in a pass from Shedeur Sanders late in the fourth quarter. He will be an upside WR3 next week against the Colts. 
-  - Source: https://www.fantasypros.com/nfl/news/629567/denzel-boston-hauls-touchdown-week-16.php
-- **NEW — Chris Rodriguez Jr.** — Chris Rodriguez - One carry in Week 16 (2026-12-28T05:14:06Z)
-  - Rodriguez saw his backfield workload shrink to a season-low one carry in Week 16. Fellow running backs Bhayshul Tuten (15-55-1) and J.K. Dobbins (13-79-0) split the carries rather evenly against Dallas, and Rodriguez now appears to be an extreme depth option for Jacksonville.
-- **NEW — George Pickens** — George Pickens - Scores twice in loss on SNF (2026-12-28T05:10:20Z)
-  - Pickens came down with a pair of contested catches in the end zone during a strong second quarter, notching touchdown receptions of four and 13 yards. He led the team in catches, receiving yards and targets, while fellow star wideout CeeDee Lamb (concussion) departed the game late. Regardless of Lamb's availability, Pickens is poised to maintain a prominent role in Dallas' passing game in Week 17 against the Giants. Pickens has topped the 1,000-yard threshold for the second time in as many seasons with Dallas, as Sunday night's effort raised his season totals to 80 catches, 1,053 receiving yards and eight touchdown receptions.
-- **NEW — Shedeur Sanders** — Shedeur Sanders sacked seven times in Week 16 (2026-12-28T05:10:08.882000Z)
-  - Sanders took a career-high seven sacks, facing constant pressure all afternoon. His lone touchdown came late to Denzel Boston as part of the comeback that led Cleveland to force overtime. Sanders will be a QB2 play next week against the Colts. 
-  - Source: https://www.fantasypros.com/nfl/news/629563/shedeur-sanders-sacked-seven-times-week-16.php
-- **NEW — Brenton Strange** — Brenton Strange - Three catches in win (2026-12-28T05:09:10Z)
-  - Strange led the team in targets, while his 40 receiving yards were one short of Jakobi Meyers (41) for the team lead. The tight end exceeded three catches for just the second time in the team's last eight contests, and he has scored one touchdown since Week 1. Wide receivers Brian Thomas (hamstring) and Josh Cameron (stinger) both suffered injuries Sunday night, and Strange would receive a boost if one or both are unavailable for Saturday's matchup with the Commanders.
-- **NEW — CeeDee Lamb** — CeeDee Lamb - Enters concussion protocol (2026-12-28T05:06:10Z)
-  - Lamb landed hard on a fourth-quarter catch attempt and went to the locker room prior to the conclusion of the game. He was grabbing at his right shoulder or collarbone area after the play, so the extent of his injuries may not be limited to his concussion. Lamb's participation level in practice will provide insight as to whether he's progressing through the protocol as the Cowboys prepare to host the Giants in Week 17.
-- **NEW — Elic Ayomanor** — Elic Ayomanor racks up 42 yards in loss to Raiders (2026-12-28T05:00:08.787000Z)
-  - Ayomanor was thought to be a solid flex option heading into this week, but surprisingly took a backseat to Calvin Ridley, who had been quiet up to this point in the season. He could still be an alright option next week against the Steelers, but if Carnell Tate returns, that upside appeal fades significantly.
-  - Source: https://www.fantasypros.com/nfl/news/629560/elic-ayomanor-racks-up-42-yards-loss-to-raiders.php
-- **NEW — Tony Pollard** — Tony Pollard goes for 95 total yards in loss to Raiders (2026-12-28T04:50:08.633000Z)
-  - Pollard was Cam Ward's second leading receiver behind Calvin Ridley, who caught six passes of his own for over 100 yards. He will face a tough Steelers defense next week, but if it's any consolation, Panthers RB Chuba Hubbard just put up a nice game against them on Sunday.
-  - Source: https://www.fantasypros.com/nfl/news/629559/tony-pollard-goes-95-total-yards-loss-to-raiders.php
-- **NEW — CeeDee Lamb** — CeeDee Lamb - Heads to locker room after hard landing (2026-12-28T04:40:52Z)
-  - Lamb left the field late in the fourth quarter after a hard landing on a diving attempt at a deep pass. Prior to getting injured, Lamb caught four of eight targets for 72 yards, including a 44-yard reception in the first half. Lamb's status will bear monitoring ahead of Dallas' Week 17 home game against the Giants.
-- **NEW — Brian Thomas Jr.** — Brian Thomas - Picks up hamstring injury in win (2026-12-28T04:40:38Z)
-  - Thomas injured his hamstring in the fourth quarter, and he didn't return to the field before the end of the game. The Jaguars will face the Commanders on Saturday, so Thomas will have one less day than usual to recover from his injury before the team's Week 17 contest.
-- **NEW — Cam Ward** — Cam Ward throws for 225 yards in loss (2026-12-28T04:40:08.865000Z)
-  - Ward had some nice moments in this game, but plenty of struggles. One such moment was when he tried to roll out for a pass, only to slip and give the Raiders an easy sack. With Carnell Tate out, Ward's WR1 became veteran Calvin Ridley, who had only a handful of receptions all year leading up to this game. He will face off against a tough Steelers defense next week, but hopefully he will get Carnell Tate back.
-  - Source: https://www.fantasypros.com/nfl/news/629558/cam-ward-throws-225-yards-loss.php
-- **NEW — Chris Boswell** — Chris Boswell - Misses only kick in loss (2026-12-28T04:33:43Z)
-  - Boswell made his return to action Sunday after missing the team's Week 15 tie with the Ravens while nursing a back injury. The kicker uncharacteristically missed a chip-shot 28-yard field-goal try in the second quarter, and that would prove to be his only kick of the day. Boswell figures to be more involved in Week 17 versus Tennessee.
-- **NEW — Chris Boswell** — Chris Boswell silent in Week 16 loss (2026-12-28T04:20:08.438000Z)
-  - Boswell's ability isn't in question, but the offense's ability to move the ball effectively into scoring position is. His upside is severely capped while the Steelers sort out their current QB situation.
-  - Source: https://www.fantasypros.com/nfl/news/629556/chris-boswell-silent-week-16-loss.php
-- **NEW — Drew Allar** — Drew Allar runs in touchdown in loss to Carolina, will start in Week 17 (2026-12-28T04:10:08.875000Z)
-  - Allar came in relief duty for the struggling Will Howard and immediately looked better than his counterpart, leading the offense to a score on his first drive. The Penn State product completed his first six passes, several for nice gains and shows of arm strength, before running in a short three-yard touchdown. He was named the Week 17 starter immediately after the game was over. He's not startable against the Titans, despite looking promising against Carolina, but he might be worth a look in dynasty formats as a stash.
-  - Source: https://www.fantasypros.com/nfl/news/629555/drew-allar-runs-touchdown-loss-to-carolina-will-start-week-17.php
-- **NEW — Germie Bernard** — Germie Bernard leads Steelers in los (2026-12-28T04:00:08.571000Z)
-  - Bernard led the Steelers in receiving yards with 53; DK Metcalf came in second with 47. Bernard has at least 46 yards in each of his last two games, building some momentum as the Steelers look toward their final two games.
-  - Source: https://www.fantasypros.com/nfl/news/629553/germie-bernard-leads-steelers-los.php
-- **NEW — Jaylen Warren** — Jaylen Warren contained in loss to Panthers (2026-12-28T04:00:08.337000Z)
-  - Warren has seen his production and fantasy value completely evaporate under the current circumstances. Part of it is due to the return of Rico Dowdle; the other is that the Steelers' QB situation has been less than desirable even when Aaron Rodgers was playing, limiting Warren's upside. While the matchup against the Titans is enticing, starting Warren is incredibly risky.
-  - Source: https://www.fantasypros.com/nfl/news/629550/jaylen-warren-contained-loss-to-panthers.php
-- **NEW — DK Metcalf** — DK Metcalf catches four passes in loss (2026-12-28T04:00:08.326000Z)
-  - Metcalf had the target share; they just weren't good targets. Things might get a little better with Drew Allar starting next week; he completed six of his seven passes in relief of Will Howard. It doesn't hurt that they play the Titans next week.
-  - Source: https://www.fantasypros.com/nfl/news/629551/dk-metcalf-catches-four-passes-loss.php
-- **NEW — Rico Dowdle** — Rico Dowdle goes for 31 total yards in loss (2026-12-28T04:00:08.316000Z)
-  - Dowdle didn't have much to write home about in this game, as was the case for much of the Steelers' offense. He will look to bounce back against the Titans next week.
-  - Source: https://www.fantasypros.com/nfl/news/629552/rico-dowdle-goes-31-total-yards-loss.php
-- **NEW — Josh Cameron** — Josh Cameron - Dealing with stinger (2026-12-28T03:57:13Z)
-  - Cameron cleared concussion protocol, but he is still uncertain to return to Sunday's game as a result of a stinger. With Parker Washington, Jakobi Meyers and Brian Thomas all available for Jacksonville, Cameron's absence won't carry much of an impact on the Jaguars' offense.
-- **NEW — Will Howard** — Will Howard abysmal in loss to Panthers (2026-12-28T03:50:08.363000Z)
-  - Howard struggled mightily against the Panthers' defense, tossing four picks and looking lost throughout the process before being replaced by Drew Allar. Allar has already been named the starting QB for the Steelers next week, so it's one and done for Howard.
-  - Source: https://www.fantasypros.com/nfl/news/629549/will-howard-abysmal-loss-to-panthers.php
-- **NEW — Josh Cameron** — Josh Cameron - Being evaluated for concussion (2026-12-28T03:42:06Z)
-  - Cameron took a blow to the head on a kick return in the third quarter, and his status for the rest of the game is now uncertain. In his absence, Ameer Abdullah has taken over as the primary return specialist versus Dallas.
-- **NEW — Jonathon Brooks** — Jonathon Brooks runs for 25 yards in win (2026-12-28T03:35:08.614000Z)
-  - Brooks played second fiddle to Chuba Hubbard in this contest, with Hubbard getting 31 opportunities to Brooks 7. Brooks is still a decent handcuff option behind Chuba should anything happen to him in practice leading up to Week 17 and beyond into 2027. But, it looks like Brooks potential breakout and standalone value have since faded into long-lost memory.
-  - Source: https://www.fantasypros.com/nfl/news/629546/jonathon-brooks-runs-25-yards-win.php
-- **NEW — Jason Sanders** — Jason Sanders - Makes all six kicks in Week 16 win (2026-12-28T03:27:32Z)
-  - The veteran kicker was good from 33 and 35 yards and continues to enjoy a career-best season in his first campaign with the Jets. After missing all of 2025 with an injury, Sanders is 39-for-44 on field-goal tries and 26-for-27 on PATs through 15 contests this season. He leads the league in both field-goal makes and attempts and will close out the regular season with a home game against the Vikings and a road date with Buffalo.
-- **NEW — Tommy Tremble** — Tommy Tremble quiet in win over Steelers (2026-12-28T03:25:08.617000Z)
-  - Tremble had come alive over the last three weeks, averaging five receptions per game in that span. However, those depending on him to continue his hot streak were sorely disappointed, as he scored -0.1 fantasy points on the day. Those who advanced despite that performance will hope for a better day against the Seahawks next week.
-  - Source: https://www.fantasypros.com/nfl/news/629545/tommy-tremble-quiet-win-over-steelers.php
-- **NEW — Jalen Coker** — Jalen Coker snags touchdown in win over Steelers (2026-12-28T03:20:07.938000Z)
-  - Coker's day was saved by a touchdown midway through the fourth quarter. He was a distant second behind Tetairoa McMillan, who went off for over 100 yards for the second straight week. Coker will face another tough task against the Seahawks next week.
-  - Source: https://www.fantasypros.com/nfl/news/629544/jalen-coker-snags-touchdown-win-over-steelers.php
-- **NEW — Gunnar Helm** — Gunnar Helm - Minimal output in loss (2026-12-28T03:16:03Z)
-  - Helm came into Sunday riding a solid two-game stretch during which he'd posted a combined 12-119-1 line on 17 targets, but the second-year tight end all but disappeared from the offense despite the favorable matchup. Helm entered 2026 with high expectations after a solid rookie season and the departure of Chig Okonkwo during the offseason, yet the former heads into a tough Week 17 home matchup against the Steelers next Sunday sporting a middling 39-348-1 line across 15 games.
-- **NEW — Chad Ryland** — Chad Ryland - Converts 62-yard FG in loss (2026-12-28T03:06:19Z)
-  - Ryland was able to get back on track after having his only field-goal attempt blocked in Week 15 versus the Jets. The kicker was able to make multiple field-goal tries for the eighth time this season, and he nailed a career-long 62-yard try as time expired in the first half, matching Matt Prater's franchise record. Ryland added makes from 29 and 54 yards in the first half. The kicker has now gone 30-for-33 on field-goal attempts, including 3-for-5 from 50-plus yards, while making 25 of 26 PATs over 15 contests this season.
-- **NEW — Elic Ayomanor** — Elic Ayomanor - Three catches in Week 16 loss (2026-12-28T03:05:48Z)
-  - Ayomanor was expected to see a bump in opportunity with Carnell Tate (ankle) sidelined, and although he was efficient with his three catches, Calvin Ridley was by far the bigger beneficiary in the form of a 6-101-0 line on nine targets. Ayomanor is averaging an impressive 13.6 yards per reception for the season, but he's yet to top 70 receiving yards in a 2026 game heading into a Week 17 home matchup against the Steelers.
-- **NEW — Chuba Hubbard** — Chuba Hubbard runs in score in win (2026-12-28T03:05:07.727000Z)
-  - Hubbard continued his impressive streak of play, gashing the Steelers with a long 59-yard run, but also managing other productive runs in the process. He's an auto start next week, even against Seattle.
-  - Source: https://www.fantasypros.com/nfl/news/629542/chuba-hubbard-runs-score-win.php
-- **NEW — Tetairoa McMillan** — Tetairoa McMillan goes for 117 yards in win over Steelers (2026-12-28T03:05:07.718000Z)
-  - McMillan absolutely dominated in this game, leading the Panthers in every major receiving category aside from touchdowns. Jalen Coker was a distant second with five catches for 38 yards, though he did have a score. Either way, McMillan is on a heater right now, with 77 yards and/or a touchdown in each of his last six games. He needs to be in lineups even against Seattle next week.
-  - Source: https://www.fantasypros.com/nfl/news/629543/tetairoa-mcmillan-goes-117-yards-win-over-steelers.php
-- **NEW — Chris Bell** — Chris Bell Trending Up but Still Lacking for Fantasy (2026-12-28T02:58:19Z)
-  - Source: https://www.rotoballer.com/player-news/chris-bell-trending-up-but-still-lacking-for-fantasy/2032748
-- **NEW — Chase McLaughlin** — Chase McLaughlin - Converts four FGs in win (2026-12-28T02:55:46Z)
-  - McLaughlin was able to match his season high with four field-goal makes. He converted attempts from 35 and 44 yards in the second quarter before later adding makes from 39 and 43 yards in the second half. The kicker has now gone 8-for-8 on field-goal tries over the team's last four contests after he went 0-for-2 in Week 12 versus the Panthers.
-- **NEW — Bryce Young** — Bryce Young tosses one touchdown in win over Steelers (2026-12-28T02:55:08.209000Z)
-  - Young didn't have the greatest game against a stingy Steelers defense, but he did enough to get the Panthers the win. He'll get another tough test against the Seahawks next week.
-  - Source: https://www.fantasypros.com/nfl/news/629541/bryce-young-tosses-one-touchdown-win-over-steelers.php
-- **NEW — Cam Ward** — Cam Ward - Inconsistent effort in loss (2026-12-28T02:51:31Z)
-  - It was a surprisingly uphill battle for Ward and the Titans offense for the majority of an afternoon during which No. 1 receiver Carnell Tate (ankle) was inactive. Ward led Tennessee's only touchdown drive in the fourth quarter, a marathon 14-play, 93-yard march during which he recorded seven completions. Ward helped facilitate a 100-yard performance for Calvin Ridley as well, but the absence of Tate from the air attack was palpable on a play-to-play basis. Ward next faces a tough Steelers defense at home next Sunday.
-- **NEW — Fernando Mendoza** — Fernando Mendoza - Highly efficient in Week 16 win (2026-12-28T02:46:28Z)
-  - Mendoza was crisp right from the start, going 10-for-10 through the bulk of the Raiders' first two possessions before throwing his first incompletion with 2:08 remaining in the first quarter. The rookie signal-caller continued to convert on most of his high-percentage attempts, and the tight end duo of Brock Bowers and Ian Thomas (head) accounted for 17 of his 29 completions, while Ashton Jeanty was responsible for another six. Head coach Klint Kubiak called a very conservative game overall against the beatable Titans defense, but Mendoza has been a useful fantasy asset over the last two games while going a combined 46-for-59 for 465 yards with two touchdowns and one interception and adding 86 rushing yards and another score. Mendoza draws another favorable matchup in Week 17 on the road against the Cardinals next Sunday.
-- **NEW — Keaton Mitchell** — Keaton Mitchell - Four carries in win (2026-12-28T02:44:08Z)
-  - Mitchell operated as a distant No. 2 option in the backfield behind starter Omarion Hampton (23-73-0) again in Week 16. Mitchell has registered four of fewer touches in five straight games, and he'll remain an unattractive fantasy option in Week 17 versus the Chiefs.
-- **NEW — Jahan Dotson** — Jahan Dotson a Lone Bright Spot in Loss (2026-12-28T02:38:01Z)
-  - Source: https://www.rotoballer.com/player-news/jahan-dotson-a-lone-bright-spot-in-loss/2032746
-- **Tony Pollard** — Tony Pollard - Grinds way to 95 scrimmage yards (2026-12-28T02:35:22Z)
-  - Pollard once again had a monopoly on the Titans' running back touches, but he encountered surprisingly tough sledding against a Raiders defense that had been highly vulnerable against the run. The veteran back did record his eighth rushing touchdown of the season on a one-yard run with just under five minutes remaining, and he also finished second in receptions and receiving yards for the Titans on the afternoon. Pollard is now sitting on a career-high 1,174 rushing yards and has a 40-230-2 receiving line as well heading into a Week 17 home matchup against the Steelers next Sunday.
-- **Jerry Jeudy** — Jerry Jeudy - One catch against Baltimore (2026-12-28T02:33:34Z)
-  - The veteran wideout has been held to 15 yards or less in four straight games, and with Denzel Boston and KC Concepcion both healthy alongside Harold Fannin, Jeudy is merely fighting for leftovers. Through 15 games this season, Jeudy has 33 catches for 405 yards and two touchdowns on 48 targets.
-- **Brock Bowers** — Brock Bowers - Continues producing in win (2026-12-28T02:30:29Z)
-  - Bowers led the Raiders across the board in receptions, receiving yards and targets on an afternoon when Michael Mayer (knee) was inactive and Ian Thomas (head) exited early. Bowers also saw a touchdown reception wiped out by penalty, but he now has back-to-back nine-catch efforts on 19 targets, during which he's netted 209 receiving yards. The star tight end needs just 60 receiving yards to lock in his second career 1,000-yard season, a goal he'll look to accomplish in a Week 17 road matchup against the Cardinals next Sunday.
-- **Cade Otton** — Cade Otton - Two snags in victory (2026-12-28T02:25:58Z)
-  - Otton was limited to two catches for the second straight week. The tight end compiled 18 catches on 21 targets for 183 yards and a touchdown over a three-game stretch between Weeks 12 and 14, but outside of those contests, he has reeled in 28 of 45 targets for 277 yards. Otton will attempt to be more involved in Week 17 versus the Rams.
-- **Ashton Jeanty** — Ashton Jeanty - Eclipses century mark in win (2026-12-28T02:24:57Z)
-  - After a season full of inefficiency on the ground, Jeanty suddenly sprang to life Sunday, repeatedly ripping off chunk gains against the Titans defense on his way to his second-highest rushing yardage total of the campaign. Jeanty also remained as involved as usual through the air, eclipsing 50 receiving yards for the fourth time in the last five games while capitalizing on the early exit of Mike Washington (concussion). Jeanty added his second rushing touchdown of the season on a seven-yard run in the second quarter, and he'll head into a favorable Week 17 road matchup against the Cardinals with plenty of momentum.
-- **NEW — Kaytron Allen** — Kaytron Allen the Primary Backup in Teammate's Return (2026-12-28T02:24:17Z)
-  - Source: https://www.rotoballer.com/player-news/kaytron-allen-the-primary-backup-in-teammates-return/2032744
-- **Dylan Sampson** — Dylan Sampson - Retains role in Judkins' return (2026-12-28T02:18:26Z)
-  - Sampson still retained a solid role despite the return of Quinshon Judkins, logging just one fewer carry than the latter and garnering four additional targets. Sampson now has at least Sunday's rush-attempt tally in three straight games, and he notably was by far the preferred No. 2 option Sunday ahead of Raheim Sanders, who had just two total touches. Sampson should continue in a similar role in a Week 17 home matchup against the Colts next Sunday.
-- **Greg Dulcich** — Greg Dulcich - Secures one catch in loss (2026-12-28T02:11:47Z)
-  - Dulcich failed to reel in multiple passes for the first time since Week 10, and his five targets were tied for second on the team behind only wide receiver Caleb Douglas (13). The tight end has scored just one touchdown this season, and he doesn't reel in enough passes to make him an attractive fantasy option.
-- **Mark Andrews** — Mark Andrews - Five catches against Cleveland (2026-12-28T02:08:31Z)
-  - The veteran tight end's five grabs were his most in a game since Week 10 against the Chargers, when he caught eight of eight targets for 82 yards in Jacoby Brissett's first game with the Ravens. Andrews hasn't secured a touchdown catch since Week 4 against the Titans and has devolved into a lower-end TE2 for fantasy purposes headed into Thursday night's game against the Bengals.
-- **NEW — Juwan Johnson** — Juwan Johnson Quiet Outside of Long Touchdown (2026-12-28T02:07:14Z)
-  - Source: https://www.rotoballer.com/player-news/juwan-johnson-quiet-outside-of-long-touchdown/2032737
-- **Michael Penix Jr.** — Michael Penix - Not expected to start again when eligible (2026-12-28T02:03:37Z)
-  - Penix is eligible to return from injured reserve ahead of the team's regular-season finale in Week 18 versus the Panthers, but he won't be the team's starter even if he can return. Head coach Kevin Stefanski announced following Sunday's 26-9 loss to the Buccaneers that Daniel Jones will start the team's last two contests of the 2026 campaign. Penix seems likely to finish his third season in Atlanta having completed 61 percent of his passes for 1,905 yards and 10 touchdowns while throwing 10 interceptions. The quarterback added 111 rushing yards and a score over 30 rush attempts in 10 games this year.
-- **Emmett Johnson** — Emmett Johnson - Totals 33 yards in Week 16 win (2026-12-28T02:00:47Z)
-  - The rookie running back was out-carried 20 to four by Kenneth Walker, who also out-targeted Johnson four to two in the contest. Since Walker returned from his groin injury in Week 13 against the Rams, Walker has out-carried Johnson 84 to 11, sending the latter back to a change-of-pace backup role.
-- **Jalen Nailor** — Jalen Nailor - Reels in one pass during win (2026-12-28T01:58:27Z)
-  - Nailor was held to one or zero catches for the sixth straight game. The wide receiver has yet to exceed 40 receiving yards in a contest this season, and he hasn't scored a touchdown since Week 8. Nailor will continue to be an unattractive fantasy option in Week 17 versus the Cardinals.
-- **Tre Tucker** — Tre Tucker - One catch in victory (2026-12-28T01:49:12Z)
-  - Tucker was limited to one catch for the third time in the team's last six contests, and he has registered exactly two targets in three of the last four. Quarterback Fernando Mendoza targeted the wide receiver group as a whole four total times Sunday, and he targeted the team's tight ends on 19 occasions. Tucker will remain a hard fantasy option to trust in Week 17 versus the Cardinals.
+- **NEW — Anthony Richardson Sr.** — Anthony Richardson Sr. to remain starting quarterback (2026-12-28T20:30:31.554000Z)
+  - Richardson Sr. will look to take advantage of an opportunity to secure a spot on the Colts roster for the 2027 season while also putting a dismal Week 16 performance in the rearview mirror that saw the athletic quarterback account for five turnovers against the Bengals.
+  - Source: https://www.fantasypros.com/nfl/news/629747/anthony-richardson-sr-to-remain-starting-quarterback.php
+- **NEW — Tyler Shough** — Tyler Shough (shoulder) will not play in Week 17 (2026-12-28T20:20:31.385000Z)
+  - Shough will remain sidelined for a fifth consecutive game for head coach Kellen Moore as he continues to work through the shoulder injury, with Spencer Rattler to once again start behind center Sunday against the Falcons.
+  - Source: https://www.fantasypros.com/nfl/news/629746/tyler-shough-shoulder-will-not-play-week-17.php
+- **NEW — Tyler Shough** — Tyler Shough - Won't return in Week 17 (2026-12-28T20:02:36Z)
+  - Shough thus will miss a fifth straight contest due to an AC joint sprain in his right throwing shoulder. He has just one more chance to play this season in Week 18 against the Buccaneers, but for a long as Shough is sidelined, Spencer Rattler will direct the Saints offense.
+- **NEW — Shedeur Sanders** — Shedeur Sanders to remain Browns starter in Week 17 (2026-12-28T19:45:31.311000Z)
+  - Sanders took a career-high seven sacks in Sunday's loss against the Ravens, struggling for the second straight week. He'll be looking to bounce back against the Colts next week as Cleveland remains in the hunt for a Wild Card playoff spot. 
+  - Source: https://www.fantasypros.com/nfl/news/629736/shedeur-sanders-to-remain-browns-starter-week-17.php
+- **NEW — Jack Bech** — Jack Bech - No targets in return (2026-12-28T18:59:30Z)
+  - Bech was able to return from a one-game absence and finished third among Raiders wideouts with 26 offensive snaps, behind Jalen Nailor (44) and Tre Tucker (42). However, quarterback Fernando Mendoza rarely looked to wide receivers Sunday, distributing just four targets among that position group while peppering tight ends with 18 targets. Bech hasn't done much this season outside of posting an 8-88-1 receiving line against Denver in Week 11, so his fantasy outlook is bleak for Week 17 despite the fact that he'll be going up against a poor Cardinals defense.
+- **NEW — Raheim Sanders** — Raheim Sanders - Limited role in Week 16 overtime loss (2026-12-28T18:48:41Z)
+  - The return of Quinshon Judkins from a two-game absence resulted in a reduced role for Sanders in Sunday's overtime loss. Dylan Sampson ended up leading Cleveland's backfield with 46 offensive snaps while Judkins (13 snaps) and Sanders (eight) operated in complementary roles. Sanders' reduced role is not likely to change for Week 17 against the Colts on Jan. 3.
+- **NEW — Tommy Tremble** — Tommy Tremble - Crashes back to earth in Week 16 victory (2026-12-28T18:42:13Z)
+  - Tremble had become a popular fantasy play in recent weeks by compiling a 15-177-3 receiving line on 19 targets over his past three contests. However, he couldn't keep that momentum going against Pittsburgh despite registering a hearty 85 percent offensive snap share. Darren Waller (knee) remained out for the victory, so Tremble's downturn wasn't due to increased competition at tight end. Tremble will look to bounce back this Sunday, but he'll be facing a stout Seattle defense.
+- **NEW — Chase Brown** — Chase Brown (ankle) to be evaluated next few days (2026-12-28T18:40:30.775000Z)
+  - Brown was ruled out right before Saturday's game against the Colts. He'll need to be monitored in practice throughout the week. 
+  - Source: https://www.fantasypros.com/nfl/news/629721/chase-brown-ankle-to-be-evaluated-next-few-days.php
+- **NEW — Dalton Kincaid** — Dalton Kincaid - Managing hip issue (2026-12-28T18:40:23Z)
+  - Kincaid, who caught seven of his eight targets for 51 yards and a touchdown in this past Friday's 24-20 win over the Broncos, emerged from that contest with a hip issue, but Brady's comment indicates that it's not a major concern for the tight end. That said, Kincaid's status will be worth monitoring in the coming days ahead of Sunday's game against the Dolphins, a contest that with a win or tie, 13-2 Buffalo would clinch the AFC's No. 1 playoff seed.
+- **NEW — Zach Charbonnet** — Zach Charbonnet (concussion) hopeful to return in Week 17 (2026-12-28T18:35:31.050000Z)
+  - Charbonnet remains in concussion protocol. He will need to be monitored in practice throughout the week. 
+  - Source: https://www.fantasypros.com/nfl/news/629715/zach-charbonnet-concussion-hopeful-to-return-week-17.php
+- **NEW — DJ Moore** — DJ Moore (knee) receives good news on injury (2026-12-28T18:35:31.017000Z)
+  - Moore avoided the worst case scenario. He will be evaluated on a day-to-day basis. 
+  - Source: https://www.fantasypros.com/nfl/news/629717/dj-moore-knee-receives-good-news-on-injury.php
+- **NEW — Dalton Kincaid** — Dalton Kincaid (hip) receives good news on injury (2026-12-28T18:35:31Z)
+  - Kincaid was further evaluated for his hip injury. He'll be day-to-day heading into Week 17. 
+  - Source: https://www.fantasypros.com/nfl/news/629718/dalton-kincaid-hip-receives-good-news-on-injury.php
+- **NEW — DJ Moore** — DJ Moore - Gets positive news on knee issue (2026-12-28T18:29:23Z)
+  - Moore hurt his knee during Friday's Christmas Day win over Denver but was able to finish out the game following a brief exit. He said afterward that he was still dealing with some pain, but Monday's update suggests he may have avoided a significant injury. With that said, how Moore fares in practice this week will provide a clearer picture of his potential availability for Sunday's game against Miami.
+- **NEW — Drake London** — Drake London - Day-to-day, per coach (2026-12-28T18:26:34Z)
+  - London logged limited practice listings last week before being ruled out for Week 16 action by the Falcons on Friday. With regard to the day-to-day wideout's status for this weekend's game, Stefanski indicated that he'd provide a "better update" Wednesday. The same applies to starting running back Bijan Robinson (knee), who was also inactive for this past Sunday's loss to the Buccaneers.
+- **NEW — Bijan Robinson** — Bijan Robinson - Deemed day-to-day by head coach (2026-12-28T18:21:49Z)
+  - Robinson missed his first game of the season Sunday against Tampa Bay due to a knee injury. Stefanski also proclaimed the star running back to be "day-to-day" at the beginning of last week, so Robinson's participation level during practice this week should provide a clearer read on his chances of returning Sunday against New Orleans. Brian Robinson stepped in as the starting RB versus the Buccaneers and would likely take on that role again Week 17 if Bijan can't suit up.
+- **NEW — Pat Freiermuth** — Pat Freiermuth (knee/hamstring) hopeful to return in Week 17 (2026-12-28T18:20:31.017000Z)
+  - Freiermuth said he injured is hamstring against the Ravens and aggravated a knee injury he's been dealing with. He'll need to be monitored in practice throughout the week. 
+  - Source: https://www.fantasypros.com/nfl/news/629709/pat-freiermuth-kneehamstring-hopeful-to-return-week-17.php
+- **NEW — Bijan Robinson** — Bijan Robinson (knee) considered day-to-day  (2026-12-28T18:20:30.991000Z)
+  - Robinson did not play in Sunday's game against the Buccaneers. Stefanski added that there should be a better update on his status on Wednesday. 
+  - Source: https://www.fantasypros.com/nfl/news/629711/bijan-robinson-knee-considered-day-to-day.php
+- **NEW — Drake London** — Drake London (concussion) considered day-to-day  (2026-12-28T18:20:30.978000Z)
+  - London did not play in Sunday's game against the Buccaneers. Stefanski added that there should be a better update on his status on Wednesday as he remains in concussion protocol. 
+  - Source: https://www.fantasypros.com/nfl/news/629712/drake-london-concussion-considered-day-to-day.php
+- **NEW — Chase Brown** — Chase Brown - Considered day-to-day (2026-12-28T18:14:36Z)
+  - After being limited this past Tuesday and Wednesday, Brown was deemed a full practice participant Thursday and was listed as questionable for Saturday's 41-23 win over the Colts, a game that the running back ended up being inactive for. Taylor's comments Monday offer no assurance that Brown will be available versus Baltimore, and if he remains sidelined in Week 17, Samaje Perine would once again be in line to see an expanded role in the Bengals' backfield.
+- **NEW — Zach Charbonnet** — Zach Charbonnet - Has chance to play Sunday (2026-12-28T18:12:34Z)
+  - Charbonnet suffered a concussion Week 15 against Philadelphia and didn't suit up this past Friday versus the Rams. The veteran running back may still be in concussion protocol, so he'd need to be cleared before returning to game action. While Macdonald said he's optimistic about Charbonnet being able to suit up this Sunday, he also clarified that the running back will need to practice before having a chance to play. Emanuel Wilson took over as Seattle's lead back in Week 16 against Los Angeles and put up 119 total yards on 26 touches, and he'd be slated to work as the team's No. 1 RB again versus Carolina if Charbonnet can't return.
+- **NEW — Drake Maye** — Drake Maye (fibula) will not return in Week 17 (2026-12-28T18:05:47.292000Z)
+  - Maye has been out of the lineup since the Patriots game against the Lions in Week 10, where he broke his leg during a sack by Aiden Hutchinson. The Patriots will once again be led by Tommy DeVito.
+  - Source: https://www.fantasypros.com/nfl/news/629706/drake-maye-fibula-will-not-return-week-17.php
+- **NEW — TreVeyon Henderson** — TreVeyon Henderson (illness) could return to practice this week (2026-12-28T18:05:47.276000Z)
+  - Henderson has been out for months due to mental health issues, but seems like he is close to returning. If the Patriots can get him back and he lives up to his potential, they have a useful weapon on their hands. However, there's no way to know if he will live up to that, and if anything he will likely have to shake off some rust after being off the field for so long.
+  - Source: https://www.fantasypros.com/nfl/news/629707/treveyon-henderson-illness-could-return-to-practice-this-week.php
+- **NEW — Adonai Mitchell** — Adonai Mitchell - Lays goose egg despite heavy workload (2026-12-28T18:01:38Z)
+  - Mitchell actually caught one deep ball, but it was negated due to his own offensive pass interference penalty. The third-year wideout otherwise was held in check despite logging a 63 percent offensive snap share, second-highest among New York wideouts behind Garrett Wilson (76 percent). Mitchell has regularly logged snap shares over 50 percent, but he has just three catches for 50 yards (albeit with one touchdown) over his past three games. That makes him a very risky fantasy play for Sunday's upcoming matchup against a tough Vikings defense.
+- **NEW — Malik Willis** — Malik Willis (groin) could be shut down for remainder of 2026 (2026-12-28T17:55:47.100000Z)
+  - It's a tough blow for Willis in a year full of struggle. The QB has had decent play at times, but the supporting cast hasn't always been there for him. His future is also uncertain with Miami poised to have the top pick of the 2027 NFL Draft. A lot is hinging on the next few months.
+  - Source: https://www.fantasypros.com/nfl/news/629704/malik-willis-groin-could-be-shut-down-remainder-2026.php
+- **NEW — Malik Willis** — Malik Willis - Could be shut down for season (2026-12-28T17:50:17Z)
+  - At 1-14, the Dolphins have little reason to play Willis at less than 100 percent, so we may have seen the last of the QB ahead of the team's last two games. If that ends up being the case, Kyle McCord would presumably start in his place, backed up by Brady Cook. Either way, per Hafley, Willis will have surgery when the season is over to address an issue that is "all encompassing" between the core and the groin.
+- **NEW — Davante Adams** — Davante Adams (hamstring) unlikely to play in Week 17 (2026-12-28T17:45:46.954000Z)
+  - Adams has missed an extended period with a bad hamstring injury, and doesn't seem to be returning any time soon. The Rams are on the brink of being eliminated from playoff contention, so any help in whatever form Adams can give would be welcome. However, it doesn't appear to be coming this week.
+  - Source: https://www.fantasypros.com/nfl/news/629703/davante-adams-hamstring-unlikely-to-play-week-17.php
+- **NEW — Eli Raridon** — Eli Raridon - No catches in Week 16 defeat (2026-12-28T17:44:13Z)
+  - The entire New England passing game was a mess Sunday, and quarterback Tommy DeVito registered just 49 yards while completing nine of 13 passes. Aside from running back Rhamondre Stevenson, no Patriots pass catcher logged more than two catches or 17 yards, so Raridon's goose egg has some context following his 3-75-1 line on seven targets one week prior. Still, he's clearly behind Hunter Henry in the tight-end pecking order, so Raridon is a very shaky fantasy play for Sunday's tilt against Denver, especially given that Drake Maye (fibula) isn't slated to return for that game.
+- **NEW — Reggie Virgil** — Reggie Virgil - Can't continue momentum in Week 16 (2026-12-28T17:35:25Z)
+  - Virgil tied for second on Arizona in targets, but he and quarterback Carson Beck couldn't get on the same page. Beck completed just 15 of 32 passes overall, so Virgil wasn't the team's only pass catcher who struggled to produce, and he still had a huge role with an 89 percent offensive snap share. The wideout had posted a 7-193-3 receiving line over the previous two games while working primarily with Kedon Slovis (abdomen), so it may benefit Virgil if Slovis is able to return -- and is given the start -- this Sunday against Las Vegas.
+- **NEW — Davante Adams** — Davante Adams - Iffy for Sunday (2026-12-28T17:35:16Z)
+  - Barshop previously relayed via McVay that last week Adams "still felt that grabbing" in his left hamstring. The wideout hasn't played since Week 6, and based on McVay's initial comments about Adams' status ahead of the team's Week 17 practice prep, there's a solid chance that his absence will continue. Per NFL.com, the 8-7 Rams have a four percent chance of qualifying for the postseason.
+- **NEW — Brandon Aubrey** — Brandon Aubrey perfect in Week 16 (2026-12-28T17:25:47.183000Z)
+  - Aubrey has offered modest results of late, finishing with six points or less in each of his last three contests. The kicker remains a mostly stable option despite playing behind an inconsistent Dallas offense, with a Week 17 contest against the New York Giants up next.
+  - Source: https://www.fantasypros.com/nfl/news/629701/brandon-aubrey-perfect-week-16.php
+- **NEW — Jalen McMillan** — Jalen McMillan - Opportunities drop off in Week 16 win (2026-12-28T17:13:09Z)
+  - McMillan had increased his offensive snap share two straight weeks coming into Sunday, but he got just nine offensive snaps against Atlanta. That may have been due to Chris Godwin getting back closer to his usual workload after not playing in Week 14 and registering just 11 offensive snaps Week 15. Whatever the case may be, McMillan's low usage Sunday doesn't bode well for his chances of producing for fantasy managers next Sunday versus a tough Rams defense.
+- **NEW — TreVeyon Henderson** — TreVeyon Henderson - May practice this week (2026-12-28T17:01:21Z)
+  - Henderson, who has missed eight straight games, didn't practice last week, but may do so in the coming days. However, Vrabel's comment Monday implies that it's not a lock that Henderson will practice ahead of Week 17 action, with added context in that regard slated to arrive no later than Wednesday's injury report. In the running back's ongoing absence, Corey Kiner and Lan Larison have worked as complementary backfield options for the Patriots behind Rhamondre Stevenson.
+- **NEW — Drake Maye** — Drake Maye - Won't practice this week after all (2026-12-28T17:00:29Z)
+  - Multiple reports surfaced over the weekend indicating that Maye was trending toward practicing this week, but Vrabel shot down that possibility Monday. Vrabel did leave the door open for the young quarterback to play again before the end of the regular season, saying of Maye, "There's always a chance. He's not on IR, but I don't know what that chance is. There's always a chance," per Kyed. Tommy DeVito is thus slated to start behind center again this Sunday versus Denver, while Maye's chance of returning to practice next week -- and of playing in the Patriots' season finale against Miami -- remain truly up in the air.
+- **NEW — Pat Freiermuth** — Pat Freiermuth - Aggravated injuries in Week 15 (2026-12-28T16:52:20Z)
+  - It's not exactly clear when Freiermuth first suffered the injuries, as he hadn't missed any game action prior to this Sunday against Carolina. The veteran tight end called the injuries "lingering stuff that's been going on" and said his absence against the Panthers was a matter of "trying to find ways to make it feel better for the home stretch." It remains to be seen if Freiermuth will be back in action this coming Sunday in Tennessee; if he's not able to suit up, Darnell Washington will likely play a prominent role in the team's passing game again, while Robert Tonyan would be expected to get increased offensive snaps for a second straight week.
+- **NEW — Geno Smith** — Geno Smith (knee) will start in Week 17 if healthy (2026-12-28T16:50:46.814000Z)
+  - Smith suffered an MCL injury in Sunday's game against the Patriots and was set to undergo imaging on Monday. If he can't go, Cade Klubnik will be in line to start. 
+  - Source: https://www.fantasypros.com/nfl/news/629692/geno-smith-knee-will-start-week-17-if-healthy.php
+- **NEW — Kenny Gainwell** — Kenny Gainwell (shoulder) not expected to return this season (2026-12-28T16:50:46.805000Z)
+  - Gainwell will likely remain on injured reserve to end the season. He'll be under contract one more year with Tampa Bay unless he is released. 
+  - Source: https://www.fantasypros.com/nfl/news/629693/kenny-gainwell-shoulder-not-expected-to-return-this-season.php
+- **NEW — Bucky Irving** — Bucky Irving - Not entirely ruled out from returning (2026-12-28T16:38:49Z)
+  - This is at least a more optimistic update than the prior expectation that Irving would not play again this season. Still, Tampa Bay has been clear that the team is foremost prioritizing Irving's well-being, and given that the Buccaneers have been eliminated from playoff contention, fantasy managers shouldn't expect to have Irving available again this year. Sean Tucker should continue to lead the Bucs' backfield whenever Irving is sidelined, with Josh Williams and Craig Reynolds available in reserve.
+- **NEW — Kenny Gainwell** — Kenny Gainwell - Not expected back this season (2026-12-28T16:31:17Z)
+  - Gainwell has been on injured reserve since early December due to a shoulder injury he suffered Week 12 versus Carolina. Bowles' update indicates the Buccaneers will likely finish the season without the veteran running back. Bucky Irving (personal) is also not expected to play again this season, which leaves Sean Tucker, Josh Williams and Craig Reynolds as Tampa Bay's available ball carriers.
+- **NEW — Zachariah Branch** — Zachariah Branch - Records season-best catch total Week 16 (2026-12-28T16:26:56Z)
+  - Branch finished second on the Falcons in both receptions and receiving yards while logging the third-most targets on the team. With Drake London (concussion) sidelined, Branch worked as Atlanta's No. 2 wideout with 37 offensive snaps, behind only Jahan Dotson (48 snaps). Branch has had a mostly quiet campaign, but he's building some momentum down the stretch with a 7-120-1 receiving line on nine targets over the past two weeks. Should London remained sidelined next Sunday versus New Orleans, Branch would figure to again log an elevated role in the Falcons' receiving corps.
+- **NEW — Ryan Flournoy** — Ryan Flournoy sees two targets in Week 16 (2026-12-28T16:15:46.446000Z)
+  - Flournoy has made minimal impact in the Dallas offense of late, finishing with less than 35 receiving yards in each of his last five contests. The wideout remains difficult to trust as one of the more streaky pass-catchers in the Dallas offense to this point, with a Week 17 contest against the New York Giants up next.
+  - Source: https://www.fantasypros.com/nfl/news/629689/ryan-flournoy-sees-two-targets-week-16.php
+- **NEW — Javonte Williams** — Javonte Williams held in check in Week 16 loss to Jaguars (2026-12-28T16:05:46.535000Z)
+  - Williams struggled to find ample running room out of the backfield, finishing with under 45 rushing yards in two of his last three games. The running back remains a risky backfield option despite leading the Dallas running back room on a weekly basis entering a Week 17 matchup against the New York Giants.
+  - Source: https://www.fantasypros.com/nfl/news/629687/javonte-williams-held-check-week-16-loss-to-jaguars.php
+- **NEW — Dak Prescott** — Dak Prescott tosses three touchdowns in Week 16 loss to Jaguars (2026-12-28T16:05:46.521000Z)
+  - Prescott continues a solid stretch behind center of late, throwing two or more touchdowns in five of his last seven games. The quarterback continues to attempt to carry an underwhelming Dallas defense on a weekly basis, with a Week 17 matchup against the New York Giants up next.
+  - Source: https://www.fantasypros.com/nfl/news/629688/dak-prescott-tosses-three-touchdowns-week-16-loss-to-jaguars.php
+- **NEW — Geno Smith** — Geno Smith - Will start if healthy (2026-12-28T15:56:11Z)
+  - Glenn didn't offer an update Monday on the knee injury Smith suffered Sunday against New England, but the head coach said after the victory that the quarterback is likely dealing with an MCL injury. That puts Smith's availability for the Jets' remaining two games in considerable question, so Glenn's commitment to the veteran signal-caller remaining the team's starter may be a moot point. Further testing should soon reveal Smith's diagnosis and his likelihood of suiting up again this season. Should he not be able to return, Cade Klubnik -- who performed well in place of Smith against the Patriots -- would presumably take over starting QB duties.
+- **NEW — CeeDee Lamb** — CeeDee Lamb hauls in four passes in Week 16 loss to Jaguars (2026-12-28T15:55:46.505000Z)
+  - Lamb was impactful prior to exiting with a concussion in the fourth quarter, recording over 70 receiving yards in six of his last seven games. The wideout remains a dynamic WR1 option in all formats that will need to clear concussion protocols to take the field in Week 17 against the New York Giants.
+  - Source: https://www.fantasypros.com/nfl/news/629685/ceedee-lamb-hauls-four-passes-week-16-loss-to-jaguars.php
+- **NEW — George Pickens** — George Pickens hauls in two touchdowns in Week 16 loss to Jaguars (2026-12-28T15:50:46.076000Z)
+  - Pickens has been impactful of late, registering 90 or more receiving yards in four of his last six games. The wideout remains one of the few explosive options as part of a high-octane Dallas passing attack entering a Week 17 matchup against the New York Giants.
+  - Source: https://www.fantasypros.com/nfl/news/629684/george-pickens-hauls-two-touchdowns-week-16-loss-to-jaguars.php
+- **NEW — Will Howard** — Will Howard Returns to Backup Role in Week 17 (2026-12-28T15:50:16Z)
+  - Source: https://www.rotoballer.com/player-news/will-howard-to-serve-as-backup-sunday/2033206
+- **NEW — Trevor Lawrence** — Trevor Lawrence tosses two touchdowns in Week 16 win over Cowboys (2026-12-28T15:45:46.520000Z)
+  - Lawrence has struggled with consistency behind center of late, finishing with under 180 passing yards, two or less passing touchdowns, and one or more interceptions in each of his last three games. The signal-caller will look to offer more impactful results in Week 17 against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629683/trevor-lawrence-tosses-two-touchdowns-week-16-win-over-cowboys.php
+- **NEW — J.K. Dobbins** — J.K. Dobbins leads backfield in Week 16 win over Cowboys (2026-12-28T15:35:46.356000Z)
+  - Dobbins has made modest impact out of the backfield since arriving in Jacksonville, rushing for over 45 yards in each of the last three games. The running back remains a risky option in a backfield shared with presumptive RB1 Bhayshul Tuten, with a Week 17 contest against the Washington Commanders up next.
+  - Source: https://www.fantasypros.com/nfl/news/629679/jk-dobbins-leads-backfield-week-16-win-over-cowboys.php
+- **NEW — Jakobi Meyers** — Jakobi Meyers finds end zone in Week 16 win over Cowboys (2026-12-28T15:35:46.344000Z)
+  - Meyers has made the most of steady involvement on offense of late, recording four or more receptions and over 40 receiving yards in five of his last six contests. The wideout remains one of the more stable pass-catching options for head coach Liam Cohen entering a Week 17 matchup against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629680/jakobi-meyers-finds-end-zone-week-16-win-over-cowboys.php
+- **NEW — Parker Washington** — Parker Washington held in check in Week 16 win (2026-12-28T15:35:46.328000Z)
+  - Washington has been bottled up on offense of late, finishing with under 35 receiving yards in each of his last two games. The wideout remains one of the more dynamic pass-catching options for quarterback Trevor Lawrence entering a Week 17 matchup against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629681/parker-washington-held-check-week-16-win.php
+- **NEW — Bhayshul Tuten** — Bhayshul Tuten finds end zone in Week 16 win over Cowboys (2026-12-28T15:35:46.318000Z)
+  - Tuten has been impactful out of the backfield since returning from injury, rushing for over 50 yards and one touchdown in each of his last three games. The running back remains a steady option alongside the recently signed J.K. Dobbins out of the Jacksonville backfield entering a Week 17 matchup against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629682/bhayshul-tuten-finds-end-zone-week-16-win-over-cowboys.php
+- **NEW — Mike Washington Jr.** — Mike Washington Jr. in Concussion Protocol Ahead of Week 17 (2026-12-28T15:35:16Z)
+  - Source: https://www.rotoballer.com/player-news/mike-washington-jr-in-concussion-protocol/2033189
+- **NEW — Justice Hill** — Justice Hill Worth a Waiver Claim in PPR Leagues (2026-12-28T15:24:21Z)
+  - Source: https://www.rotoballer.com/player-news/justice-hill-worth-a-waiver-claim-in-ppr-leagues/2033198
+- **NEW — Brian Thomas Jr.** — Brian Thomas Jr. catches pass in Week 16 (2026-12-28T15:20:46.470000Z)
+  - Thomas Jr. has underwhelmed in the Jacksonville offense, finishing with under 30 receiving yards in each of his last 13 contests. The wideout can remain off rosters in all formats ahead of a Week 17 contest against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629676/brian-thomas-jr-catches-pass-week-16.php
+- **NEW — Chris Rodriguez Jr.** — Chris Rodriguez Jr. logs one carry in Week 16 (2026-12-28T15:20:46.453000Z)
+  - Rodriguez Jr. has made minimal impact on offense of late, totaling less than 45 offensive yards in each of his last seven contests. The running back can remain off rosters in all formats entering a Week 17 contest against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629677/chris-rodriguez-jr-logs-one-carry-week-16.php
+- **NEW — Brenton Strange** — Brenton Strange catches three passes in Week 16 win (2026-12-28T15:20:46.441000Z)
+  - Strange has made minimal impact in the Jacksonville offense of late, recording under 50 offensive yards in six of his last seven games. The tight end remains difficult to trust in all formats ahead of a Week 17 contest against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629678/brenton-strange-catches-three-passes-week-16-win.php
+- **NEW — Travis Hunter** — Travis Hunter - Expected to return before postseason (2026-12-28T15:15:06Z)
+  - Hunter missed his first game of the season Sunday against Dallas due to a thumb injury. Cohen stated Friday that he was "not concerned" about the issue, and Hunter managed a limited practice session that day, so it's not surprising that the two-way player is likely to return to the field soon. Jacksonville has two more regular-season contests remaining -- Week 17 versus Washington and Week 18 at Indianapolis.
+- **NEW — Tyler Shough** — Tyler Shough to Miss Fifth Straight Game (2026-12-28T15:14:24Z)
+  - Source: https://www.rotoballer.com/player-news/tyler-shough-ruled-out-for-week-17/2033173
+- **NEW — Cam Little** — Cam Little racks up 12 points in Week 16 (2026-12-28T15:05:46.434000Z)
+  - Little continues an impactful stretch of late, recording nine or more points in seven of his last eight contests. The kicker continues to benefit from playing behind a dynamic Jacksonville offense entering a Week 17 contest against the Washington Commanders.
+  - Source: https://www.fantasypros.com/nfl/news/629672/cam-little-racks-up-12-points-week-16.php
+- **NEW — Shedeur Sanders** — Browns Not Considering Benching Shedeur Sanders (2026-12-28T14:53:15Z)
+  - Source: https://www.rotoballer.com/player-news/todd-monken-says-hes-not-considering-a-qb-change-from-shedeur-sanders-to-dillon-gabriel/2033149
+- **NEW — Patrick Mahomes** — Patrick Mahomes II tosses two touchdowns in Week 16 win over 49ers (2026-12-28T14:45:46.671000Z)
+  - Mahomes II has offered mixed results behind center of late, failing to throw for at least one touchdown in three of his last five games. The athletic signal-caller will look to provide more impactful results in a favorable Week 17 matchup against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629668/patrick-mahomes-ii-tosses-two-touchdowns-week-16-win-over-49ers.php
+- **NEW — Kenneth Walker III** — Kenneth Walker III reaches end zone in Week 16 win over 49ers (2026-12-28T14:40:46.162000Z)
+  - Walker III continues a productive stretch out of the backfield, finishing with 75 or more offensive yards in each of his last six games. The running remains an impactful RB1 option in all formats ahead of a Week 17 matchup against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629667/kenneth-walker-iii-reaches-end-zone-week-16-win-over-49ers.php
+- **NEW — Anthony Richardson Sr.** — Anthony Richardson Sr. Remains Colts' Starter for Final Two Games (2026-12-28T14:36:17Z)
+  - Source: https://www.rotoballer.com/player-news/anthony-richardson-remains-colts-starter-for-final-two-games/2033140
+- **NEW — Rashee Rice** — Rashee Rice finds end zone in Week 16 win over 49ers (2026-12-28T14:35:46.075000Z)
+  - Rice has offered mixed results on offense of late, finishing with over 50 receiving yards in three of his last six games. The wideout remains one of many inconsistent pass-catching options to this point ahead of a Week 17 matchup against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629664/rashee-rice-finds-end-zone-week-16-win-over-49ers.php
+- **NEW — Travis Kelce** — Travis Kelce leads pass-catchers in Week 16 win over 49ers (2026-12-28T14:35:46.063000Z)
+  - Kelce continues a steady stretch of late, recording 60 or more receiving yards in seven of his last nine games. The tight end remains one of the more stable pass-catching options for quarterback Patrick Mahomes entering a Week 17 matchup against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629665/travis-kelce-leads-pass-catchers-week-16-win-over-49ers.php
+- **NEW — Emmett Johnson** — Emmett Johnson sees six touches in Week 16 (2026-12-28T14:30:45.999000Z)
+  - Johnson has made minimal impact out of the backfield of late, finishing with under 40 offensive yards in each of his last four games. The running back remains more of a handcuff to RB1 Kenneth Walker III in all formats ahead of a Week 17 contest against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629661/emmett-johnson-sees-six-touches-week-16.php
+- **NEW — Josh Downs** — Josh Downs hauls in two passes in Week 16 (2026-12-28T14:30:45.987000Z)
+  - Downs has underwhelmed in the Kansas City offense of late, finishing with under 45 receiving yards in four of his last five contests. The wideout remains difficult to trust despite flashing explosive potential entering a Week 17 matchup against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629663/josh-downs-hauls-two-passes-week-16.php
+- **NEW — Cyrus Allen** — Cyrus Allen sees two touches in Week 16 (2026-12-28T14:20:46.207000Z)
+  - Allen has made minimal impact in the Kansas City offense to this point, finishing with less than 40 receiving yards in 13 of 15 contests. The wideout can be left off rosters in all formats ahead of a Week 17 contest against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629658/cyrus-allen-sees-two-touches-week-16.php
+- **NEW — Xavier Worthy** — Xavier Worthy disappears in Week 16 win (2026-12-28T14:20:46.190000Z)
+  - Worthy has made minimal impact on offense of late, finishing with under 40 receiving yards in seven of his last nine contests. The wideout remains best left off rosters in all formats entering a Week 17 contest against the Los Angeles Chargers.
+  - Source: https://www.fantasypros.com/nfl/news/629659/xavier-worthy-disappears-week-16-win.php
+- **NEW — Dalton Kincaid** — Dalton Kincaid Receives Good News on Hip Injury (2026-12-28T14:11:15Z)
+  - Source: https://www.rotoballer.com/player-news/dalton-kincaid-receives-good-news-on-hip-injury/2033118
+- **NEW — DJ Moore** — DJ Moore Gets Good News on Knee Injury (2026-12-28T14:06:15Z)
+  - Source: https://www.rotoballer.com/player-news/all-good-news-coming-back-from-the-game-on-dj-moore-and-dalton-kincaid/2033053
+- **NEW — Zach Charbonnet** — Head Coach Optimistic About Zach Charbonnet's Return (2026-12-28T14:02:16Z)
+  - Source: https://www.rotoballer.com/player-news/zach-charbonnet-concussion-optimistic-to-practice-this-week/2033047
+- **NEW — Brock Purdy** — Brock Purdy turnover-prone in Week 16 loss to Chiefs (2026-12-28T14:00:45.423000Z)
+  - Purdy struggled to find answers against a stout Kansas City defense, turning the ball over multiple times for the first time in his last six contests while also failing to throw at least one touchdown for the first time all season in Sunday's loss. The signal-caller will look to return to his impactful QB1 form in a more favorable Week 17 matchup against the Philadelphia Eagles.
+  - Source: https://www.fantasypros.com/nfl/news/629651/brock-purdy-turnover-prone-week-16-loss-to-chiefs.php
+- **NEW — Amon-Ra St. Brown** — Amon-Ra St. Brown Determined to Play on Monday Night (2026-12-28T13:58:23Z)
+  - Source: https://www.rotoballer.com/player-news/amon-ra-st-brown-is-determined-to-play-monday-final-status-remains-up-in-the-air/2033059
+- **NEW — Keenan Allen** — Keenan Allen leads pass-catchers in Week 16 loss to Chiefs (2026-12-28T13:50:45.558000Z)
+  - Allen took advantage of increased targets with the absence of both Mike Evans and Deebo Samuel Sr., finishing with seven receptions and over 75 receiving yards for the second time in his last four games. The veteran wideout could be in line for similar usage if both remain sidelined in a Week 17 matchup against the Philadelphia Eagles.
+  - Source: https://www.fantasypros.com/nfl/news/629646/keenan-allen-leads-pass-catchers-week-16-loss-to-chiefs.php
+- **NEW — George Kittle** — George Kittle held in check in Week 16 loss to Chiefs (2026-12-28T13:50:45.545000Z)
+  - Kittle was held in check by a stingy Kansas City defense, failing to find the end zone for the first time in his last six games. The tight end will look to get back on track as a reliable TE1 in a Week 17 matchup against the Philadelphia Eagles.
+  - Source: https://www.fantasypros.com/nfl/news/629647/george-kittle-held-check-week-16-loss-to-chiefs.php
+- **NEW — Christian McCaffrey** — Christian McCaffrey bottled up in Week 16 loss to Chiefs (2026-12-28T13:50:45.534000Z)
+  - McCaffrey struggled to make an impact against a Kansas City defense that keyed on stopping the dynamic running back, recording less than 50 offensive yards for the first time all season in the loss. The running back remains an impactful RB1 in all formats as he looks to take advantage of an underperforming Philadelphia Eagles defense in Week 17.
+  - Source: https://www.fantasypros.com/nfl/news/629649/christian-mccaffrey-bottled-up-week-16-loss-to-chiefs.php
+- **NEW — Drake London** — Drake London Viewed as Day-to-Day with Concussion (2026-12-28T13:49:22Z)
+  - Source: https://www.rotoballer.com/player-news/drake-london-viewed-as-day-to-day-with-concussion/2033096
+- **NEW — Kaelon Black** — Kaelon Black logs three carries in Week 16 loss (2026-12-28T13:40:45.552000Z)
+  - Black has struggled to make an impact out of the backfield of late, finishing with under 35 offensive yards in five of his last six contests. The running back remains difficult to trust as anything more than a handcuff to RB1 to Christian McCaffrey ahead of a Week 17 matchup against the Philadelphia Eagles.
+  - Source: https://www.fantasypros.com/nfl/news/629644/kaelon-black-logs-three-carries-week-16-loss.php
+- **NEW — Bijan Robinson** — Bijan Robinson Day-to-Day with Knee Injury (2026-12-28T13:37:16Z)
+  - Source: https://www.rotoballer.com/player-news/bijan-robinson-drake-london-considered-day-to-day/2033044
+- **NEW — Demarcus Robinson** — Demarcus Robinson hauls in five passes in Week 16 loss (2026-12-28T13:30:45.391000Z)
+  - Robinson took advantage of increased targets, finishing with over 50 receiving yards and three receptions for the first time in his nine contests. The wideout could be in line for similar usage if Mike Evans and Deebo Samuel Sr. remain sidelined for a Week 17 matchup against the Philadelphia Eagles.
+  - Source: https://www.fantasypros.com/nfl/news/629640/demarcus-robinson-hauls-five-passes-week-16-loss.php
+- **NEW — Chase Brown** — Chase Brown Considered Day-to-Day with Ankle Injury (2026-12-28T13:24:20Z)
+  - Source: https://www.rotoballer.com/player-news/chase-brown-viewed-as-day-to-day/2033041
+- **NEW — Antonio Williams** — Antonio Williams a Potential Difference-Maker for Fantasy Championships (2026-12-28T13:13:14Z)
+  - Source: https://www.rotoballer.com/player-news/antonio-williams-a-potential-difference-maker-for-fantasy-championships/2033050
+- **NEW — Davante Adams** — "Less Likely Than Likely" That Davante Adams Plays vs. Tampa Bay (2026-12-28T12:45:08Z)
+  - Source: https://www.rotoballer.com/player-news/less-likely-than-likely-that-davante-adams-plays-vs-tampa-bay/2033026
+- **NEW — Malik Willis** — Malik Willis Will Require Surgery, Not Yet Shut Down for the Season (2026-12-28T12:38:45Z)
+  - Source: https://www.rotoballer.com/player-news/malik-willis-will-require-surgery-on-groin-core-injury-not-yet-shut-down-for-the-season/2033023
+- **NEW — Travis Hunter** — Travis Hunter Expected Back Before the Playoffs (2026-12-28T12:16:18Z)
+  - Source: https://www.rotoballer.com/player-news/travis-hunter-expected-back-before-the-playoffs/2033010
+- **NEW — Bucky Irving** — Todd Bowles Defers to Bucky Irving on Recent Comments (2026-12-28T12:08:20Z)
+  - Source: https://www.rotoballer.com/player-news/todd-bowles-youd-have-to-ask-bucky-irving-why-he-said-he-wont-play-for-bucs-again/2032999
+- **NEW — TreVeyon Henderson** — TreVeyon Henderson Could Return to Practice This Week (2026-12-28T12:01:15Z)
+  - Source: https://www.rotoballer.com/player-news/treveyon-henderson-could-practice-this-week/2032994
+- **NEW — Pat Freiermuth** — Pat Freiermuth Hoping to Return This Week (2026-12-28T12:00:16Z)
+  - Source: https://www.rotoballer.com/player-news/pat-freiermuth-knee-hamstring-hoping-to-return-this-week/2032981
+- **NEW — Drake Maye** — Drake Maye Will Not Practice This Week (2026-12-28T11:52:17Z)
+  - Source: https://www.rotoballer.com/player-news/drake-maye-will-not-practice-this-week/2032991
+- **NEW — Bucky Irving** — Bucky Irving Could Miss Final Two Games of the Season (2026-12-28T11:33:57Z)
+  - Source: https://www.rotoballer.com/player-news/bucky-irving-unlikely-to-play-again-this-season-per-bowles/2032967
+- **NEW — Kenny Gainwell** — Kenny Gainwell Unlikely to Play Again This Season (2026-12-28T11:20:16Z)
+  - Source: https://www.rotoballer.com/player-news/kenny-gainwell-likely-out-for-the-season/2032964
+- **NEW — Brian Robinson Jr.** — Brian Robinson Jr. a Week 17 Waiver Target Ahead of Saints Rematch (2026-12-28T11:08:19Z)
+  - Source: https://www.rotoballer.com/player-news/brian-robinson-jr-a-week-17-waiver-target-ahead-of-saints-rematch/2032972
+- **NEW — Geno Smith** — Geno Smith to Remain Jets Starter if Cleared to Play (2026-12-28T10:52:15Z)
+  - Source: https://www.rotoballer.com/player-news/geno-smith-to-remain-jets-starter-if-cleared-to-play/2032942
+- **NEW — Anthony Richardson Sr.** — Anthony Richardson Sr. Only Worth Trying in Deeper Leagues After Dud (2026-12-28T10:44:59Z)
+  - Source: https://www.rotoballer.com/player-news/anthony-richardson-sr-only-worth-trying-in-deeper-leagues-after-dud/2032948
+- **NEW — Shedeur Sanders** — Shedeur Sanders Worth Considering as Starting Option (2026-12-28T10:34:14Z)
+  - Source: https://www.rotoballer.com/player-news/shedeur-sanders-worth-considering-as-starting-option/2032938
+- **NEW — Harrison Wallace III** — Harrison Wallace III Offers Deep-League Value for Week 17 (2026-12-28T10:27:12Z)
+  - Source: https://www.rotoballer.com/player-news/harrison-wallace-iii-offers-deep-league-value-for-week-17/2032930
+- **NEW — Keenan Allen** — Keenan Allen Could Be in Line for a Busy Week 17 (2026-12-28T09:58:17Z)
+  - Source: https://www.rotoballer.com/player-news/keenan-allen-could-be-in-line-for-a-busy-week-17/2032912
+- **NEW — Marvin Harrison Jr.** — Marvin Harrison Jr. Becoming a Reliable Fantasy Option in Houston (2026-12-28T09:44:37Z)
+  - Source: https://www.rotoballer.com/player-news/marvin-harrison-jr-becoming-a-reliable-fantasy-option-in-houston/2032904
+- **NEW — Audric Estime** — Audric Estime Has Deep-League Appeal After Big Week 16 Performance (2026-12-28T09:37:12Z)
+  - Source: https://www.rotoballer.com/player-news/audric-estime-has-deep-league-appeal-after-big-week-16-performance/2032894

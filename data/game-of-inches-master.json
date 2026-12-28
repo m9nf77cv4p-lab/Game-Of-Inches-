@@ -23899,7 +23899,7 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
@@ -24695,8 +24695,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-28T10:25:40Z",
-    "source_fingerprint": "f02bef6650b77412f0c918bf4cdd39399d70e3a1a0e6f7b8abac5881cd30c3b8"
+    "last_changed_at": "2026-12-28T20:59:10Z",
+    "source_fingerprint": "e1005b722d5f5d4675814e7def81c404f402651279874d5334c1c83c887c4a9a"
   },
   "teams": [
     {
