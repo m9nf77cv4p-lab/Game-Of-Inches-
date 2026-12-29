@@ -9927,7 +9927,6 @@
           "11618",
           "12533",
           "12534",
-          "12787",
           "13276",
           "13413",
           "13414",
@@ -9953,7 +9952,6 @@
           "11618": 0.0,
           "12533": 0.0,
           "12534": 0.0,
-          "12787": 0.0,
           "13276": 0.0,
           "13413": 0.0,
           "13414": 0.0,
@@ -9977,12 +9975,12 @@
         "starters": [
           "6804",
           "12533",
-          "12534",
+          "9506",
           "13670",
           "6801",
           "9997",
           "5001",
-          "9506",
+          "13276",
           "4892",
           "2020",
           "JAX"
@@ -10961,7 +10959,6 @@
           "11618",
           "12533",
           "12534",
-          "12787",
           "13276",
           "13413",
           "13414",
@@ -10987,7 +10984,6 @@
           "11618": 0.0,
           "12533": 0.0,
           "12534": 0.0,
-          "12787": 0.0,
           "13276": 0.0,
           "13413": 0.0,
           "13414": 0.0,
@@ -11011,12 +11007,12 @@
         "starters": [
           "6804",
           "12533",
-          "12534",
+          "9506",
           "13670",
           "6801",
           "9997",
           "5001",
-          "9506",
+          "13276",
           "4892",
           "2020",
           "JAX"
@@ -20628,7 +20624,7 @@
       ],
       "first_name": "Xavier",
       "full_name": "Xavier Worthy",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Worthy",
       "nfl_team": "KC",
       "player_id": "11624",
@@ -21504,21 +21500,6 @@
       "nfl_team": "LAR",
       "player_id": "12718",
       "position": "WR",
-      "status": "Active",
-      "years_exp": 1
-    },
-    "12787": {
-      "age": 25,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "first_name": "Josh",
-      "full_name": "Josh Williams",
-      "injury_status": null,
-      "last_name": "Williams",
-      "nfl_team": "TB",
-      "player_id": "12787",
-      "position": "RB",
       "status": "Active",
       "years_exp": 1
     },
@@ -24695,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-29T11:36:09Z",
-    "source_fingerprint": "1764eeeb809de31a349bd571114fde9a042f3eb9e327e8ac3445ab47284cd5e0"
+    "last_changed_at": "2026-12-29T19:05:12Z",
+    "source_fingerprint": "52b8c7fc867cd0de2fbf5fcdcf41151266c29e8dcab979fa3039491741faf2a0"
   },
   "teams": [
     {
@@ -24870,7 +24851,6 @@
         "11618",
         "12533",
         "12534",
-        "12787",
         "13276",
         "13413",
         "13414",
@@ -24913,12 +24893,12 @@
       "starter_ids": [
         "6804",
         "12533",
-        "12534",
+        "9506",
         "13670",
         "6801",
         "9997",
         "5001",
-        "9506",
+        "13276",
         "4892",
         "2020",
         "JAX"
@@ -32362,6 +32342,29 @@
       }
     ],
     "16": [
+      {
+        "adds": null,
+        "consenter_ids": [
+          3
+        ],
+        "created": 1798549531501,
+        "creator": "726599421160165377",
+        "draft_picks": [],
+        "drops": {
+          "12787": 3
+        },
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          3
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798549531501,
+        "transaction_id": "1443625003961548800",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
