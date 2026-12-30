@@ -20129,7 +20129,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Rodriguez Jr.",
       "nfl_team": "JAX",
       "player_id": "10219",
@@ -24155,7 +24155,7 @@
       "nfl_team": "LV",
       "player_id": "9482",
       "position": "TE",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 3
     },
     "9484": {
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-30T00:28:48Z",
-    "source_fingerprint": "8f1f176992a2d18426a990426d135afd4fb96254df7573e5b68d90e9dbd230ba"
+    "last_changed_at": "2026-12-30T07:04:51Z",
+    "source_fingerprint": "a55a9ef21a25cce2bf0a7befedcf7c5751d6bfb8fc9dedd4a72c7665158fcb9c"
   },
   "teams": [
     {
