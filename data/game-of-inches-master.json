@@ -20384,7 +20384,7 @@
       ],
       "first_name": "J.J.",
       "full_name": "J.J. McCarthy",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "McCarthy",
       "nfl_team": "NYG",
       "player_id": "11565",
@@ -22275,7 +22275,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Diggs",
       "nfl_team": "WAS",
       "player_id": "2449",
@@ -23880,7 +23880,7 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
@@ -24150,7 +24150,7 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Mayer",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Mayer",
       "nfl_team": "LV",
       "player_id": "9482",
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-29T19:05:12Z",
-    "source_fingerprint": "52b8c7fc867cd0de2fbf5fcdcf41151266c29e8dcab979fa3039491741faf2a0"
+    "last_changed_at": "2026-12-30T00:28:48Z",
+    "source_fingerprint": "8f1f176992a2d18426a990426d135afd4fb96254df7573e5b68d90e9dbd230ba"
   },
   "teams": [
     {

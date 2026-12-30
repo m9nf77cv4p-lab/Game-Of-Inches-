@@ -2,104 +2,169 @@
 
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
-- Stored stories: **6690**
-- Newly captured: **38**
+- Stored stories: **6580**
+- Newly captured: **31**
 
 ## Latest news
 
-- **NEW — Jake Bates** — Jake Bates - Misses FGA in win over G-Men (2026-12-29T18:19:28Z)
+- **NEW — Michael Mayer** — Michael Mayer - Sent to injured reserve (2026-12-30T00:02:33Z)
+  - The tight end was inactive for Sunday's game against the Titans and will now end up missing the final three games of the season. In an offense lacking playmakers at wide receiver, Mayer ended up having the best season of his young career, posting 52 catches for 526 yards and two touchdowns on 69 targets across 14 starts. Back in September, Mayer inked a three-year, $45 million extension with Las Vegas and is under contract through the 2029 campaign.
+- **NEW — Tre' Harris** — Tre' Harris - Limited Tuesday (2026-12-29T23:47:30Z)
+  - The wideout has missed the last three games for the Bolts, but the limited session represents an upgrade for Harris after a trio of DNPs last week ahead of Sunday's win over the Dolphins. Derius Davis and KeAndre Lambert-Smith soaked up the snaps at wide receiver behind Ladd McConkey and Quentin Johnston.
+- **NEW — Treylon Burks** — Treylon Burks - DNP on Tuesday (2026-12-29T23:33:33Z)
+  - As expected, since coach Dan Quinn said earlier in the day Tuesday that Burks wouldn't practice. With Burks out last Saturday against the Vikings, Antonio Williams and Stefon Diggs (illness) did most of the heavy lifting at wideout for the Commanders, who used more three-tight end sets in the absence of their injured wide receivers.
+- **NEW — Stefon Diggs** — Stefon Diggs - Dealing with illness (2026-12-29T23:18:51Z)
+  - The Commanders held only a walkthrough Tuesday, but had they practiced Diggs would not have participated due to the ailment. He will have a few days to rest and recover -- and also clear the injury -- before the Commanders face the Jaguars on Saturday.
+- **NEW — Chase Brown** — Chase Brown (ankle) logs full practice Tuesday  (2026-12-29T22:25:22.430000Z)
+  - A full practice to begin the week puts Brown on track to return for Thursday's game against the Ravens. He'll still need to be monitored in practice on Wednesday. 
+  - Source: https://www.fantasypros.com/nfl/news/630038/chase-brown-ankle-logs-full-practice-tuesday.php
+- **NEW — Samaje Perine** — Samaje Perine - Remains limited Tuesday (2026-12-29T22:21:14Z)
+  - For the second day in a row, Perine had his reps capped while he continues to manage a knee injury coming out of this past Saturday's 41-23 loss to the Colts. While top back Chase Brown (ankle) was sidelined for that contest, Perine stepped into a lead role and delivered a career-best performance, finishing with 166 yards from scrimmage and two touchdowns on 23 touches. Though Brown is on track to play Thursday versus the Ravens, Perine -- if available -- may have earned himself a larger portion of the work out of the backfield following his big game in Week 16.
+- **NEW — Kyle Monangai** — Kyle Monangai - Set to miss time (2026-12-29T21:36:51Z)
+  - Monangai will be sidelined for at least the Bears' Week 17 game against the Lions, and his availability for the Jan. 10 regular-season finale versus the Vikings as well as the start of the playoffs is also in flux, after Jeremy Fowler of ESPN.com reported Sunday that the running back is expected to face a recovery timeline of 2-to-4 weeks. While Monangai is sidelined, D'Andre Swift should settle into a heightened role as the Bears' clear lead back, and Salvon Ahmed -- who was inactive for the past two weeks -- could re-emerge as the No. 2 option out of the backfield.
+- **NEW — Jaxson Dart** — Jaxson Dart - Recovery 'on schedule' (2026-12-29T21:02:14Z)
+  - Harbaugh reiterated that Dart's recovery timeline will extend "right at the end of the season," meaning that the quarterback won't be a realistic candidate to play again during the 2026 campaign unless the Giants make a deep playoff run. J.J. McCarthy has stepped in as the Giants' starter for the last nine games, but he'll be out for the final two contests of the regular season and potentially the start of the playoffs after fracturing the thumb on his throwing hand in Monday's loss to the Lions. New York will now turn the offense over to Jameis Winston for the foreseeable future, with McCarthy and potentially Dart looming as options to replace him in the playoffs depending on what kind of progress they make over the next few weeks.
+- **NEW — Malik Willis** — Malik Willis (core) placed on IR (2026-12-29T20:50:12.484000Z)
+  - Willis is officially out for the season and will undergo core muscle surgery. 
+  - Source: https://www.fantasypros.com/nfl/news/630021/malik-willis-core-placed-on-ir.php
+- **NEW — J.J. McCarthy** — J.J. McCarthy - Avoiding surgery, but out 'couple weeks' (2026-12-29T20:42:02Z)
+  - McCarthy injured his throwing hand on the Giants' final possession of Monday's game, resulting in backup Jameis Winston coming on to play the last three snaps of the night. Winston is now in line to start the final two games of the regular season in place of McCarthy, who is expected to address the injury with a "non-surgical" treatment plan. With that in mind, McCarthy looks like he could have a shot at returning to action in the wild-card round, should the Giants secure a spot in the postseason. Since being acquired from the Vikings on Sept. 29, McCarthy has completed 160 of 275 pass attempts (58.2 percent) for 2,075 yards (7.5 YPA) and a 9:6 TD:INT to go with 38 carries for 154 yards over his 11 appearances (nine starts).
+- **NEW — J.J. McCarthy** — J.J. McCarthy (thumb) hopeful to avoid surgery (2026-12-29T20:40:12.329000Z)
+  - If McCarthy can avoid surgery, he could return for the playoffs if the Giants make it. 
+  - Source: https://www.fantasypros.com/nfl/news/630015/jj-mccarthy-thumb-hopeful-to-avoid-surgery.php
+- **NEW — Malik Willis** — Malik Willis - Shifts to IR (2026-12-29T20:22:13Z)
+  - Willis' move to IR was fully expected after head coach Jeff Hafley confirmed Monday that the quarterback will require core-muscle surgery and won't be available for the final two games of the 2027 campaign. Kyle McCord is slated to step in as the Dolphins' Week 17 starting quarterback in place of Willis, who closed his first season in Miami with a 58.1 percent completion rate for 6.9 yards per attempt and a 7:8 TD:INT to go with 270 rushing yards and three scores on 43 carries over his 10 appearances. Willis will be entering the second season of a three-year, $67.5 million contract in 2027, but he may not be guaranteed a starting job if the Dolphins use an early round draft pick on a quarterback.
+- **NEW — Michael Mayer** — Michael Mayer Placed on Injured Reserve With Season-Ending Knee Injury (2026-12-29T19:02:15Z)
+  - Source: https://www.rotoballer.com/player-news/michael-mayer-placed-on-injured-reserve-with-season-ending-knee-injury/2034018
+- **NEW — Tre' Harris** — Tre' Harris Limited With Back Injury on Tuesday (2026-12-29T18:53:20Z)
+  - Source: https://www.rotoballer.com/player-news/tre-harris-limited-with-back-injury-tuesday/2034012
+- **NEW — George Pickens** — Cowboys Sources Refute Reports of George Pickens Discipline (2026-12-29T18:40:17Z)
+  - Source: https://www.rotoballer.com/player-news/cowboys-sources-refute-reports-of-george-pickens-being-disciplined-for-actions/2033986
+- **NEW — Stefon Diggs** — Stefon Diggs Misses Practice on Tuesday With Illness (2026-12-29T18:30:20Z)
+  - Source: https://www.rotoballer.com/player-news/stefon-diggs-illness-did-not-practice-tuesday/2033975
+- **NEW — Malik Willis** — Dolphins Officially Place Malik Willis on Injured Reserve (2026-12-29T18:20:15Z)
+  - Source: https://www.rotoballer.com/player-news/dolphins-officially-place-malik-willis-on-injured-reserve/2033979
+- **Jake Bates** — Jake Bates - Misses FGA in win over G-Men (2026-12-29T18:19:28Z)
   - Bates and Giants kicker Ben Sauls traded missed field goals in the first quarter, as Bates missed from 48 yards on the Lions' opening drive. He later was good from 37 yards to push the team's lead to 17-10 late in the fourth quarter. Bates has missed three field goals and one extra point over his last six games but is overall enjoying a fine season. Through 15 games, he's made 25 of 29 field-goal tries and 47 of 48 PATs.
-- **NEW — Malachi Fields** — Malachi Fields - One catch on MNF (2026-12-29T18:11:41Z)
+- **Malachi Fields** — Malachi Fields - One catch on MNF (2026-12-29T18:11:41Z)
   - The rookie wideout played a position-high 49 of 57 offensive snaps but did very little with his 12.9 percent target share. Over his last four games, Fields has four catches for 38 yards on 17 targets. He's been highly inefficient with his looks since posting a 4-140-1 receiving day on eight targets against the Colts in Week 12. Fields plays a boatload of snaps and runs virtually every route but is a dart throw for fantasy purposes.
-- **NEW — Xavier Worthy** — Xavier Worthy (shoulder) not practicing Tuesday  (2026-12-29T18:05:33.351000Z)
+- **Xavier Worthy** — Xavier Worthy (shoulder) not practicing Tuesday  (2026-12-29T18:05:33.351000Z)
   - Worthy is dealing with a left shoulder injury. He remains off the fantasy radar. 
   - Source: https://www.fantasypros.com/nfl/news/629986/xavier-worthy-shoulder-not-practicing-tuesday.php
-- **NEW — Xavier Worthy** — Xavier Worthy - Missing practice with shoulder injury (2026-12-29T17:59:17Z)
+- **NEW — Samaje Perine** — Samaje Perine Still Limited With Knee Injury (2026-12-29T18:03:16Z)
+  - Source: https://www.rotoballer.com/player-news/samaje-perine-still-limited-with-knee-injury/2033966
+- **Xavier Worthy** — Xavier Worthy - Missing practice with shoulder injury (2026-12-29T17:59:17Z)
   - Worthy previously dislocated his right shoulder in Week 1 of the 2025 season and missed two games, but Reid noted that the wideout's latest injury is to his opposite shoulder. The coach didn't shed much light on the severity of the injury, but Worthy will sit out Tuesday's session and will have two more chances to log some practice reps prior to Saturday's game against the Chargers. After playing at least 60 percent of the offensive snaps in each of the Chiefs' first 12 games of the season, Worthy has seen his share dip below 60 percent in each of the past three contests and has recorded just a 10-yard reception on six targets to go with four yards on two carries during that stretch.
-- **NEW — Michael Mayer** — Michael Mayer (knee) day-to-day  (2026-12-29T17:55:33.159000Z)
+- **Michael Mayer** — Michael Mayer (knee) day-to-day  (2026-12-29T17:55:33.159000Z)
   - Mayer did not play on Sunday. He'll need to be monitored in practice throughout the week. 
   - Source: https://www.fantasypros.com/nfl/news/629981/michael-mayer-knee-day-to-day.php
-- **NEW — Mike Washington Jr.** — Mike Washington Jr. placed in concussion protocol  (2026-12-29T17:45:33.085000Z)
+- **NEW — Joe Burrow** — Joe Burrow Practices in Full Again on Tuesday (2026-12-29T17:55:16Z)
+  - Source: https://www.rotoballer.com/player-news/joe-burrow-practices-in-full-again-on-tuesday/2033964
+- **NEW — Chase Brown** — Chase Brown Logs a Full Practice Again on Tuesday (2026-12-29T17:46:16Z)
+  - Source: https://www.rotoballer.com/player-news/chase-brown-joe-burrow-log-full-practices-again-tuesday-samaje-perine-remains-limited/2033915
+- **Mike Washington Jr.** — Mike Washington Jr. placed in concussion protocol  (2026-12-29T17:45:33.085000Z)
   - Washington will need to be monitored in practice this week. If he is sidelined, Ashton Jeanty would be in for more opportunity in Week 17 against the Cardinals. 
   - Source: https://www.fantasypros.com/nfl/news/629979/mike-washington-jr-placed-concussion-protocol.php
-- **NEW — Treylon Burks** — Treylon Burks (quad) 'optimistic' for Week 17 (2026-12-29T17:25:32.833000Z)
+- **NEW — Jaxson Dart** — Giants Could Try to Bring Jaxson Dart Back for the Playoffs (2026-12-29T17:37:04Z)
+  - Source: https://www.rotoballer.com/player-news/its-fair-to-think-theyll-expedite-jaxson-darts-potential-return-per-hc-harbaugh/2033934
+- **Treylon Burks** — Treylon Burks (quad) 'optimistic' for Week 17 (2026-12-29T17:25:32.833000Z)
   - Quinn added that it depends on how fast Burks is able to run. He will need to be monitored in practice throughout the week. 
   - Source: https://www.fantasypros.com/nfl/news/629972/treylon-burks-quad-optimistic-week-17.php
-- **NEW — Treylon Burks** — Treylon Burks - Sitting out walk-through session (2026-12-29T17:04:18Z)
+- **NEW — J.J. McCarthy** — J.J. McCarthy Doesn't Need Surgery, Could Return in a "Couple of Weeks" (2026-12-29T17:20:16Z)
+  - Source: https://www.rotoballer.com/player-news/j-j-mccarthys-injury-is-non-surgical-could-be-on-the-shelf-for-only-a-couple-of-weeks/2033928
+- **Treylon Burks** — Treylon Burks - Sitting out walk-through session (2026-12-29T17:04:18Z)
   - Burks didn't practice in any fashion in Week 16 before being ruled out ahead of this past Saturday's eventual 17-10 win over the Vikings. Though Burks won't practice Tuesday, Quinn noted that the wideout has resumed on-field work and is "optimistic" about his chances of being available this weekend versus the Jaguars. Burks will have two more opportunities to potentially log some practice reps before the Commanders decide whether he takes a designation into Saturday's contest.
-- **NEW — J.J. McCarthy** — J.J. McCarthy (fractured thumb) could require surgery, out Week 17 (2026-12-29T16:55:32.400000Z)
+- **J.J. McCarthy** — J.J. McCarthy (fractured thumb) could require surgery, out Week 17 (2026-12-29T16:55:32.400000Z)
   - McCarthy suffered the injury late in Monday's loss against the Lions. Jameis Winston will start against the Cowboys in Week 17. 
   - Source: https://www.fantasypros.com/nfl/news/629970/jj-mccarthy-thumb-fracture-could-require-surgery-out-week-17.php
-- **NEW — J.J. McCarthy** — J.J. McCarthy - Fractures thumb, set to miss time (2026-12-29T16:29:17Z)
+- **NEW — Tre Tucker** — Tre Tucker Could Be in Line for Week 17 Bounce-Back Performance (2026-12-29T16:50:14Z)
+  - Source: https://www.rotoballer.com/player-news/tre-tucker-could-be-in-line-for-week-17-bounce-back/2033918
+- **NEW — Demarcus Robinson** — Demarcus Robinson a Potential Injury Replacement to Target on Waivers (2026-12-29T16:39:19Z)
+  - Source: https://www.rotoballer.com/player-news/demarcus-robinson-a-potential-injury-replacement-to-target-on-the-waiver-wire/2033904
+- **J.J. McCarthy** — J.J. McCarthy - Fractures thumb, set to miss time (2026-12-29T16:29:17Z)
   - McCarthy sustained the injury late in the fourth quarter of Monday's 17-10 loss to the Lions, resulting in Jameis Winston stepping in for the Giants' final three plays of the night. Schefter notes that medical evaluations on McCarthy's throwing hand remain ongoing, as the Giants are still waiting to determine whether he'll require surgery. At the very least, McCarthy appears unlikely to play in either of the Giants' remaining two games of the regular season, and his availability for the start of a potential playoff run is also in doubt. Winston will step in for McCarthy as the Giants' Week 17 starter.
-- **NEW — Jahmyr Gibbs** — Jahmyr Gibbs dealing with hip contusion (2026-12-29T15:20:32.895000Z)
+- **NEW — Kyle Monangai** — Kyle Monangai Likely to Miss "Some Time" (2026-12-29T16:16:16Z)
+  - Source: https://www.rotoballer.com/player-news/kyle-monangai-will-miss-some-time-per-hc-ben-johnson/2033886
+- **NEW — George Pickens** — George Pickens' Hotel Conduct Draws Scrutiny After Second Benching (2026-12-29T16:12:16Z)
+  - Source: https://www.rotoballer.com/player-news/george-pickens-benched-to-start-games-for-sneaking-out-of-team-hotel-and-bringing-women/2033866
+- **NEW — Gunnar Helm** — Gunnar Helm Remains an Intriguing Tight End Streamer (2026-12-29T16:07:15Z)
+  - Source: https://www.rotoballer.com/player-news/gunnar-helm-remains-an-intriguing-tight-end-streamer-despite-underwhelming-week-16/2033884
+- **NEW — Ted Hurst III** — Ted Hurst III Has More Waiver Value Than the Depth Chart Suggests (2026-12-29T15:42:17Z)
+  - Source: https://www.rotoballer.com/player-news/ted-hurst-iii-has-more-waiver-value-than-the-depth-chart-suggests/2033860
+- **NEW — Ja'Kobi Lane** — Ja'Kobi Lane Draws Steady Targets Ahead of Week 17 Waivers (2026-12-29T15:28:24Z)
+  - Source: https://www.rotoballer.com/player-news/jakobi-lane-draws-steady-targets-ahead-of-week-17-waivers/2033856
+- **Jahmyr Gibbs** — Jahmyr Gibbs dealing with hip contusion (2026-12-29T15:20:32.895000Z)
   - Gibbs' injury was labeled as a hip contusion following Monday's game. The star running back doesn't seem to be in danger of missing any time, but his status should be monitored this week. Sione Vaki would be the next man up out of the Lions' backfield should Gibbs miss time. 
   - Source: https://www.fantasypros.com/nfl/news/629968/jahmyr-gibbs-dealing-with-hip-contusion.php
-- **NEW — J.J. McCarthy** — J.J. McCarthy (thumb) to have further testing Tuesday (2026-12-29T15:20:32.879000Z)
+- **J.J. McCarthy** — J.J. McCarthy (thumb) to have further testing Tuesday (2026-12-29T15:20:32.879000Z)
   - McCarthy sustained a thumb injury late in Monday's loss to the Lions, forcing him out for the final few plays. His right thumb was fully wrapped during post-game interviews, and more should be known regarding his Week 17 status soon. 
   - Source: https://www.fantasypros.com/nfl/news/629969/jj-mccarthy-thumb-to-have-further-testing-tuesday.php
-- **NEW — Isaiah Likely** — Isaiah Likely finds end zone in Week 16 loss to Lions (2026-12-29T14:55:32.485000Z)
+- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy Jr. Has Week 17 Waiver Appeal in a Split Backfield (2026-12-29T15:18:24Z)
+  - Source: https://www.rotoballer.com/player-news/tyrone-tracy-jr-has-week-17-waiver-appeal-in-a-split-backfield/2033852
+- **Isaiah Likely** — Isaiah Likely finds end zone in Week 16 loss to Lions (2026-12-29T14:55:32.485000Z)
   - Likely has been impactful of late, recording seven receptions and one receiving touchdown in three of his last four games. The tight end remains one of the few reliable pass-catching options as part of an inconsistent Giants passing attack entering a Week 17 matchup against the Dallas Cowboys.
   - Source: https://www.fantasypros.com/nfl/news/629963/isaiah-likely-finds-end-zone-week-16-loss-to-lions.php
-- **NEW — Malik Nabers** — Malik Nabers bottled up in Week 16 loss to Lions (2026-12-29T14:55:32.467000Z)
+- **Malik Nabers** — Malik Nabers bottled up in Week 16 loss to Lions (2026-12-29T14:55:32.467000Z)
   - Nabers has offered mixed results of late, registering under 35 receiving yards in two of his last four games. The wideout remains one of the few explosive pass-catching options that has fallen victim to inconsistent quarterback play that will look to take advantage of a porous Dallas Cowboys secondary in Week 17.
   - Source: https://www.fantasypros.com/nfl/news/629964/malik-nabers-bottled-up-week-16-loss-to-lions.php
-- **NEW — Malachi Fields** — Malachi Fields quiet in Week 16 loss (2026-12-29T14:45:31.772000Z)
+- **Malachi Fields** — Malachi Fields quiet in Week 16 loss (2026-12-29T14:45:31.772000Z)
   - Fields has struggled to make an impact of late, finishing with 25 or less receiving yards in five of his last six contests. The wideout remains another risky pass-catcher in an underperforming Giants passing attack entering a Week 17 matchup against the Dallas Cowboys.
   - Source: https://www.fantasypros.com/nfl/news/629958/malachi-fields-quiet-week-16-loss.php
-- **NEW — Cam Skattebo** — Cam Skattebo dismal in Week 16 loss (2026-12-29T14:45:31.757000Z)
+- **Cam Skattebo** — Cam Skattebo dismal in Week 16 loss (2026-12-29T14:45:31.757000Z)
   - Skattebo has bottled up by a strong Detroit front seven, averaging 3.2 yards per carry in Monday night's loss. The running back remains difficult to trust as part of a crowded Giants backfield that rides the hot hand for head coach John Harbaugh entering a Week 17 matchup against the Dallas Cowboys.
   - Source: https://www.fantasypros.com/nfl/news/629959/cam-skattebo-dismal-week-16-loss.php
-- **NEW — Tyrone Tracy Jr.** — Tyrone Tracy Jr. leads dismal backfield in Week 16 loss (2026-12-29T14:40:31.812000Z)
+- **Tyrone Tracy Jr.** — Tyrone Tracy Jr. leads dismal backfield in Week 16 loss (2026-12-29T14:40:31.812000Z)
   - Tracy Jr. has struggled to make an impact out of the backfield of late, finishing with less than 35 rushing yards in nine of 10 contests. The running back remains one of many inconsistent options in a crowded backfield for head coach John Harbaugh entering a Week 17 contest against the Dallas Cowboys.
   - Source: https://www.fantasypros.com/nfl/news/629956/tyrone-tracy-jr-leads-dismal-backfield-week-16-loss.php
-- **NEW — Jared Goff** — Jared Goff tosses touchdown in Week 16 win over Giants (2026-12-29T14:10:31.629000Z)
+- **Jared Goff** — Jared Goff tosses touchdown in Week 16 win over Giants (2026-12-29T14:10:31.629000Z)
   - Goff continues a solid stretch of late, throwing for over 250 yards and at least one touchdown in six of his last seven games. The veteran signal-caller will look to provide another reliable performance against an aggressive Chicago Bears defense in Week 17.
   - Source: https://www.fantasypros.com/nfl/news/629951/jared-goff-tosses-touchdown-week-16-win-over-giants.php
-- **NEW — Jahmyr Gibbs** — Jahmyr Gibbs scores two touchdowns in Week 16 win over Giants (2026-12-29T14:05:31.589000Z)
+- **Jahmyr Gibbs** — Jahmyr Gibbs scores two touchdowns in Week 16 win over Giants (2026-12-29T14:05:31.589000Z)
   - Gibbs continues a dynamic stretch out of the backfield, recording over 100 offensive yards in nine of his last 10 games. The running back remains an explosive RB1 option also offering elite results as an impactful PPR option entering a Week 17 matchup against the Chicago Bears.
   - Source: https://www.fantasypros.com/nfl/news/629950/jahmyr-gibbs-scores-two-touchdowns-week-16-win-over-giants.php
-- **NEW — Amon-Ra St. Brown** — Amon-Ra St. Brown surpasses 100 receiving yards in Week 16 win over Giants (2026-12-29T14:00:31.479000Z)
+- **Amon-Ra St. Brown** — Amon-Ra St. Brown surpasses 100 receiving yards in Week 16 win over Giants (2026-12-29T14:00:31.479000Z)
   - St. Brown continues an impactful stretch in the Detroit offense, registering over 80 receiving yards in five of his last seven contests. The wideout remains a reliable WR1 option while playing through a rib injury entering a Week 17 matchup against the Chicago Bears.
   - Source: https://www.fantasypros.com/nfl/news/629949/amon-ra-st-brown-surpasses-100-receiving-yards-week-16-win-over-giants.php
-- **NEW — Sam LaPorta** — Sam LaPorta catches three passes in Week 16 win (2026-12-29T13:50:31.457000Z)
+- **NEW — Malachi Fields** — Malachi Fields a Desperation Flex Play in Week 17 (2026-12-29T14:00:15Z)
+  - Source: https://www.rotoballer.com/player-news/malachi-fields-a-desperation-flex-play-in-week-17/2033813
+- **Sam LaPorta** — Sam LaPorta catches three passes in Week 16 win (2026-12-29T13:50:31.457000Z)
   - LaPorta has made minimal impact in the Detroit passing attack of late, finishing with under 40 receiving yards in eight of his last 10 contests. The tight end remains difficult to trust in all formats entering a Week 17 matchup against the Chicago Bears.
   - Source: https://www.fantasypros.com/nfl/news/629947/sam-laporta-catches-three-passes-week-16-win.php
-- **NEW — Jameson Williams** — Jameson Williams reaches 100 offensive yards in Week 16 win over Giants (2026-12-29T13:50:31.444000Z)
+- **Jameson Williams** — Jameson Williams reaches 100 offensive yards in Week 16 win over Giants (2026-12-29T13:50:31.444000Z)
   - Williams continues a solid stretch in the Detroit offense, recording over 65 receiving yards in five of his last six games. The wideout continues to offer explosive potential as one of the more impactful options as part of a high-octane Detroit passing attack entering a Week 17 matchup against the Chicago Bears.
   - Source: https://www.fantasypros.com/nfl/news/629948/jameson-williams-reaches-100-offensive-yards-week-16-win-over-giants.php
-- **NEW — Jahmyr Gibbs** — Jahmyr Gibbs Expected to Be Good to Go for Week 17 (2026-12-29T13:50:17Z)
+- **Jahmyr Gibbs** — Jahmyr Gibbs Expected to Be Good to Go for Week 17 (2026-12-29T13:50:17Z)
   - Source: https://www.rotoballer.com/player-news/jahmyr-gibbs-hip-expected-to-be-goood-to-go-vs-bears-adamschefter/2033801
-- **NEW — Trey McBride** — Cardinals Fire General Manager Monti Ossenfort (2026-12-29T13:40:12Z)
+- **Trey McBride** — Cardinals Fire General Manager Monti Ossenfort (2026-12-29T13:40:12Z)
   - Source: https://www.rotoballer.com/player-news/cardinals-fire-gm-monti-ossenfort/2033798
-- **NEW — Juwan Johnson** — Juwan Johnson Remains in Play for Championship Weekend (2026-12-29T13:26:15Z)
+- **Juwan Johnson** — Juwan Johnson Remains in Play for Championship Weekend (2026-12-29T13:26:15Z)
   - Source: https://www.rotoballer.com/player-news/juwan-johnson-remains-in-play-for-championship-weekend/2033796
-- **NEW — Jake Bates** — Jake Bates misses field goal in Week 16 (2026-12-29T13:20:31.572000Z)
+- **Jake Bates** — Jake Bates misses field goal in Week 16 (2026-12-29T13:20:31.572000Z)
   - Bates has provided mixed results of late, picking up seven points or less in four of his last eight contests. The kicker will look to offer more impactful results in a Week 17 contest against the Chicago Bears.
   - Source: https://www.fantasypros.com/nfl/news/629941/jake-bates-misses-field-goal-week-16.php
-- **NEW — Tommy Tremble** — Tommy Tremble Difficult to Trust for Championship Weekend (2026-12-29T13:12:15Z)
+- **Tommy Tremble** — Tommy Tremble Difficult to Trust for Championship Weekend (2026-12-29T13:12:15Z)
   - Source: https://www.rotoballer.com/player-news/tommy-tremble-difficult-to-trust-for-championship-weekend/2033791
-- **NEW — Xavier Worthy** — Xavier Worthy Not Expected to Practice Tuesday (2026-12-29T13:00:16Z)
+- **Xavier Worthy** — Xavier Worthy Not Expected to Practice Tuesday (2026-12-29T13:00:16Z)
   - Source: https://www.rotoballer.com/player-news/xavier-worthy-not-expected-to-practice/2033782
-- **NEW — Treylon Burks** — Treylon Burks Will Not Practice on Tuesday (2026-12-29T12:02:16Z)
+- **Treylon Burks** — Treylon Burks Will Not Practice on Tuesday (2026-12-29T12:02:16Z)
   - Source: https://www.rotoballer.com/player-news/treylon-burks-will-not-practice-tuesday/2033754
-- **NEW — Elic Ayomanor** — Elic Ayomanor Difficult to Trust After Disappointing Showing in Week 16 (2026-12-29T10:57:15Z)
+- **Elic Ayomanor** — Elic Ayomanor Difficult to Trust After Disappointing Showing in Week 16 (2026-12-29T10:57:15Z)
   - Source: https://www.rotoballer.com/player-news/elic-ayomanor-difficult-to-trust-after-disappointing-showing-in-week-16/2033717
-- **NEW — Jordyn Tyson** — Jordyn Tyson Building Momentum to Close Out Rookie Season (2026-12-29T10:51:15Z)
+- **Jordyn Tyson** — Jordyn Tyson Building Momentum to Close Out Rookie Season (2026-12-29T10:51:15Z)
   - Source: https://www.rotoballer.com/player-news/jordyn-tyson-building-momentum-with-rattler-under-center/2033711
-- **NEW — Konata Mumpfield** — Konata Mumpfield Remains the Rams' Top Receiving Option in Week 17 (2026-12-29T10:40:15Z)
+- **Konata Mumpfield** — Konata Mumpfield Remains the Rams' Top Receiving Option in Week 17 (2026-12-29T10:40:15Z)
   - Source: https://www.rotoballer.com/player-news/konata-mumpfield-remains-the-rams-top-receiving-option-in-week-17/2033704
-- **NEW — Denzel Boston** — Denzel Boston Worth Prioritizing on Waiver Wire After Strong Return (2026-12-29T10:22:15Z)
+- **Denzel Boston** — Denzel Boston Worth Prioritizing on Waiver Wire After Strong Return (2026-12-29T10:22:15Z)
   - Source: https://www.rotoballer.com/player-news/denzel-boston-worth-prioritizing-on-waiver-wire-after-strong-return/2033692
-- **NEW — Rico Dowdle** — Rico Dowdle Remains a Low-End Option Despite Increased Role (2026-12-29T10:12:15Z)
+- **Rico Dowdle** — Rico Dowdle Remains a Low-End Option Despite Increased Role (2026-12-29T10:12:15Z)
   - Source: https://www.rotoballer.com/player-news/rico-dowdle-remains-a-low-end-option-despite-increased-role/2033681
-- **NEW — Bucky Irving** — Bucky Irving Shares Uplifting Message on Social Media on Tuesday (2026-12-29T10:00:17Z)
+- **Bucky Irving** — Bucky Irving Shares Uplifting Message on Social Media on Tuesday (2026-12-29T10:00:17Z)
   - Source: https://www.rotoballer.com/player-news/bucky-irving-shares-uplifting-message-on-social-media-tuesday/2033630
-- **NEW — Cam Skattebo** — Cam Skattebo's Workload "Not Anything to Really Talk About Too Much" (2026-12-29T09:58:20Z)
+- **Cam Skattebo** — Cam Skattebo's Workload "Not Anything to Really Talk About Too Much" (2026-12-29T09:58:20Z)
   - Source: https://www.rotoballer.com/player-news/its-not-anything-to-really-talk-about-too-much-john-harbaugh-when-asked-why-cam-skattebo/2033606
-- **NEW — TreVeyon Henderson** — TreVeyon Henderson's Return Still a Possibility (2026-12-29T09:34:18Z)
+- **TreVeyon Henderson** — TreVeyon Henderson's Return Still a Possibility (2026-12-29T09:34:18Z)
   - Source: https://www.rotoballer.com/player-news/treveyon-henderson-still-has-a-chance-to-return-per-mike-vrabel/2033516
-- **NEW — Jaxson Dart** — Giants Haven't Discussed Jaxson Dart's Return Yet (2026-12-29T09:05:22Z)
+- **Jaxson Dart** — Giants Haven't Discussed Jaxson Dart's Return Yet (2026-12-29T09:05:22Z)
   - Source: https://www.rotoballer.com/player-news/giants-havent-discussed-jaxson-darts-return-yet/2033513
 - **Travis Hunter** — Travis Hunter (thumb) day-to-day  (2026-12-29T05:40:27.952000Z)
   - Hunter remains up in the air heading into the final two weeks of the regular season. 
@@ -171,71 +236,3 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - The Patriots couldn't sustain any sort of offense and ran a total of 34 offensive plays in the shutout loss. Douglas played 17 snaps and ran 11 routes on 17 dropbacks, as Tommy DeVito was pulled in the fourth quarter after completing just nine of 13 passes for 49 yards. Douglas hasn't caught a touchdown since Week 8 against the Dolphins and has been held to 25 yards or fewer in four of his last six contests.
 - **Kaelon Black** — Kaelon Black - Three carries in loss (2026-12-29T01:07:03Z)
   - Black matched his season low in carries while he went without a target for the first time since Week 12. The 49ers compiled just 37 rushing yards as a team, and Black figures to be more involved in Week 17 against the Eagles. He'll continue to operate as the primary reserve option behind Christian McCaffrey in the team's backfield moving forward.
-- **Noah Fant** — Noah Fant - One catch in Week 16 win (2026-12-29T01:06:35Z)
-  - The veteran tight end played 32 of 62 offensive snaps against Arizona but ran just eight routes on Spencer Rattler's 31 dropbacks. The 36-yard catch represented Fant's longest gain of the season and his most receiving yards in a single game across 14 appearances in 2026.
-- **Devaughn Vele** — Devaughn Vele - Two grabs against Arizona (2026-12-29T01:04:05Z)
-  - After failing to catch a pass in a game for the first time this season last Sunday against the Bucs, Vele produced his second-fewest receiving yards across 15 appearances in 2026 in the easy win over Arizona. Vele logged 81 percent of the offensive snaps in the victory but has just eight grabs for 77 yards and a touchdown on 11 targets across four games with Spencer Rattler at quarterback.
-- **Oronde Gadsden** — Oronde Gadsden - One long catch against Miami (2026-12-29T01:04:01Z)
-  - Gadsden didn't see a target until early in the third quarter, when he connected with Justin Herbert on a 38-yard catch-and-run to bring the Chargers into opposing territory, although the team didn't come away with points after Cameron Dicker's 54-yard field goal missed wide right. Gadsden played only 18 of 71 offensive snaps (25.4 percent), which was well behind fellow tight ends David Njoku (29) and Charlie Kolar (42). Gadsden's role in the offense will continue to be capped unless one or both of Kolar or Njoku were to miss time. The Chargers will head back home for Week 17 to host the Chiefs on Saturday.
-- **Cyrus Allen** — Cyrus Allen - Two touches in win (2026-12-29T01:01:18Z)
-  - Allen reeled in exactly one pass for the third straight game, and he now has gone back-to-back games without exceeding 10 receiving yards. The wide receiver's upside is greatly limited by the quantity of quality mouths to feed on Kansas City's offense, and he'll continue to be a hard fantasy option to trust in Week 17 versus the Chargers.
-- **Deebo Samuel Sr.** — Deebo Samuel - Status for Week 17 uncertain (2026-12-29T00:43:08Z)
-  - Neither wide receiver took part in practice last week after suffering injuries during a Week 15 victory at the Chargers, but Samuel and Evans may need to log some on-field work by Friday to have a chance to play this coming Sunday. Samuel is dealing with an aggravation of the shoulder injury that sidelined him in Week 13, and with the 49ers still requiring one more win to lock down the No. 1 seed in the NFC side of the playoffs, Shanahan may feel the need to play one or both of the veterans in Week 17 to ensure that occurs.
-- **Mike Evans** — Mike Evans - Status for Week 17 up in air (2026-12-29T00:39:09Z)
-  - Neither wide receiver practiced last week after getting injured during a Week 15 win at the Chargers, but Evans and Samuel may need to mix into some drills by Friday to have a chance to play this coming Sunday. Evans himself is dealing with a left Achilles injury that isn't as serious as the right Achilles tendinitis that sidelined him from Weeks 7-10, and with the 49ers still requiring one more win to lock down the No. 1 seed in the NFC side of the postseason, Shanahan may feel compelled to play one or both of the veterans in Week 17 to make sure that happens.
-- **Samaje Perine** — Samaje Perine - Listed as limited due to knee issue (2026-12-29T00:28:35Z)
-  - Perine stepped in for an absent Chase Brown (ankle) on Saturday at Indianapolis and helped power the Bengals to 41-23 win by reeling off 132 yards and one touchdown on 20 carries and gathering in three of four targets for 29 yards and another TD. One day later, Perine is feeling the residual effects of the increased workload, while Brown himself was estimated as a full participant. As such, Cincinnati's backfield may soon be back to the familiar setup of Brown as the early-down ball carrier and Perine in a change-of-pace role.
-- **Chase Brown** — Chase Brown - Deemed full for walkthrough Monday (2026-12-29T00:19:46Z)
-  - Brown missed the Bengals' win over the Colts on Saturday, but his full estimated participation to begin Week 17 prep is a positive sign for his status ahead of Thursday's matchup with Baltimore. Coach Zac Taylor had said as late as Thursday of last week that he was optimistic about Brown suiting up in Week 16, so it never seemed like the running back was dealing with a long-term injury. It appears likely Brown will be ready to return to action this Thursday, but if he has a setback en route to that outcome, Samaje Perine (knee) would be in line to lead the Bengals backfield for a second straight week.
-- **Geno Smith** — Geno Smith - Has low-grade MCL sprain (2026-12-29T00:08:30Z)
-  - Smith made an early exit from Sunday's 34-0 win after taking a low hit from a Patriots defender and was quickly ruled out. Afterward, head coach Aaron Glenn told Zack Rosenblatt of The Athletic that the QB was poised for further testing, before later relaying to Rich Cimini of ESPN.com on Monday that Smith will remain the starter if he's healthy enough. As a result, Smith's activity level bears watching in the coming days to get a sense of his chances to suit up in Week 17.
-- **Isaac TeSlaa** — Isaac TeSlaa inactive for Week 16 (2026-12-29T00:00:33.271000Z)
-  - TeSlaa will not suit up despite being fully healthy, with the recently added Cedrick Wilson likely to see snaps for head coach Dan Campbell against the Giants Monday night.
-  - Source: https://www.fantasypros.com/nfl/news/629784/isaac-teslaa-inactive-week-16.php
-- **Isiah Pacheco** — Isiah Pacheco (ankle) inactive for Week 16 (2026-12-29T00:00:33.257000Z)
-  - Pacheco will not suit up after carrying a questionable designation into Monday night, with Sione Vaki likely to slot in as RB2 behind superstar Jahmyr Gibbs in the Lions backfield against the Giants.
-  - Source: https://www.fantasypros.com/nfl/news/629787/isiah-pacheco-ankle-inactive-week-16.php
-- **Isaac TeSlaa** — Isaac TeSlaa - Won't play Monday (2026-12-28T23:59:11Z)
-  - It looked like TeSlaa and the other Lions pass catchers were lined up for elevated roles Monday, but Amon-Ra St. Brown is active and will play through a fractured rib that he suffered in Week 15 against the Vikings. It's the first time this season that TeSlaa is a healthy scratch, and the Lions will go with five active wide receivers in St. Brown, Jameson Williams, Tay Martin and practice-squad players Cedrick Wilson and Lucky Jackson. TeSlaa's next opportunity to play is Week 17 against the Bears on Sunday.
-- **Isiah Pacheco** — Isiah Pacheco - Inactive again (2026-12-28T23:58:50Z)
-  - Pacheco now will miss a second consecutive contest due to an ankle injury, but three straight limited listings on practice reports during Week 16 prep may mean he's closing in on gaining clearance to rejoin the Lions backfield. In Pacheco's absence, Sione Vaki and Jacob Saylors will be the reserve RBs behind top option Jahmyr Gibbs.
-- **De'Zhaun Stribling** — De'Zhaun Stribling - Could practice Wednesday (2026-12-28T23:55:49Z)
-  - Stribling is in the final stages of his recovery from ankle surgery that he underwent in mid-September. He would need to be designated to return from injured reserve in order to be cleared to practice, and his participation levels during Week 17 prep would determine whether he is activated off IR ahead of Sunday's game against the Eagles. Stribling's return would be timely for the 13-2 49ers, given that top wide receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) did not play in the team's Week 16 loss to the Chiefs.
-- **Amon-Ra St. Brown** — Amon-Ra St. Brown (ribs) active for Week 16 (2026-12-28T23:50:33.080000Z)
-  - St. Brown is good to go after passing through pregame tests without any issues, boosting a Detroit passing attack that will look to take advantage of an injury-ravaged Giants secondary Monday night.
-  - Source: https://www.fantasypros.com/nfl/news/629781/amon-ra-st-brown-ribs-active-week-16.php
-- **Amon-Ra St. Brown** — Amon-Ra St. Brown - Active for Monday's game (2026-12-28T23:48:23Z)
-  - St. Brown didn't play after halftime of a Week 15 win at Minnesota due to a rib injury, which was revealed to be a broken rib by the wide receiver Thursday. At the same time, he relayed that his ability to play this week will depend on "pain tolerance," per Tim Twentyman of the Lions' official site, and St. Brown was capped to one limited walkthrough Saturday. Since then, Lisa Salters of ESPN reported Monday that St. Brown's status will come down to a game-time decision, before Tom Pelissero of Netflix noted that the wide receiver has a "good chance" to suit up. Now that St. Brown's availability has been confirmed for Week 16, there's a chance he may not be able to handle a full workload, but he nonetheless will be out there for QB Jared Goff and Detroit's offense.
-- **Lamar Jackson** — Lamar Jackson - Will miss final two games of 2026 (2026-12-28T23:47:21Z)
-  - Head coach Jesse Minter told reporters Monday that Jackson is progressing well in his rehab for his surgically repaired right thumb. However, with the Ravens eliminated from playoff contention, the team will opt to keep Jackson on the sidelines for the last two games of the season, so Jacoby Brissett figures to remain the starter while Joe Fagnano operates as the backup. The 2027 season will be the final year of Jackson's five-year, $260 million contract that he signed with Baltimore in April 2023.
-- **Daniel Jones** — Daniel Jones - Reverts to practice squad (2026-12-28T23:34:29Z)
-  - Jones was elevated to the Falcons' active roster and started in Sunday's 26-9 loss to the Buccaneers, and he finished that game having completed 20 of 31 passes for 196 yards and one interception. He's been named the starter for Week 17 against the Saints, and Atlanta could have its top two offensive players in Drake London (concussion) and Bijan Robinson (knee) for that contest.
-- **Quentin Johnston** — Quentin Johnston's Late-Season Breakout Makes Him a Top Pickup (2026-12-28T23:11:15Z)
-  - Source: https://www.rotoballer.com/player-news/quentin-johnstons-late-season-breakout-makes-him-a-top-pickup/2033460
-- **Dylan Sampson** — Dylan Sampson Remains a Streamer for Flex Spot in PPR Leagues (2026-12-28T23:03:15Z)
-  - Source: https://www.rotoballer.com/player-news/dylan-sampson-remains-a-streamer-for-flex-spot-in-ppr-leagues/2033458
-- **Malik Willis** — Malik Willis (groin/core) out for the remainder of 2026  (2026-12-28T22:50:32.613000Z)
-  - Willis was reportedly under evaluation as to whether or not he would finish out the season given his need for surgery at some point. With the Dolphins having lost to the Chargers and essentially securing them the No.1 overall pick, putting Willis on IR made the most sense for the team, helping further ensure their draft status.
-  - Source: https://www.fantasypros.com/nfl/news/629772/malik-willis-groincore-out-remainder-2026.php
-- **Ryan Flournoy** — Ryan Flournoy a Top Pickup for Fantasy Managers in Week 17 (2026-12-28T22:48:20Z)
-  - Source: https://www.rotoballer.com/player-news/ryan-flournoy-a-top-pickup-for-fantasy-managers-in-week-17/2033456
-- **Amon-Ra St. Brown** — Amon-Ra St. Brown - Has chance to play Monday (2026-12-28T22:32:55Z)
-  - St. Brown officially is listed as questionable for the contest, and ultimately his active status likely hinges on a setback-free warmup. In any case, those who have been waiting on the Week 16 availability of the star wideout (who reportedly is pushing to play) before making a final lineup decision still will need to check back in about 90 minutes before Monday's 8:15 p.m. ET kickoff, at which point the Lions' inactive list will be posted.
-- **J.J. McCarthy** — J.J. McCarthy Evaluated for a Concussion, Cleared to Return (2026-12-28T22:16:16Z)
-  - Source: https://www.rotoballer.com/player-news/j-j-mccarthy-cleared-of-concussion-after-hard-hit/2033434
-- **Malik Willis** — Malik Willis - Done for 2026 (2026-12-28T22:05:08Z)
-  - Willis started in each of the Dolphins' last two games -- including Sunday's 22-20 loss to the Chargers -- following a five-game stint on injured reserve. Head coach Jeff Hafley noted earlier Monday that there would a discussion around the fifth-year quarterback's availability for the last two contests of the 2026 season, per C. Isaiah Smalls II of the Miami Herald, and that discussion has led to the decision to address Willis' lingering groin/core injury with surgery. Kyle McCord figures to be Miami's starter for the team's final two games of the regular season, beginning in Week 17 against the Bills on Jan. 3. Willis will finish his first campaign with the Dolphins having completed 58.1 percent of his passes for 1,739 yards, seven touchdowns and eight interceptions while turning 43 carries into 270 yards and three scores across 10 games.
-- **Mason Rudolph** — Mason Rudolph - Expected to return this season (2026-12-28T21:58:21Z)
-  - Though confirmed by McCarthy, it's still unclear what the timetable is for Rudolph to return from a Grade 3 hamstring strain he sustained in Week 15 versus the Ravens. The Steelers have yet to clinch a playoff spot but sit as a wild-card team through Week 16, with two games remaining in the regular season. Drew Allar is currently in line to start while Rudolph remains out.
-- **Carson Beck** — Carson Beck - Confirmed starter for Week 17 (2026-12-28T21:39:24Z)
-  - Beck struggled during the Cardinals' 41-16 loss to the Saints in Week 16, when he completed 15 of 32 passes for 146 yards and three interceptions while adding four carries for 22 yards and a lost fumble. It was a step back from his performance against the Jets in Week 15, but the Cardinals will keep the rookie third-rounder under center for Week 17 even if Kedon Slovis (abdomen) is available for that contest.
-- **Anthony Richardson Sr.** — Anthony Richardson Sr. to remain starting quarterback (2026-12-28T20:30:31.554000Z)
-  - Richardson Sr. will look to take advantage of an opportunity to secure a spot on the Colts roster for the 2027 season while also putting a dismal Week 16 performance in the rearview mirror that saw the athletic quarterback account for five turnovers against the Bengals.
-  - Source: https://www.fantasypros.com/nfl/news/629747/anthony-richardson-sr-to-remain-starting-quarterback.php
-- **Joe Burrow** — Joe Burrow Estimated as a Full Participant on Monday (2026-12-28T20:24:21Z)
-  - Source: https://www.rotoballer.com/player-news/joe-burrow-estimated-as-a-full-participant-on-monday/2033400
-- **Tyler Shough** — Tyler Shough (shoulder) will not play in Week 17 (2026-12-28T20:20:31.385000Z)
-  - Shough will remain sidelined for a fifth consecutive game for head coach Kellen Moore as he continues to work through the shoulder injury, with Spencer Rattler to once again start behind center Sunday against the Falcons.
-  - Source: https://www.fantasypros.com/nfl/news/629746/tyler-shough-shoulder-will-not-play-week-17.php
-- **Chase Brown** — Chase Brown Estimated as a Full Participant on Monday (2026-12-28T20:16:15Z)
-  - Source: https://www.rotoballer.com/player-news/joe-burrow-chase-brown-estimated-as-full-participants-monday/2033373
