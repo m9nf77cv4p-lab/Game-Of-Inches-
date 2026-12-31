@@ -23145,7 +23145,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-31T01:44:23Z",
-    "source_fingerprint": "3ea0a56b8706a17ade285eb8e061f0b07efbf4adb8c511ef70f2f0bdafeb4b1e"
+    "last_changed_at": "2026-12-31T16:45:40Z",
+    "source_fingerprint": "0bc6b2296fd53e3a0b25b0c536e4ab6117a2346b80e25bd71663bf0b92fb7ba7"
   },
   "teams": [
     {
