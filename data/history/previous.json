@@ -21465,7 +21465,7 @@
       ],
       "first_name": "Tyler",
       "full_name": "Tyler Shough",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Shough",
       "nfl_team": "NO",
       "player_id": "12545",
@@ -22560,7 +22560,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -23145,7 +23145,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -23370,7 +23370,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -23490,7 +23490,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Stevenson",
       "nfl_team": "NE",
       "player_id": "7611",
@@ -24330,7 +24330,7 @@
       ],
       "first_name": "Bijan",
       "full_name": "Bijan Robinson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Robinson",
       "nfl_team": "ATL",
       "player_id": "9509",
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-30T15:00:34Z",
-    "source_fingerprint": "7044a08f4d9270c24629c2cafd17ba88e1d650a24590c573bb0be4ff86050400"
+    "last_changed_at": "2026-12-30T21:13:16Z",
+    "source_fingerprint": "1861c9f36962df42bca96c5239f7f1fd5154cb22dcf375fd894810cac53df61b"
   },
   "teams": [
     {
