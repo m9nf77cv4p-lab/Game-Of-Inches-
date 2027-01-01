@@ -9894,7 +9894,7 @@
           "11560",
           "9509",
           "7588",
-          "6786",
+          "11620",
           "8137",
           "7564",
           "1466",
@@ -10924,13 +10924,13 @@
         "roster_id": 2,
         "starters": [
           "11560",
-          "11576",
+          "9509",
           "7588",
-          "6786",
+          "11620",
           "8137",
           "7564",
           "1466",
-          "7543",
+          "8112",
           "6770",
           "5119",
           "SEA"
@@ -21615,7 +21615,7 @@
       ],
       "first_name": "Carnell",
       "full_name": "Carnell Tate",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Tate",
       "nfl_team": "TEN",
       "player_id": "13279",
@@ -23070,7 +23070,7 @@
       ],
       "first_name": "CeeDee",
       "full_name": "CeeDee Lamb",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Lamb",
       "nfl_team": "DAL",
       "player_id": "6786",
@@ -23370,7 +23370,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -23565,7 +23565,7 @@
       ],
       "first_name": "Drake",
       "full_name": "Drake London",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "London",
       "nfl_team": "ATL",
       "player_id": "8112",
@@ -24676,8 +24676,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2027-01-01T10:40:36Z",
-    "source_fingerprint": "5679cb1d26a0e5dd1bacd108ad1d82e8d1f5d4f6a8d4518a6c46ed769d5a2ce6"
+    "last_changed_at": "2027-01-01T18:33:05Z",
+    "source_fingerprint": "5478dc075f9e3688ba29f9baea1099c076501490c5c76d3bdfcb81e460e82c36"
   },
   "teams": [
     {
@@ -24799,7 +24799,7 @@
       ],
       "reserve_ids": [
         "13279",
-        "7600",
+        "6786",
         "9484"
       ],
       "roster_id": 2,
@@ -24820,13 +24820,13 @@
       },
       "starter_ids": [
         "11560",
-        "11576",
+        "9509",
         "7588",
-        "6786",
+        "11620",
         "8137",
         "7564",
         "1466",
-        "7543",
+        "8112",
         "6770",
         "5119",
         "SEA"
@@ -32634,7 +32634,52 @@
         "waiver_budget": []
       }
     ],
-    "17": [],
+    "17": [
+      {
+        "adds": {
+          "1945": 2
+        },
+        "consenter_ids": null,
+        "created": 1798825146957,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          2
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798825146957,
+        "transaction_id": "1444781018966941696",
+        "type": "commissioner",
+        "waiver_budget": []
+      },
+      {
+        "adds": null,
+        "consenter_ids": [
+          2
+        ],
+        "created": 1798823103743,
+        "creator": "570013411380367360",
+        "draft_picks": [],
+        "drops": {
+          "1945": 2
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          2
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798823103743,
+        "transaction_id": "1444772449106272256",
+        "type": "free_agent",
+        "waiver_budget": []
+      }
+    ],
     "18": [],
     "2": [
       {
