@@ -1,36 +1,18 @@
 {
-  "last_checked_at": "2027-01-01T02:54:43Z",
+  "last_checked_at": "2027-01-01T10:40:39Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 299,
   "new_story_ids": [
-    "nfl|11435|rotowire|656213|1798761886000",
-    "nfl|11579|rotoballer|232612|1798744872000",
-    "nfl|12495|rotowire|656190|1798755199000",
-    "nfl|12529|rotowire|656197|1798756411000",
-    "nfl|12530|rotowire|656195|1798756034000",
-    "nfl|13150|rotowire|656220|1798763780000",
-    "nfl|13279|rotowire|656201|1798757422000",
-    "nfl|13305|rotowire|656196|1798756395000",
-    "nfl|13394|rotowire|656193|1798755623000",
-    "nfl|13413|rotowire|656221|1798764036000",
-    "nfl|13414|rotoballer|232609|1798742594000",
-    "nfl|13414|rotowire|656209|1798760479000",
-    "nfl|13417|rotowire|656214|1798762356000",
-    "nfl|1945|rotowire|656223|1798764533000",
-    "nfl|2216|rotoballer|232610|1798743613000",
-    "nfl|2449|rotoballer|232604|1798737372000",
-    "nfl|4034|fantasy_pros|630342|1798760415010",
-    "nfl|4034|rotowire|656200|1798756953000",
-    "nfl|4034|rotowire|656205|1798759516000",
-    "nfl|5850|rotoballer|232607|1798741212000",
-    "nfl|5850|rotowire|656192|1798755345000",
-    "nfl|5872|rotoballer|232611|1798744394000",
-    "nfl|7547|rotowire|656198|1798756519000",
-    "nfl|8130|rotoballer|232614|1798752433000",
-    "nfl|8130|rotowire|656194|1798755970000",
-    "nfl|9502|rotowire|656202|1798757837000",
-    "nfl|9753|rotoballer|232613|1798746913000",
-    "nfl|9753|rotowire|656211|1798761627000"
+    "nfl|13301|rotoballer|232617|1798756331000",
+    "nfl|3198|rotowire|656266|1798782529000",
+    "nfl|3257|rotowire|656269|1798783726000",
+    "nfl|4147|rotowire|656271|1798784396000",
+    "nfl|5995|rotowire|656270|1798784150000",
+    "nfl|6770|rotowire|656261|1798781656000",
+    "nfl|6801|rotowire|656264|1798782262000",
+    "nfl|7564|rotowire|656263|1798781976000",
+    "nfl|9224|rotowire|656268|1798783360000",
+    "nfl|9997|rotowire|656267|1798782906000"
   ],
   "schema_version": 1,
   "source": {
@@ -41,10 +23,190 @@
   },
   "stories": [
     {
-      "analysis": "Boswell was also limited Wednesday due to the illness. At this point there isn't any indication that the veteran kicker is trending toward missing Sunday's tilt against the Titans, but he could take an injury designation into the weekend if he doesn't get back to full practice participation Friday. Boswell hasn't missed a regular-season game since the 2022 campaign.",
+      "analysis": "Perine led the Bengals in rushing yards and doubled up backfield mate Chase Brown in carries, but that didn't amount to much on a night when the Ravens' run defense was effective and Cincinnati's air attack took center stage. Perine was coming off a career-best tally of 166 scrimmage yards in the Week 16 win over the Colts, so Thursday's downturn was particularly pronounced. The veteran back is likely to see a relatively light workload in the Week 18 regular-season finale at home against the Browns on Sunday, Jan. 10.",
+      "description": "Perine rushed eight times for 22 yards and brought in three of four targets for 13 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+      "metadata": {
+        "analysis": "Perine led the Bengals in rushing yards and doubled up backfield mate Chase Brown in carries, but that didn't amount to much on a night when the Ravens' run defense was effective and Cincinnati's air attack took center stage. Perine was coming off a career-best tally of 166 scrimmage yards in the Week 16 win over the Colts, so Thursday's downturn was particularly pronounced. The veteran back is likely to see a relatively light workload in the Week 18 regular-season finale at home against the Browns on Sunday, Jan. 10.",
+        "description": "Perine rushed eight times for 22 yards and brought in three of four targets for 13 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+        "title": "Samaje Perine - Lackluster encore in OT win",
+        "topic_id": "1444611439972081667"
+      },
+      "nfl_team": "CIN",
+      "player_id": "4147",
+      "player_name": "Samaje Perine",
+      "position": "RB",
+      "published": 1798784396000,
+      "source": "rotowire",
+      "source_key": "656271",
+      "story_id": "nfl|4147|rotowire|656271|1798784396000",
+      "title": "Samaje Perine - Lackluster encore in OT win",
+      "url": null
+    },
+    {
+      "analysis": "Hill had outshined backfield mate Derrick Henry on multiple occasions this season coming into Thursday, most recently in a Week 16 overtime win over the Browns on Sunday. However, Henry enjoyed a resurgence with a 109-yard, two-TD performance, leaving Hill in more of his customary complementary/pass-catching role. The speedy veteran particularly excelled in the latter capacity, tying his season high in receptions and setting a new high-water mark in receiving yards as well. Hill should be in line for a solid role again in the Week 18 regular-season finale at home against the Steelers on Sunday, Jan. 10.",
+      "description": "Hill rushed 10 times for 37 yards and brought in all six targets for 53 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+      "metadata": {
+        "analysis": "Hill had outshined backfield mate Derrick Henry on multiple occasions this season coming into Thursday, most recently in a Week 16 overtime win over the Browns on Sunday. However, Henry enjoyed a resurgence with a 109-yard, two-TD performance, leaving Hill in more of his customary complementary/pass-catching role. The speedy veteran particularly excelled in the latter capacity, tying his season high in receptions and setting a new high-water mark in receiving yards as well. Hill should be in line for a solid role again in the Week 18 regular-season finale at home against the Steelers on Sunday, Jan. 10.",
+        "description": "Hill rushed 10 times for 37 yards and brought in all six targets for 53 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+        "title": "Justice Hill - Back in complementary role Thursday",
+        "topic_id": "1444610181043326976"
+      },
+      "nfl_team": "BAL",
+      "player_id": "5995",
+      "player_name": "Justice Hill",
+      "position": "RB",
+      "published": 1798784150000,
+      "source": "rotowire",
+      "source_key": "656270",
+      "story_id": "nfl|5995|rotowire|656270|1798784150000",
+      "title": "Justice Hill - Back in complementary role Thursday",
+      "url": null
+    },
+    {
+      "analysis": "Brissett navigated four sacks to post his second-highest passing yardage total of the campaign and generate a season-best 74.2 percent completion rate. The veteran signal-caller's one touchdown pass went to practice squad call-up Gage Larvadain from 22 yards out in the third quarter, and Brissett's lost fumble on a snap with a minute remaining in regulation likely cost the Ravens a victory since it came with the game knotted at 30-30 and at the Bengals' 29-yard line. Brissett may cede some snaps or perhaps even a start outright to Joe Fagnano in Baltimore's Week 18 finale at home against the Steelers.",
+      "description": "Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble.",
+      "metadata": {
+        "analysis": "Brissett navigated four sacks to post his second-highest passing yardage total of the campaign and generate a season-best 74.2 percent completion rate. The veteran signal-caller's one touchdown pass went to practice squad call-up Gage Larvadain from 22 yards out in the third quarter, and Brissett's lost fumble on a snap with a minute remaining in regulation likely cost the Ravens a victory since it came with the game knotted at 30-30 and at the Bengals' 29-yard line. Brissett may cede some snaps or perhaps even a start outright to Joe Fagnano in Baltimore's Week 18 finale at home against the Steelers.",
+        "description": "Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble.",
+        "title": "Jacoby Brissett - Productive in Week 17 OT loss",
+        "topic_id": "1444607664892940288"
+      },
+      "nfl_team": "BAL",
+      "player_id": "3257",
+      "player_name": "Jacoby Brissett",
+      "position": "QB",
+      "published": 1798783726000,
+      "source": "rotowire",
+      "source_key": "656269",
+      "story_id": "nfl|3257|rotowire|656269|1798783726000",
+      "title": "Jacoby Brissett - Productive in Week 17 OT loss",
+      "url": null
+    },
+    {
+      "analysis": "Making his return from a one-game absence due to an ankle injury, Brown still played second fiddle to Samaje Perine, who'd navigated a knee injury during the short week. However, the two backs combined for just 12 carries on a night when the Bengals' passing game took on even more of a pivotal role than usual, which did afford Brown his highest reception and target totals since Week 11. Brown is likely headed for scant opportunity again in the Bengals' Week 18 regular-season finale at home against the Browns.",
+      "description": "Brown rushed four times for 12 yards and brought in five of six targets for 30 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+      "metadata": {
+        "analysis": "Making his return from a one-game absence due to an ankle injury, Brown still played second fiddle to Samaje Perine, who'd navigated a knee injury during the short week. However, the two backs combined for just 12 carries on a night when the Bengals' passing game took on even more of a pivotal role than usual, which did afford Brown his highest reception and target totals since Week 11. Brown is likely headed for scant opportunity again in the Bengals' Week 18 regular-season finale at home against the Browns.",
+        "description": "Brown rushed four times for 12 yards and brought in five of six targets for 30 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+        "title": "Chase Brown - Quiet night in return",
+        "topic_id": "1444607664842608640"
+      },
+      "nfl_team": "CIN",
+      "player_id": "9224",
+      "player_name": "Chase Brown",
+      "position": "RB",
+      "published": 1798783360000,
+      "source": "rotowire",
+      "source_key": "656268",
+      "story_id": "nfl|9224|rotowire|656268|1798783360000",
+      "title": "Chase Brown - Quiet night in return",
+      "url": null
+    },
+    {
+      "analysis": "Flowers contributed chunk plays through both the ground and air in the wild overtime loss, on his way to setting the pace for the Ravens in receptions, receiving yards and targets. The star speedster now has a trio of 100-yard efforts in the last five games, and he's up to a career-best 1,222 receiving yards and is just three catches short of setting a new career high heading into the Week 18 regular-season finale at home against the Steelers.",
+      "description": "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+      "metadata": {
+        "analysis": "Flowers contributed chunk plays through both the ground and air in the wild overtime loss, on his way to setting the pace for the Ravens in receptions, receiving yards and targets. The star speedster now has a trio of 100-yard efforts in the last five games, and he's up to a career-best 1,222 receiving yards and is just three catches short of setting a new career high heading into the Week 18 regular-season finale at home against the Steelers.",
+        "description": "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+        "title": "Zay Flowers - Records 159 scrimmage yards in loss",
+        "topic_id": "1444605147748511744"
+      },
+      "nfl_team": "BAL",
+      "player_id": "9997",
+      "player_name": "Zay Flowers",
+      "position": "WR",
+      "published": 1798782906000,
+      "source": "rotowire",
+      "source_key": "656267",
+      "story_id": "nfl|9997|rotowire|656267|1798782906000",
+      "title": "Zay Flowers - Records 159 scrimmage yards in loss",
+      "url": null
+    },
+    {
+      "analysis": "After an utterly forgettable Week 16 in which he netted just 24 yards on 17 carries and lost a fumble that was returned for a touchdown, Henry bounced back with his second-highest rushing yardage total of the season and best since way back in Week 1. He also produced his fourth multi-TD effort of the campaign on the ground via nine- and 17-yard scoring runs in the first half. Henry filled more of a clear-cut lead-back role Thursday while outpacing Justice Hill by six carries and 72 rushing yards, and the two backs should remain involved in the Week 18 regular-season finale at home against the Steelers.",
+      "description": "Henry rushed 16 times for 109 yards and two touchdowns and brought in his sole target for eight yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+      "metadata": {
+        "analysis": "After an utterly forgettable Week 16 in which he netted just 24 yards on 17 carries and lost a fumble that was returned for a touchdown, Henry bounced back with his second-highest rushing yardage total of the season and best since way back in Week 1. He also produced his fourth multi-TD effort of the campaign on the ground via nine- and 17-yard scoring runs in the first half. Henry filled more of a clear-cut lead-back role Thursday while outpacing Justice Hill by six carries and 72 rushing yards, and the two backs should remain involved in the Week 18 regular-season finale at home against the Steelers.",
+        "description": "Henry rushed 16 times for 109 yards and two touchdowns and brought in his sole target for eight yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+        "title": "Derrick Henry - Breaks slump with two-TD night",
+        "topic_id": "1444602631610716160"
+      },
+      "nfl_team": "BAL",
+      "player_id": "3198",
+      "player_name": "Derrick Henry",
+      "position": "RB",
+      "published": 1798782529000,
+      "source": "rotowire",
+      "source_key": "656266",
+      "story_id": "nfl|3198|rotowire|656266|1798782529000",
+      "title": "Derrick Henry - Breaks slump with two-TD night",
+      "url": null
+    },
+    {
+      "analysis": "Higgins was overshadowed by the 185-yard, three-touchdown night fellow wideout Ja'Marr Chase put together, but the former still found his way to a rewarding fantasy night that included his fourth 100-yard tally of the season. Higgins' target total was his second highest of the campaign as well, and the veteran wideout heads into the Week 18 regular-season finale against the Browns needing just three receptions to eclipse the career-high 74 he posted in both 2021 and 2022.",
+      "description": "Higgins secured seven of 13 targets for 106 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+      "metadata": {
+        "analysis": "Higgins was overshadowed by the 185-yard, three-touchdown night fellow wideout Ja'Marr Chase put together, but the former still found his way to a rewarding fantasy night that included his fourth 100-yard tally of the season. Higgins' target total was his second highest of the campaign as well, and the veteran wideout heads into the Week 18 regular-season finale against the Browns needing just three receptions to eclipse the career-high 74 he posted in both 2021 and 2022.",
+        "description": "Higgins secured seven of 13 targets for 106 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+        "title": "Tee Higgins - Eclipses century mark in OT win",
+        "topic_id": "1444602631547801600"
+      },
+      "nfl_team": "CIN",
+      "player_id": "6801",
+      "player_name": "Tee Higgins",
+      "position": "WR",
+      "published": 1798782262000,
+      "source": "rotowire",
+      "source_key": "656264",
+      "story_id": "nfl|6801|rotowire|656264|1798782262000",
+      "title": "Tee Higgins - Eclipses century mark in OT win",
+      "url": null
+    },
+    {
+      "analysis": "Chase repeatedly bedeviled the Ravens secondary in the wild, division-clinching victory, striking for touchdown catches of 13, seven and five yards in regulation. The star wideout also atoned for a drop of a perfectly thrown Joe Burrow pass deep down the middle on the first play of overtime by recording 13- and 31-yard gains on his final two catches of the night later in the drive. Chase's reception total tied a season high, while both his yardage and target tallies qualified as his second highest of the campaign. Chase will take a 115-1,512-12 receiving line into the Week 18 regular-season home finale against the Browns.",
+      "description": "Chase brought in 12 of 20 targets for 185 yards and three touchdowns in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+      "metadata": {
+        "analysis": "Chase repeatedly bedeviled the Ravens secondary in the wild, division-clinching victory, striking for touchdown catches of 13, seven and five yards in regulation. The star wideout also atoned for a drop of a perfectly thrown Joe Burrow pass deep down the middle on the first play of overtime by recording 13- and 31-yard gains on his final two catches of the night later in the drive. Chase's reception total tied a season high, while both his yardage and target tallies qualified as his second highest of the campaign. Chase will take a 115-1,512-12 receiving line into the Week 18 regular-season home finale against the Browns.",
+        "description": "Chase brought in 12 of 20 targets for 185 yards and three touchdowns in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+        "title": "Ja'Marr Chase - Three TDs in memorable night",
+        "topic_id": "1444601372577112064"
+      },
+      "nfl_team": "CIN",
+      "player_id": "7564",
+      "player_name": "Ja'Marr Chase",
+      "position": "WR",
+      "published": 1798781976000,
+      "source": "rotowire",
+      "source_key": "656263",
+      "story_id": "nfl|7564|rotowire|656263|1798781976000",
+      "title": "Ja'Marr Chase - Three TDs in memorable night",
+      "url": null
+    },
+    {
+      "analysis": "The extra period afforded Burrow the opportunity to become the fourth quarterback in NFL history to throw for 400-plus yards four times in one season. The prolific signal-caller was busy right from the jump, firing a 13-yard touchdown pass to Ja'Marr Chase to open the scoring and subsequently connecting with his star wideout from seven and five yards out in the second and fourth quarters, respectively. The latter scoring strike knotted the game at 30, and Burrow then clinched the Bengals' first division crown since 2022 with an eight-yard TD toss to Andrei Iosivas in overtime. With the division crown now in hand, it remains to be seen how much Burrow plays in the Week 18 regular-season finale at home against the Browns.",
+      "description": "Burrow completed 36 of 59 passes for 410 yards with four touchdowns and no interceptions and rushed once for two yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+      "metadata": {
+        "analysis": "The extra period afforded Burrow the opportunity to become the fourth quarterback in NFL history to throw for 400-plus yards four times in one season. The prolific signal-caller was busy right from the jump, firing a 13-yard touchdown pass to Ja'Marr Chase to open the scoring and subsequently connecting with his star wideout from seven and five yards out in the second and fourth quarters, respectively. The latter scoring strike knotted the game at 30, and Burrow then clinched the Bengals' first division crown since 2022 with an eight-yard TD toss to Andrei Iosivas in overtime. With the division crown now in hand, it remains to be seen how much Burrow plays in the Week 18 regular-season finale at home against the Browns.",
+        "description": "Burrow completed 36 of 59 passes for 410 yards with four touchdowns and no interceptions and rushed once for two yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+        "title": "Joe Burrow - Reaches milestone in division-clinching win",
+        "topic_id": "1444598856170876928"
+      },
+      "nfl_team": "CIN",
+      "player_id": "6770",
+      "player_name": "Joe Burrow",
+      "position": "QB",
+      "published": 1798781656000,
+      "source": "rotowire",
+      "source_key": "656261",
+      "story_id": "nfl|6770|rotowire|656261|1798781656000",
+      "title": "Joe Burrow - Reaches milestone in division-clinching win",
+      "url": null
+    },
+    {
+      "analysis": "Boswell also was limited Wednesday due to the illness. At this point there isn't any indication that the veteran kicker is trending toward missing Sunday's tilt against the Titans, but he could take an injury designation into the weekend if he doesn't get back to full practice participation Friday. Boswell hasn't missed a regular-season game since the 2022 campaign.",
       "description": "Boswell (illness) logged a limited practice Thursday, Teresa Varley of the Steelers' official site reports.",
       "metadata": {
-        "analysis": "Boswell was also limited Wednesday due to the illness. At this point there isn't any indication that the veteran kicker is trending toward missing Sunday's tilt against the Titans, but he could take an injury designation into the weekend if he doesn't get back to full practice participation Friday. Boswell hasn't missed a regular-season game since the 2022 campaign.",
+        "analysis": "Boswell also was limited Wednesday due to the illness. At this point there isn't any indication that the veteran kicker is trending toward missing Sunday's tilt against the Titans, but he could take an injury designation into the weekend if he doesn't get back to full practice participation Friday. Boswell hasn't missed a regular-season game since the 2022 campaign.",
         "description": "Boswell (illness) logged a limited practice Thursday, Teresa Varley of the Steelers' official site reports.",
         "title": "Chris Boswell - Limited again Thursday",
         "topic_id": "1444528385404444672"
@@ -340,6 +502,26 @@
       "story_id": "nfl|13305|rotowire|656196|1798756395000",
       "title": "Mike Washington - Misses practice again Thursday",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Washington Commanders wide receiver Antonio Williams could see an increased workload in Week 17 against the Jaguars. Williams, who returned from a meniscus injury just two weeks ago, hauled in five of six targets for 103 yards and a touchdown against the Vikings in Week 16 and finished as the WR9 with 18.8 half-PPR fantasy points. The rookie wide receiver ran only 22 routes in Week 16, which is moderately concerning. However, Stefon Diggs is listed as questionable with an illness, and both Treylon Burks and Brandon Aiyuk are already ruled out. If Diggs is ruled out, that leaves only Van Jefferson, Jaden Bradley, and Antonio Williams as the team's active wide receivers. The Commanders will face a Jacksonville defense that allows the eighth-most fantasy points to receivers, with 28.8 half-PPR fantasy points per game. RotoBaller has Williams ranked WR25 for Week 17, and he should be a solid flex option in most leagues.",
+      "metadata": {
+        "description": "Washington Commanders wide receiver Antonio Williams could see an increased workload in Week 17 against the Jaguars. Williams, who returned from a meniscus injury just two weeks ago, hauled in five of six targets for 103 yards and a touchdown against the Vikings in Week 16 and finished as the WR9 with 18.8 half-PPR fantasy points. The rookie wide receiver ran only 22 routes in Week 16, which is moderately concerning. However, Stefon Diggs is listed as questionable with an illness, and both Treylon Burks and Brandon Aiyuk are already ruled out. If Diggs is ruled out, that leaves only Van Jefferson, Jaden Bradley, and Antonio Williams as the team's active wide receivers. The Commanders will face a Jacksonville defense that allows the eighth-most fantasy points to receivers, with 28.8 half-PPR fantasy points per game. RotoBaller has Williams ranked WR25 for Week 17, and he should be a solid flex option in most leagues.",
+        "title": "Antonio Williams a Potential League-Winner in Week 17",
+        "topic_id": "1444569910301724672",
+        "url": "https://www.rotoballer.com/player-news/antonio-williams-a-league-winner-amidst-commanders-receiving-injuries/2035662"
+      },
+      "nfl_team": "WAS",
+      "player_id": "13301",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "published": 1798756331000,
+      "source": "rotoballer",
+      "source_key": "232617",
+      "story_id": "nfl|13301|rotoballer|232617|1798756331000",
+      "title": "Antonio Williams a Potential League-Winner in Week 17",
+      "url": "https://www.rotoballer.com/player-news/antonio-williams-a-league-winner-amidst-commanders-receiving-injuries/2035662"
     },
     {
       "analysis": "After missing his first game of the season last Sunday against Dallas, Hunter logged a trio of limited practice sessions this week. That's given him a chance to suit up Saturday, though his availability may not be known until inactives are announced about 90 minutes before the 4:30 PM ET start time. Hunter hasn't logged an offensive snap share above 29 percent this season, so his availability (or lack thereof) will primarily impact Jacksonville's secondary.",
@@ -762,10 +944,10 @@
       "url": null
     },
     {
-      "analysis": "After not practicing at all last week, Harris -- who last played in Week 13 -- has worked in a limited fashion ahead of Week 17 action, suggesting that he could return from a three-game absence on Saturday. If the wideout ends up active versus Kansas City, he'd only be worthy of lineup consideration in deeper leagues, while working alongside Ladd McConkey and Quentin Johnston. After being on the field for a season-high 98 percent of the Chargers' offensive snaps in a Week 10 win over the Ravens, Harris then saw his production and playing time decline since then, while playing under 70 percent of snaps in each of his last three contests and recording a 10-94-0 receiving line on 13 targets in that span.",
+      "analysis": "After not practicing at all last week, Harris -- who last played in Week 13 -- has worked in a limited fashion ahead of Week 17 action, suggesting that he could return from a three-game absence Saturday. If the wideout ends up active versus Kansas City, he'd be worthy of lineup consideration only in deeper leagues while working alongside Ladd McConkey and Quentin Johnston. After being on the field for a season-high 98 percent of the Chargers' offensive snaps in a Week 10 win over the Ravens, Harris then saw his production and playing time decline since then, while playing under 70 percent of snaps in each of his last three contests and recording a 10-94-0 line on 13 targets in that span.",
       "description": "Harris (back) is listed as questionable for Saturday's game against the Chiefs.",
       "metadata": {
-        "analysis": "After not practicing at all last week, Harris -- who last played in Week 13 -- has worked in a limited fashion ahead of Week 17 action, suggesting that he could return from a three-game absence on Saturday. If the wideout ends up active versus Kansas City, he'd only be worthy of lineup consideration in deeper leagues, while working alongside Ladd McConkey and Quentin Johnston. After being on the field for a season-high 98 percent of the Chargers' offensive snaps in a Week 10 win over the Ravens, Harris then saw his production and playing time decline since then, while playing under 70 percent of snaps in each of his last three contests and recording a 10-94-0 receiving line on 13 targets in that span.",
+        "analysis": "After not practicing at all last week, Harris -- who last played in Week 13 -- has worked in a limited fashion ahead of Week 17 action, suggesting that he could return from a three-game absence Saturday. If the wideout ends up active versus Kansas City, he'd be worthy of lineup consideration only in deeper leagues while working alongside Ladd McConkey and Quentin Johnston. After being on the field for a season-high 98 percent of the Chargers' offensive snaps in a Week 10 win over the Ravens, Harris then saw his production and playing time decline since then, while playing under 70 percent of snaps in each of his last three contests and recording a 10-94-0 line on 13 targets in that span.",
         "description": "Harris (back) is listed as questionable for Saturday's game against the Chiefs.",
         "title": "Tre' Harris - Questionable for Week 17",
         "topic_id": "1444461688307879936"
@@ -1209,10 +1391,10 @@
       "url": null
     },
     {
-      "analysis": "Tate also logged a DNP on Wednesday, so what the Titans' WR1 is able to do during Friday's session will be key with regard to his chances of suiting up Sunday against the Steelers. Tate is 68 yards shy of the 1,000-yard receiving mark ahead of Week 17 action, and that's a milestone that he's set his sights on surpassing down the stretch, per ESPN's  Turron Davenport.",
+      "analysis": "Tate also logged a DNP on Wednesday, so what the Titans' WR1 is able to do during Friday's session will be key with regard to his chances of suiting up Sunday against the Steelers. He's 68 yards shy of the 1,000-yard receiving mark ahead of Week 17 action, and that's a milestone that he's set his sights on surpassing down the stretch, per Turron Davenport of ESPN.com.",
       "description": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports.",
       "metadata": {
-        "analysis": "Tate also logged a DNP on Wednesday, so what the Titans' WR1 is able to do during Friday's session will be key with regard to his chances of suiting up Sunday against the Steelers. Tate is 68 yards shy of the 1,000-yard receiving mark ahead of Week 17 action, and that's a milestone that he's set his sights on surpassing down the stretch, per ESPN's  Turron Davenport.",
+        "analysis": "Tate also logged a DNP on Wednesday, so what the Titans' WR1 is able to do during Friday's session will be key with regard to his chances of suiting up Sunday against the Steelers. He's 68 yards shy of the 1,000-yard receiving mark ahead of Week 17 action, and that's a milestone that he's set his sights on surpassing down the stretch, per Turron Davenport of ESPN.com.",
         "description": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports.",
         "title": "Carnell Tate - Plans to work on the side Thursday",
         "topic_id": "1444415127330762752"
@@ -129549,146 +129731,6 @@
       "story_id": "nfl|11586|rotoballer|229302|1796208372000",
       "title": "Blake Corum Commanding Larger Share of Rams Backfield",
       "url": "https://www.rotoballer.com/player-news/blake-corum-commanding-larger-share-of-rams-backfield/2010199"
-    },
-    {
-      "analysis": null,
-      "description": "New England Patriots running back TreVeyon Henderson (illness) remains on injured reserve and isn't eligible to return until Week 15. The second-year back was averaging just 3.9 yards per carry before his absence, rushing for 203 yards and one touchdown in six games. Meanwhile, Rhamondre Stevenson is coming off a four-touchdown performance against the Los Angeles Chargers and has firmly established himself as New England's lead back. With no clear timetable for his return and little reason to expect a significant workload if he returns this season, Henderson can safely be dropped in redraft leagues.",
-      "metadata": {
-        "description": "New England Patriots running back TreVeyon Henderson (illness) remains on injured reserve and isn't eligible to return until Week 15. The second-year back was averaging just 3.9 yards per carry before his absence, rushing for 203 yards and one touchdown in six games. Meanwhile, Rhamondre Stevenson is coming off a four-touchdown performance against the Los Angeles Chargers and has firmly established himself as New England's lead back. With no clear timetable for his return and little reason to expect a significant workload if he returns this season, Henderson can safely be dropped in redraft leagues.",
-        "title": "TreVeyon Henderson Unlikely to Make Late-Season Fantasy Impact",
-        "topic_id": "1433882174557274112",
-        "url": "https://www.rotoballer.com/player-news/treveyon-henderson-unlikely-to-make-late-season-fantasy-impact/2010196"
-      },
-      "nfl_team": "NE",
-      "player_id": "12529",
-      "player_name": "TreVeyon Henderson",
-      "position": "RB",
-      "published": 1796207982000,
-      "source": "rotoballer",
-      "source_key": "229301",
-      "story_id": "nfl|12529|rotoballer|229301|1796207982000",
-      "title": "TreVeyon Henderson Unlikely to Make Late-Season Fantasy Impact",
-      "url": "https://www.rotoballer.com/player-news/treveyon-henderson-unlikely-to-make-late-season-fantasy-impact/2010196"
-    },
-    {
-      "analysis": null,
-      "description": "Pittsburgh Steelers wide receiver Michael Pittman Jr. caught one of two targets for seven yards in Friday's 27-5 win over Denver. In his first game back from a foot injury, the veteran played just 18 offensive snaps. Pittman had caught seven passes for 89 yards in three games before the injury. While his playing time should increase in the coming weeks, Pittsburgh attempted just 15 passes in Mason Rudolph's first start since taking over for Aaron Rodgers. Between his limited production when healthy and the uncertainty surrounding Pittsburgh's passing attack, Pittman can be dropped in most redraft leagues with the fantasy playoffs approaching.",
-      "metadata": {
-        "description": "Pittsburgh Steelers wide receiver Michael Pittman Jr. caught one of two targets for seven yards in Friday's 27-5 win over Denver. In his first game back from a foot injury, the veteran played just 18 offensive snaps. Pittman had caught seven passes for 89 yards in three games before the injury. While his playing time should increase in the coming weeks, Pittsburgh attempted just 15 passes in Mason Rudolph's first start since taking over for Aaron Rodgers. Between his limited production when healthy and the uncertainty surrounding Pittsburgh's passing attack, Pittman can be dropped in most redraft leagues with the fantasy playoffs approaching.",
-        "title": "Michael Pittman Jr. Struggling to Regain Fantasy Relevance",
-        "topic_id": "1433878399545270272",
-        "url": "https://www.rotoballer.com/player-news/michael-pittman-jr-struggling-to-regain-fantasy-relevance/2010187"
-      },
-      "nfl_team": "PIT",
-      "player_id": "6819",
-      "player_name": "Michael Pittman Jr.",
-      "position": "WR",
-      "published": 1796207356000,
-      "source": "rotoballer",
-      "source_key": "229299",
-      "story_id": "nfl|6819|rotoballer|229299|1796207356000",
-      "title": "Michael Pittman Jr. Struggling to Regain Fantasy Relevance",
-      "url": "https://www.rotoballer.com/player-news/michael-pittman-jr-struggling-to-regain-fantasy-relevance/2010187"
-    },
-    {
-      "analysis": null,
-      "description": "New York Jets wide receiver Omar Cooper Jr. (ankle, groin) has missed two straight games and will have another week to recover with the Jets on bye in Week 13. The rookie had consecutive 100-yard receiving games earlier this season and drew 11 targets against Kansas City in Week 9. Jets head coach Aaron Glenn is optimistic that Cooper will be back against Denver in Week 14, but fantasy managers fighting for a playoff spot may need help now. Cooper is worth holding in an available IR spot but can be dropped in most redraft leagues in favor of players who can contribute immediately.",
-      "metadata": {
-        "description": "New York Jets wide receiver Omar Cooper Jr. (ankle, groin) has missed two straight games and will have another week to recover with the Jets on bye in Week 13. The rookie had consecutive 100-yard receiving games earlier this season and drew 11 targets against Kansas City in Week 9. Jets head coach Aaron Glenn is optimistic that Cooper will be back against Denver in Week 14, but fantasy managers fighting for a playoff spot may need help now. Cooper is worth holding in an available IR spot but can be dropped in most redraft leagues in favor of players who can contribute immediately.",
-        "title": "Omar Cooper Jr. Running Out of Time to Make Fantasy Impact",
-        "topic_id": "1433878399549464576",
-        "url": "https://www.rotoballer.com/player-news/omar-cooper-jr-running-out-of-time-to-make-fantasy-impact/2010184"
-      },
-      "nfl_team": "NYJ",
-      "player_id": "13276",
-      "player_name": "Omar Cooper Jr.",
-      "position": "WR",
-      "published": 1796207120000,
-      "source": "rotoballer",
-      "source_key": "229300",
-      "story_id": "nfl|13276|rotoballer|229300|1796207120000",
-      "title": "Omar Cooper Jr. Running Out of Time to Make Fantasy Impact",
-      "url": "https://www.rotoballer.com/player-news/omar-cooper-jr-running-out-of-time-to-make-fantasy-impact/2010184"
-    },
-    {
-      "analysis": null,
-      "description": "New Orleans Saints running back Alvin Kamara's role has diminished since starter Travis Etienne Jr.'s return. Over the last three weeks, Kamara has had just three carries for five yards and a touchdown, plus five receptions for 24 yards and two touchdowns. Despite multiple touchdowns, the veteran has played just 18% of snaps during that span. In his 10th year, he is on pace for career lows in rush attempts (5.0), rush yards (16.2), and receptions (3.0). The team also lost starting quarterback Tyler Shough (shoulder), who has thrown to running backs at a high rate since entering the NFL. At this point, Kamara is not fantasy-relevant and should be dropped in all leagues.",
-      "metadata": {
-        "description": "New Orleans Saints running back Alvin Kamara's role has diminished since starter Travis Etienne Jr.'s return. Over the last three weeks, Kamara has had just three carries for five yards and a touchdown, plus five receptions for 24 yards and two touchdowns. Despite multiple touchdowns, the veteran has played just 18% of snaps during that span. In his 10th year, he is on pace for career lows in rush attempts (5.0), rush yards (16.2), and receptions (3.0). The team also lost starting quarterback Tyler Shough (shoulder), who has thrown to running backs at a high rate since entering the NFL. At this point, Kamara is not fantasy-relevant and should be dropped in all leagues.",
-        "title": "Alvin Kamara's Role Continues to Diminish in New Orleans",
-        "topic_id": "1433870849978429440",
-        "url": "https://www.rotoballer.com/player-news/alvin-kamaras-role-continues-to-diminish-in-new-orleans/2010171"
-      },
-      "nfl_team": "NO",
-      "player_id": "4035",
-      "player_name": "Alvin Kamara",
-      "position": "RB",
-      "published": 1796205582000,
-      "source": "rotoballer",
-      "source_key": "229296",
-      "story_id": "nfl|4035|rotoballer|229296|1796205582000",
-      "title": "Alvin Kamara's Role Continues to Diminish in New Orleans",
-      "url": "https://www.rotoballer.com/player-news/alvin-kamaras-role-continues-to-diminish-in-new-orleans/2010171"
-    },
-    {
-      "analysis": null,
-      "description": "According to ESPN's Jeremy Fowler, a source says it's a true 50/50 that wide receiver George Pickens will be with the Dallas Cowboys in 2027. Pickens is currently under the franchise tag this season and will be a free agent next season unless the team re-tags him or signs him. Fowler adds that Pickens loves it in Dallas and that the franchise tag would pay him $32.8 million. Fowler also says, \"Those in the market believe Pickens should surpass $30 million annually on a new deal.\" In 11 games this season, Pickens has hauled in 62 of 99 targets for 847 yards and six touchdowns, which is on a similar pace to his breakout 2025 season. While the Cowboys remain a great situation for Pickens from a fantasy perspective, with their hefty offensive contracts and defensive struggles, this situation will be one to monitor this offseason.",
-      "metadata": {
-        "description": "According to ESPN's Jeremy Fowler, a source says it's a true 50/50 that wide receiver George Pickens will be with the Dallas Cowboys in 2027. Pickens is currently under the franchise tag this season and will be a free agent next season unless the team re-tags him or signs him. Fowler adds that Pickens loves it in Dallas and that the franchise tag would pay him $32.8 million. Fowler also says, \"Those in the market believe Pickens should surpass $30 million annually on a new deal.\" In 11 games this season, Pickens has hauled in 62 of 99 targets for 847 yards and six touchdowns, which is on a similar pace to his breakout 2025 season. While the Cowboys remain a great situation for Pickens from a fantasy perspective, with their hefty offensive contracts and defensive struggles, this situation will be one to monitor this offseason.",
-        "title": "George Pickens Deemed \"50-50\" to Return to Dallas",
-        "topic_id": "1433870849986818048",
-        "url": "https://www.rotoballer.com/player-news/george-pickens-deemed-50-50-to-return-to-dallas/2010083"
-      },
-      "nfl_team": "DAL",
-      "player_id": "8137",
-      "player_name": "George Pickens",
-      "position": "WR",
-      "published": 1796205017000,
-      "source": "rotoballer",
-      "source_key": "229297",
-      "story_id": "nfl|8137|rotoballer|229297|1796205017000",
-      "title": "George Pickens Deemed \"50-50\" to Return to Dallas",
-      "url": "https://www.rotoballer.com/player-news/george-pickens-deemed-50-50-to-return-to-dallas/2010083"
-    },
-    {
-      "analysis": null,
-      "description": "Chicago Bears quarterback Caleb Williams is a \"slam dunk\" for a contract extension this offseason, according to ESPN's Jeremy Fowler. Although Williams currently has no agent, talks could be interesting, and the Bears understand his value and appear willing to pay. Over the last two seasons, Williams has completed 509 of 830 passes for 6,014 yards, 39 touchdowns, and 13 interceptions, leading the Bears to an 18-7 record when he starts. In 2025, Williams led the team to the divisional round with late-game heroics, and in 2026, he has been fantastic when healthy. While the team currently leads the NFC North, Williams will need to finish the season strong to \"break the bank\" and reset the quarterback market this offseason. Dynasty managers should expect Williams to remain with Chicago long-term and continue to be a QB1 option in fantasy.",
-      "metadata": {
-        "description": "Chicago Bears quarterback Caleb Williams is a \"slam dunk\" for a contract extension this offseason, according to ESPN's Jeremy Fowler. Although Williams currently has no agent, talks could be interesting, and the Bears understand his value and appear willing to pay. Over the last two seasons, Williams has completed 509 of 830 passes for 6,014 yards, 39 touchdowns, and 13 interceptions, leading the Bears to an 18-7 record when he starts. In 2025, Williams led the team to the divisional round with late-game heroics, and in 2026, he has been fantastic when healthy. While the team currently leads the NFC North, Williams will need to finish the season strong to \"break the bank\" and reset the quarterback market this offseason. Dynasty managers should expect Williams to remain with Chicago long-term and continue to be a QB1 option in fantasy.",
-        "title": "Caleb Williams Is a \"Slam Dunk\" to Receive a Contract Extension",
-        "topic_id": "1433865814410276864",
-        "url": "https://www.rotoballer.com/player-news/caleb-williams-is-a-slam-dunk-to-receive-a-contract-extension-this-offseason/2010078"
-      },
-      "nfl_team": "CHI",
-      "player_id": "11560",
-      "player_name": "Caleb Williams",
-      "position": "QB",
-      "published": 1796204227000,
-      "source": "rotoballer",
-      "source_key": "229295",
-      "story_id": "nfl|11560|rotoballer|229295|1796204227000",
-      "title": "Caleb Williams Is a \"Slam Dunk\" to Receive a Contract Extension",
-      "url": "https://www.rotoballer.com/player-news/caleb-williams-is-a-slam-dunk-to-receive-a-contract-extension-this-offseason/2010078"
-    },
-    {
-      "analysis": null,
-      "description": "Former Pittsburgh Steelers quarterback Aaron Rodgers expressed frustration with the coaching staff after the team's 27-6 Week 8 win over the Cleveland Browns. According to ESPN's Jeremy Fowler, Rodgers appeared disappointed after completing just 13 of 25 pass attempts, while the Steelers ran the ball 33 times. Fowler said Rodgers told several position coaches after the Cleveland win, \"It wasn't the offense he signed up to be part of.\" The Steelers decided to release the future Hall-of-Fame quarterback prior to their Week 12 victory over the Denver Broncos. Rodgers then blasted head coach Mike McCarthy on the Pat McAfee Show that Wednesday, completely blowing up over frustrations surrounding McCarthy and the offense. Rodgers remains a free agent and it's unclear at this time whether or not he will sign with a team in 2026.",
-      "metadata": {
-        "description": "Former Pittsburgh Steelers quarterback Aaron Rodgers expressed frustration with the coaching staff after the team's 27-6 Week 8 win over the Cleveland Browns. According to ESPN's Jeremy Fowler, Rodgers appeared disappointed after completing just 13 of 25 pass attempts, while the Steelers ran the ball 33 times. Fowler said Rodgers told several position coaches after the Cleveland win, \"It wasn't the offense he signed up to be part of.\" The Steelers decided to release the future Hall-of-Fame quarterback prior to their Week 12 victory over the Denver Broncos. Rodgers then blasted head coach Mike McCarthy on the Pat McAfee Show that Wednesday, completely blowing up over frustrations surrounding McCarthy and the offense. Rodgers remains a free agent and it's unclear at this time whether or not he will sign with a team in 2026.",
-        "title": "Aaron Rodgers Expressed Frustration After Week 8 Victory",
-        "topic_id": "1433863297706246144",
-        "url": "https://www.rotoballer.com/player-news/aaron-rodgers-expressed-frustration-with-coaching-staff-in-run-first-offense-after-week-8/2010074"
-      },
-      "nfl_team": null,
-      "player_id": "96",
-      "player_name": "Aaron Rodgers",
-      "position": "QB",
-      "published": 1796203522000,
-      "source": "rotoballer",
-      "source_key": "229294",
-      "story_id": "nfl|96|rotoballer|229294|1796203522000",
-      "title": "Aaron Rodgers Expressed Frustration After Week 8 Victory",
-      "url": "https://www.rotoballer.com/player-news/aaron-rodgers-expressed-frustration-with-coaching-staff-in-run-first-offense-after-week-8/2010074"
     }
   ]
 }
