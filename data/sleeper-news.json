@@ -1,101 +1,46 @@
 {
-  "last_checked_at": "2027-01-02T00:03:22Z",
+  "last_checked_at": "2027-01-02T05:55:01Z",
   "league_id": "1312075409780649984",
   "monitored_player_count": 299,
   "new_story_ids": [
-    "nfl|10213|rotoballer|232699|1798825931000",
-    "nfl|10236|fantasy_pros|630408|1798832722041",
-    "nfl|10236|rotowire|656295|1798830130000",
-    "nfl|11292|rotowire|656333|1798841571000",
-    "nfl|11435|rotoballer|232703|1798826717000",
-    "nfl|11564|rotoballer|232658|1798810573000",
-    "nfl|11565|rotowire|656325|1798840339000",
-    "nfl|11579|rotoballer|232664|1798812796000",
-    "nfl|11579|rotowire|656299|1798831419000",
-    "nfl|11584|rotoballer|232710|1798828156000",
-    "nfl|11603|rotoballer|232706|1798826412000",
-    "nfl|11604|rotoballer|232696|1798825788000",
-    "nfl|11624|fantasy_pros|630429|1798839322471",
-    "nfl|11624|rotowire|656313|1798837181000",
-    "nfl|11637|rotowire|656317|1798838160000",
-    "nfl|11786|rotoballer|232692|1798822456000",
-    "nfl|12474|rotoballer|232659|1798811225000",
-    "nfl|12474|rotowire|656300|1798834805000",
-    "nfl|12481|rotoballer|232677|1798818010000",
-    "nfl|12490|rotoballer|232684|1798821342000",
-    "nfl|12499|rotowire|656311|1798836981000",
-    "nfl|12514|rotoballer|232670|1798815674000",
-    "nfl|12527|rotoballer|232697|1798825698000",
-    "nfl|12529|rotoballer|232675|1798817174000",
-    "nfl|12534|rotoballer|232667|1798814898000",
-    "nfl|13150|rotowire|656342|1798843118000",
-    "nfl|13268|rotowire|656334|1798841686000",
-    "nfl|13269|rotoballer|232698|1798825572000",
-    "nfl|13293|rotowire|656336|1798842017000",
-    "nfl|13305|rotoballer|232672|1798816098000",
-    "nfl|13305|rotowire|656307|1798836438000",
-    "nfl|13317|rotoballer|232673|1798816811000",
-    "nfl|13346|fantasy_pros|630412|1798833921914",
-    "nfl|13346|rotowire|656294|1798829373000",
-    "nfl|13417|fantasy_pros|630441|1798843222662",
-    "nfl|13417|rotowire|656335|1798841720000",
-    "nfl|1479|rotowire|656361|1798846140000",
-    "nfl|1945|rotowire|656297|1798830582000",
-    "nfl|2133|rotoballer|232708|1798827195000",
-    "nfl|2133|rotowire|656303|1798835744000",
-    "nfl|2216|fantasy_pros|630440|1798842323921",
-    "nfl|2216|rotowire|656315|1798837364000",
-    "nfl|2216|rotowire|656326|1798840648000",
-    "nfl|3286|rotowire|656363|1798846428000",
-    "nfl|4034|fantasy_pros|630436|1798841722619",
-    "nfl|4034|rotowire|656309|1798836744000",
-    "nfl|4034|rotowire|656329|1798841179000",
-    "nfl|4037|rotoballer|232671|1798816153000",
-    "nfl|4147|fantasy_pros|630401|1798830921748",
-    "nfl|4892|rotoballer|232668|1798814821000",
-    "nfl|4943|rotoballer|232707|1798826900000",
-    "nfl|4983|fantasy_pros|630406|1798832121572",
-    "nfl|4983|rotowire|656293|1798828630000",
-    "nfl|5872|fantasy_pros|630438|1798842323936",
-    "nfl|5872|rotowire|656312|1798837059000",
-    "nfl|5872|rotowire|656327|1798840746000",
-    "nfl|5947|rotoballer|232686|1798822155000",
-    "nfl|6770|fantasy_pros|630405|1798831521699",
-    "nfl|6786|rotoballer|232700|1798825873000",
-    "nfl|6786|rotowire|656320|1798838896000",
-    "nfl|6801|fantasy_pros|630403|1798831521723",
-    "nfl|6804|rotoballer|232709|1798828031000",
-    "nfl|6806|rotoballer|232687|1798821972000",
-    "nfl|7523|rotoballer|232683|1798820532000",
-    "nfl|7525|fantasy_pros|630428|1798839322486",
-    "nfl|7525|rotoballer|232694|1798824733000",
-    "nfl|7525|rotowire|656318|1798838389000",
-    "nfl|7553|rotowire|656292|1798828285000",
-    "nfl|7564|fantasy_pros|630404|1798831521712",
-    "nfl|7600|rotoballer|232665|1798813394000",
-    "nfl|7600|rotowire|656296|1798830501000",
-    "nfl|7611|rotoballer|232711|1798828712000",
-    "nfl|7611|rotowire|656328|1798841086000",
-    "nfl|7839|fantasy_pros|630392|1798828521528",
-    "nfl|7839|rotowire|656330|1798841191000",
-    "nfl|8111|rotoballer|232676|1798817411000",
-    "nfl|8112|rotoballer|232657|1798810099000",
-    "nfl|8130|rotowire|656321|1798838992000",
-    "nfl|8134|rotowire|656316|1798837825000",
-    "nfl|8180|rotowire|656322|1798839315000",
-    "nfl|9221|rotowire|656298|1798831136000",
-    "nfl|9221|rotowire|656301|1798834936000",
-    "nfl|9221|rotowire|656314|1798837270000",
-    "nfl|9224|fantasy_pros|630402|1798830921930",
-    "nfl|9480|rotoballer|232689|1798822332000",
-    "nfl|9487|rotoballer|232688|1798821893000",
-    "nfl|9488|rotoballer|232704|1798826593000",
-    "nfl|9502|rotoballer|232661|1798811412000",
-    "nfl|9502|rotowire|656323|1798839426000",
-    "nfl|9506|rotoballer|232669|1798815373000",
-    "nfl|9753|rotoballer|232702|1798826771000",
-    "nfl|9753|rotoballer|232705|1798826533000",
-    "nfl|9753|rotowire|656324|1798839511000"
+    "nfl|11562|rotoballer|232737|1798837931000",
+    "nfl|11565|rotoballer|232725|1798832774000",
+    "nfl|11576|rotoballer|232754|1798843491000",
+    "nfl|11579|rotoballer|232738|1798838472000",
+    "nfl|11583|rotoballer|232747|1798840698000",
+    "nfl|11632|rotoballer|232751|1798842911000",
+    "nfl|11646|rotoballer|232757|1798844412000",
+    "nfl|12474|rotoballer|232726|1798833433000",
+    "nfl|12482|rotoballer|232715|1798831455000",
+    "nfl|12501|rotoballer|232713|1798829832000",
+    "nfl|12504|rotowire|656435|1798858627000",
+    "nfl|12506|rotoballer|232753|1798843211000",
+    "nfl|12526|rotoballer|232752|1798842611000",
+    "nfl|13150|rotoballer|232722|1798832356000",
+    "nfl|13274|rotoballer|232743|1798840272000",
+    "nfl|13281|rotoballer|232745|1798840571000",
+    "nfl|13287|rotoballer|232756|1798844232000",
+    "nfl|13289|rotoballer|232736|1798837092000",
+    "nfl|13294|rotoballer|232718|1798831993000",
+    "nfl|13349|rotoballer|232721|1798832411000",
+    "nfl|13414|rotowire|656427|1798857730000",
+    "nfl|13417|rotoballer|232727|1798833913000",
+    "nfl|4039|rotoballer|232712|1798830072000",
+    "nfl|5022|rotoballer|232717|1798832055000",
+    "nfl|5846|rotoballer|232742|1798839671000",
+    "nfl|5850|rotoballer|232735|1798837151000",
+    "nfl|6797|rotoballer|232759|1798845611000",
+    "nfl|7002|rotoballer|232749|1798841661000",
+    "nfl|7021|rotoballer|232740|1798838897000",
+    "nfl|7543|rotoballer|232741|1798839256000",
+    "nfl|7594|rotoballer|232746|1798840374000",
+    "nfl|7600|rotoballer|232748|1798840974000",
+    "nfl|8137|rotoballer|232731|1798835958000",
+    "nfl|8144|rotoballer|232744|1798840156000",
+    "nfl|8148|rotoballer|232755|1798843871000",
+    "nfl|8167|rotoballer|232714|1798830971000",
+    "nfl|8228|rotoballer|232739|1798838309000",
+    "nfl|9225|rotoballer|232719|1798831872000"
   ],
   "schema_version": 1,
   "source": {
@@ -105,6 +50,46 @@
     "provider": "Sleeper"
   },
   "stories": [
+    {
+      "analysis": "Head coach Matt LaFleur indicated Friday that making Johnson inactive in Week 16 was due to the second-year running back needing to improve on the details \"of some of the things that we were doing.\" If Jacobs cannot play Monday, then Johnson would likely suit up as the Packers' RB3 behind Chris Brooks and MarShawn Lloyd.",
+      "description": "Johnson was a healthy scratch for Week 16 against the Bears, but he could be active for Monday's game against the Texans if Josh Jacobs (quadriceps) doesn't play, Matt Schneidman of The Athletic reports.",
+      "metadata": {
+        "analysis": "Head coach Matt LaFleur indicated Friday that making Johnson inactive in Week 16 was due to the second-year running back needing to improve on the details \"of some of the things that we were doing.\" If Jacobs cannot play Monday, then Johnson would likely suit up as the Packers' RB3 behind Chris Brooks and MarShawn Lloyd.",
+        "description": "Johnson was a healthy scratch for Week 16 against the Bears, but he could be active for Monday's game against the Texans if Josh Jacobs (quadriceps) doesn't play, Matt Schneidman of The Athletic reports.",
+        "title": "Kaleb Johnson - Could be available for Week 17",
+        "topic_id": "1444922268487532544"
+      },
+      "nfl_team": "GB",
+      "player_id": "12504",
+      "player_name": "Kaleb Johnson",
+      "position": "RB",
+      "published": 1798858627000,
+      "source": "rotowire",
+      "source_key": "656435",
+      "story_id": "nfl|12504|rotowire|656435|1798858627000",
+      "title": "Kaleb Johnson - Could be available for Week 17",
+      "url": null
+    },
+    {
+      "analysis": "Per Cam Inman of The San Jose Mercury News, McCaffrey is considered \"week-to-week\" due to his kidney injury, so Black could be the 49ers' top running back beyond Week 17. The rookie third-rounder is averaging 4.4 yards per carry and has found the end zone four times across 15 games, and he'll face an Eagles defense that will likely be without star defensive tackle Jalen Carter (neck/hand), who is listed as doubtful for Sunday's game.",
+      "description": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports.",
+      "metadata": {
+        "analysis": "Per Cam Inman of The San Jose Mercury News, McCaffrey is considered \"week-to-week\" due to his kidney injury, so Black could be the 49ers' top running back beyond Week 17. The rookie third-rounder is averaging 4.4 yards per carry and has found the end zone four times across 15 games, and he'll face an Eagles defense that will likely be without star defensive tackle Jalen Carter (neck/hand), who is listed as doubtful for Sunday's game.",
+        "description": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports.",
+        "title": "Kaelon Black - San Francisco's RB1 for Week 17",
+        "topic_id": "1444918492930281472"
+      },
+      "nfl_team": "SF",
+      "player_id": "13414",
+      "player_name": "Kaelon Black",
+      "position": "RB",
+      "published": 1798857730000,
+      "source": "rotowire",
+      "source_key": "656427",
+      "story_id": "nfl|13414|rotowire|656427|1798857730000",
+      "title": "Kaelon Black - San Francisco's RB1 for Week 17",
+      "url": null
+    },
     {
       "analysis": "Robinson made the most of the same opportunity last week, catching five of his team-high nine targets for 74 yards in a 20-9 loss at Kansas City. His 62 percent route share was tied for fourth on the team, behind TE George Kittle (84 percent), RB Christian McCaffrey (78 percent) and WR Keenan Allen (73 percent). With McCaffrey out this week, the safest bets for touches/targets are Kittle, Allen and RB Kaelon Black, with Robinson and WR Jordan Watkins also in the mix as big-play threats.",
       "description": "Robinson likely will start again with Mike Evans (Achilles) and Deebo Samuel (shoulder) ruled out for Sunday's game against Philadelphia, Nick Wagoner of ESPN.com reports.",
@@ -146,6 +131,106 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Los Angeles Chargers quarterback Justin Herbert has looked more comfortable and has played better football since the Chargers fired offensive coordinator Mike McDaniel and promoted QB coach Shane Day. The Athletic's Noah Furtado writes that the discourse around Day's promotion to OC has been about letting Herbert \"play ball.\" \"There's a lot of debate online about pure progression versus coverage reads, and every single offense has variations of both,\" Day said this week. \"What we're allowing Justin to do, and we've always allowed him to do -- I don't know if it was like this early in the season or not -- but, hey, if you see something to take advantage of, then take advantage of it. And we're encouraging him to do that. If there's something you see and there's a gimme or you can exploit something in the defense, and it's not at the start of your progression, then do it. You'll be right 99 percent of the time.\" Day has also implemented less play-action and more true dropbacks, which has helped Herbert get the ball out quicker. The Chargers ranked in the top half of offenses in play-action rate in the first 12 games under McDaniel at 14th, but in three weeks under Day, they've dipped to 19th. Day has helped Herbert be more decisive and help get the offense on track. The difference has showed up in fantasy in recent weeks, although Herbert will be a risky streaming option in Week 17 this Saturday evening against a tough Chiefs defense.",
+      "metadata": {
+        "description": "Los Angeles Chargers quarterback Justin Herbert has looked more comfortable and has played better football since the Chargers fired offensive coordinator Mike McDaniel and promoted QB coach Shane Day. The Athletic's Noah Furtado writes that the discourse around Day's promotion to OC has been about letting Herbert \"play ball.\" \"There's a lot of debate online about pure progression versus coverage reads, and every single offense has variations of both,\" Day said this week. \"What we're allowing Justin to do, and we've always allowed him to do -- I don't know if it was like this early in the season or not -- but, hey, if you see something to take advantage of, then take advantage of it. And we're encouraging him to do that. If there's something you see and there's a gimme or you can exploit something in the defense, and it's not at the start of your progression, then do it. You'll be right 99 percent of the time.\" Day has also implemented less play-action and more true dropbacks, which has helped Herbert get the ball out quicker. The Chargers ranked in the top half of offenses in play-action rate in the first 12 games under McDaniel at 14th, but in three weeks under Day, they've dipped to 19th. Day has helped Herbert be more decisive and help get the offense on track. The difference has showed up in fantasy in recent weeks, although Herbert will be a risky streaming option in Week 17 this Saturday evening against a tough Chiefs defense.",
+        "title": "Shane Day has Let Justin Herbert \"Play Ball\"",
+        "topic_id": "1444944916948975616",
+        "url": "https://www.rotoballer.com/player-news/shane-day-has-let-justin-herbert-play-ball/2036550"
+      },
+      "nfl_team": "LAC",
+      "player_id": "6797",
+      "player_name": "Justin Herbert",
+      "position": "QB",
+      "published": 1798845611000,
+      "source": "rotoballer",
+      "source_key": "232759",
+      "story_id": "nfl|6797|rotoballer|232759|1798845611000",
+      "title": "Shane Day has Let Justin Herbert \"Play Ball\"",
+      "url": "https://www.rotoballer.com/player-news/shane-day-has-let-justin-herbert-play-ball/2036550"
+    },
+    {
+      "analysis": null,
+      "description": "Carolina Panthers wide receiver Jalen Coker put together a solid performance in the Panthers' Week 16 low-scoring 16-6 win versus the Steelers, catching 5-of-9 targets for 38 yards and a touchdown. Coker has struggled with consistency, scoring four games under seven half-PPR points and three above 12 since Week 10, which checks out with his 18.8% target share during that time frame. Coker does, however, have two games with nine targets out of his last three games, which is intriguing volume. Standing in his way in Week 17 is the Seahawks defense, which is one of the best against opposing wide receivers. They have allowed the eighth-fewest fantasy points to the position over the last four weeks and give up the fewest yards per target to slot receivers, where Coker has lined up 44.2% of the time this year. Coker is a boom-or-bust WR3 in Week 17, as RotoBaller's WR31.",
+      "metadata": {
+        "description": "Carolina Panthers wide receiver Jalen Coker put together a solid performance in the Panthers' Week 16 low-scoring 16-6 win versus the Steelers, catching 5-of-9 targets for 38 yards and a touchdown. Coker has struggled with consistency, scoring four games under seven half-PPR points and three above 12 since Week 10, which checks out with his 18.8% target share during that time frame. Coker does, however, have two games with nine targets out of his last three games, which is intriguing volume. Standing in his way in Week 17 is the Seahawks defense, which is one of the best against opposing wide receivers. They have allowed the eighth-fewest fantasy points to the position over the last four weeks and give up the fewest yards per target to slot receivers, where Coker has lined up 44.2% of the time this year. Coker is a boom-or-bust WR3 in Week 17, as RotoBaller's WR31.",
+        "title": "Jalen Coker Faces Difficult Matchup and Volatile Volume as a WR3 in Week 17",
+        "topic_id": "1444938624624758784",
+        "url": "https://www.rotoballer.com/player-news/jalen-coker-faces-difficult-matchup-and-volatile-volume-as-a-wr3-in-week-17/2036542"
+      },
+      "nfl_team": "CAR",
+      "player_id": "11646",
+      "player_name": "Jalen Coker",
+      "position": "WR",
+      "published": 1798844412000,
+      "source": "rotoballer",
+      "source_key": "232757",
+      "story_id": "nfl|11646|rotoballer|232757|1798844412000",
+      "title": "Jalen Coker Faces Difficult Matchup and Volatile Volume as a WR3 in Week 17",
+      "url": "https://www.rotoballer.com/player-news/jalen-coker-faces-difficult-matchup-and-volatile-volume-as-a-wr3-in-week-17/2036542"
+    },
+    {
+      "analysis": null,
+      "description": "Arizona Cardinals running back Jeremiyah Love returned to action in Week 16 following a lengthy absence due to an ankle injury. Even though Love played less than half of the offensive snaps in his first game back, he capitalized on his opportunities, averaging 5.1 yards per carry. Despite the reduced workload (13 carries and three receptions), he eclipsed 100 total scrimmage yards while sharing the backfield with Tyler Allgeier. Love did see a touchdown get vultured by Allgeier, but otherwise, the 2026 No. 3 pick was exactly as advertised. Managers who stuck with Love throughout his injury might get rewarded for their patience over the final two games of the regular season, as Love is expected to see a much larger workload in Weeks 17 and 18. With many leagues holding their fantasy championships this week, Love instantly gets back into must-start territory with a matchup against the Raiders, who have allowed the fifth-most rushing yards, fourth-most rushing touchdowns, and 10th-most fantasy points to running backs in 2026. After proving last week that he didn't lose a step during the injury, Love is once again trending up in fantasy football.",
+      "metadata": {
+        "description": "Arizona Cardinals running back Jeremiyah Love returned to action in Week 16 following a lengthy absence due to an ankle injury. Even though Love played less than half of the offensive snaps in his first game back, he capitalized on his opportunities, averaging 5.1 yards per carry. Despite the reduced workload (13 carries and three receptions), he eclipsed 100 total scrimmage yards while sharing the backfield with Tyler Allgeier. Love did see a touchdown get vultured by Allgeier, but otherwise, the 2026 No. 3 pick was exactly as advertised. Managers who stuck with Love throughout his injury might get rewarded for their patience over the final two games of the regular season, as Love is expected to see a much larger workload in Weeks 17 and 18. With many leagues holding their fantasy championships this week, Love instantly gets back into must-start territory with a matchup against the Raiders, who have allowed the fifth-most rushing yards, fourth-most rushing touchdowns, and 10th-most fantasy points to running backs in 2026. After proving last week that he didn't lose a step during the injury, Love is once again trending up in fantasy football.",
+        "title": "Jeremiyah Love Reminds Fantasy Managers of His Potential",
+        "topic_id": "1444937366434222080",
+        "url": "https://www.rotoballer.com/player-news/jeremiyah-love-reminds-fantasy-managers-of-his-potential/2036540"
+      },
+      "nfl_team": "ARI",
+      "player_id": "13287",
+      "player_name": "Jeremiyah Love",
+      "position": "RB",
+      "published": 1798844232000,
+      "source": "rotoballer",
+      "source_key": "232756",
+      "story_id": "nfl|13287|rotoballer|232756|1798844232000",
+      "title": "Jeremiyah Love Reminds Fantasy Managers of His Potential",
+      "url": "https://www.rotoballer.com/player-news/jeremiyah-love-reminds-fantasy-managers-of-his-potential/2036540"
+    },
+    {
+      "analysis": null,
+      "description": "Detroit Lions wide receiver Jameson Williams has historically been a boom-or-bust option in fantasy football. However, he has offered far more consistency over the last three weeks, which gives him a higher floor and a generally more favorable outlook heading into the final two games of the 2026 regular season. Williams has at least six catches, 78 yards, and 13.8 PPR points in each of his last three contests, and he ranks as the overall WR7 during that span. He has continued to flash an impressive rapport with quarterback Jared Goff while proving that he can co-exist with alpha receiver Amon-Ra St. Brown. In addition to his recent track record, Williams should benefit from a favorable rest-of-season schedule. In Week 17, he faces a Bears defense that has allowed the fifth-most yards and seventh-most fantasy points to wide receivers in 2026. Then, in Week 18, he'll have another divisional matchup against the Packers, who rank near the middle of the league in fantasy points allowed, but have surrendered the 10th-most catches and eighth-most fantasy points to wide receivers this year. Earlier this year, he dropped 14 PPR points (six catches, 68 yards) on the Bears and 26.1 PPR points (five catches, 91 yards, two touchdowns) on the Packers. It's safe to say that Williams is a top-18 fantasy receiver the rest of the way.",
+      "metadata": {
+        "description": "Detroit Lions wide receiver Jameson Williams has historically been a boom-or-bust option in fantasy football. However, he has offered far more consistency over the last three weeks, which gives him a higher floor and a generally more favorable outlook heading into the final two games of the 2026 regular season. Williams has at least six catches, 78 yards, and 13.8 PPR points in each of his last three contests, and he ranks as the overall WR7 during that span. He has continued to flash an impressive rapport with quarterback Jared Goff while proving that he can co-exist with alpha receiver Amon-Ra St. Brown. In addition to his recent track record, Williams should benefit from a favorable rest-of-season schedule. In Week 17, he faces a Bears defense that has allowed the fifth-most yards and seventh-most fantasy points to wide receivers in 2026. Then, in Week 18, he'll have another divisional matchup against the Packers, who rank near the middle of the league in fantasy points allowed, but have surrendered the 10th-most catches and eighth-most fantasy points to wide receivers this year. Earlier this year, he dropped 14 PPR points (six catches, 68 yards) on the Bears and 26.1 PPR points (five catches, 91 yards, two touchdowns) on the Packers. It's safe to say that Williams is a top-18 fantasy receiver the rest of the way.",
+        "title": "Jameson Williams Offering More Consistency in the Fantasy Playoffs",
+        "topic_id": "1444936108163997696",
+        "url": "https://www.rotoballer.com/player-news/jameson-williams-offering-more-consistency-in-the-fantasy-playoffs/2036538"
+      },
+      "nfl_team": "DET",
+      "player_id": "8148",
+      "player_name": "Jameson Williams",
+      "position": "WR",
+      "published": 1798843871000,
+      "source": "rotoballer",
+      "source_key": "232755",
+      "story_id": "nfl|8148|rotoballer|232755|1798843871000",
+      "title": "Jameson Williams Offering More Consistency in the Fantasy Playoffs",
+      "url": "https://www.rotoballer.com/player-news/jameson-williams-offering-more-consistency-in-the-fantasy-playoffs/2036538"
+    },
+    {
+      "analysis": null,
+      "description": "New York Jets running back Braelon Allen appears to be solidifying his grasp on the lead-back role ahead of Breece Hall. Allen has played at least 55% of the offensive snaps in three of his last four games, and he has tallied 21+ touches in back-to-back games. For comparison, Hall is averaging 15.5 touches over the last four weeks. Hall did log 21 carries of his own in Week 16, but that was likely driven by the favorable game script. Plus, he was still far less productive than his teammate, with Hall averaging 3.1 yards per carry and Allen averaging 5.3 yards per carry. Over the last four weeks, Allen is averaging 14.3 PPR points per game, while Hall is averaging 6.5. Allen has 20+ points in two of those four games, while Hall hasn't even scored double-digit points since Week 11. Even though the Jets rewarded Hall with an extension last offseason, Allen has been more productive and appears to be the team's primary ball-carrier going forward. He should continue to have a more favorable outlook than Hall over the final two weeks of the season, starting with a Week 17 matchup against the Minnesota Vikings. While the Vikings do have an elite defense, they've been softer against the run, allowing the 14th-most rushing yards to running backs in 2026. Allen ranks six spots ahead of Hall in RotoBaller's latest Week 17 fantasy football rankings.",
+      "metadata": {
+        "description": "New York Jets running back Braelon Allen appears to be solidifying his grasp on the lead-back role ahead of Breece Hall. Allen has played at least 55% of the offensive snaps in three of his last four games, and he has tallied 21+ touches in back-to-back games. For comparison, Hall is averaging 15.5 touches over the last four weeks. Hall did log 21 carries of his own in Week 16, but that was likely driven by the favorable game script. Plus, he was still far less productive than his teammate, with Hall averaging 3.1 yards per carry and Allen averaging 5.3 yards per carry. Over the last four weeks, Allen is averaging 14.3 PPR points per game, while Hall is averaging 6.5. Allen has 20+ points in two of those four games, while Hall hasn't even scored double-digit points since Week 11. Even though the Jets rewarded Hall with an extension last offseason, Allen has been more productive and appears to be the team's primary ball-carrier going forward. He should continue to have a more favorable outlook than Hall over the final two weeks of the season, starting with a Week 17 matchup against the Minnesota Vikings. While the Vikings do have an elite defense, they've been softer against the run, allowing the 14th-most rushing yards to running backs in 2026. Allen ranks six spots ahead of Hall in RotoBaller's latest Week 17 fantasy football rankings.",
+        "title": "Braelon Allen Continues to Lead the Backfield as End of Season Approaches",
+        "topic_id": "1444934849939935232",
+        "url": "https://www.rotoballer.com/player-news/braelon-allen-continues-to-lead-the-backfield-as-end-of-season-approaches/2036536"
+      },
+      "nfl_team": "NYJ",
+      "player_id": "11576",
+      "player_name": "Braelon Allen",
+      "position": "RB",
+      "published": 1798843491000,
+      "source": "rotoballer",
+      "source_key": "232754",
+      "story_id": "nfl|11576|rotoballer|232754|1798843491000",
+      "title": "Braelon Allen Continues to Lead the Backfield as End of Season Approaches",
+      "url": "https://www.rotoballer.com/player-news/braelon-allen-continues-to-lead-the-backfield-as-end-of-season-approaches/2036536"
+    },
+    {
       "analysis": "Stribling had a good week of practice, but will not be activated. His return appears to be close, but with Stribling out in addition to Mike Evans and Deebo Samuel, the wide receiver group is awfully thin.",
       "description": "De'Zhaun Stribling will not be activated ahead of the Niners' Week 17 contest against the Eagles on Sunday.",
       "metadata": {
@@ -167,10 +252,30 @@
       "url": "https://www.fantasypros.com/nfl/news/630441/dezhaun-stribling-will-not-be-activated-ahead-week-17.php"
     },
     {
-      "analysis": "With DeVonta Smith (calf) already ruled out, Makai Lemon and Elijah Moore are left as Philadelphia's top healthy wide receivers. Cooper was a limited practice participant Thursday and Friday, after sitting out the past two games. He should have a top-three role if he ends up playing.",
+      "analysis": null,
+      "description": "Cleveland Browns tight end Harold Fannin Jr. is having another productive year in his second NFL season, and his fantasy outlook continues to trend up with Shedeur Sanders at quarterback. Fannin has nine consecutive games with double-digit PPR points, and Sanders started five of those. He also has at least seven targets in each of his last six games. The 22-year-old Bowling Green product has been one of the most impressive young surprises in fantasy football. He ranked as the TE6 in PPR leagues as a rookie last year, and he's trending toward a similar result in 2026, currently ranking as this year's TE6 with two weeks left. Fannin's rest-of-season schedule is also appealing from a fantasy football perspective, as he prepares to face the Colts (11th-most fantasy points allowed to tight ends) and the Bengals (fourth-most fantasy points allowed to tight ends). His intriguing schedule and his strong rapport with Sanders should allow him to finish the season incredibly strong.",
+      "metadata": {
+        "description": "Cleveland Browns tight end Harold Fannin Jr. is having another productive year in his second NFL season, and his fantasy outlook continues to trend up with Shedeur Sanders at quarterback. Fannin has nine consecutive games with double-digit PPR points, and Sanders started five of those. He also has at least seven targets in each of his last six games. The 22-year-old Bowling Green product has been one of the most impressive young surprises in fantasy football. He ranked as the TE6 in PPR leagues as a rookie last year, and he's trending toward a similar result in 2026, currently ranking as this year's TE6 with two weeks left. Fannin's rest-of-season schedule is also appealing from a fantasy football perspective, as he prepares to face the Colts (11th-most fantasy points allowed to tight ends) and the Bengals (fourth-most fantasy points allowed to tight ends). His intriguing schedule and his strong rapport with Sanders should allow him to finish the season incredibly strong.",
+        "title": "Harold Fannin Jr. a Steady Tight End Play After Midseason QB Change",
+        "topic_id": "1444933590965043200",
+        "url": "https://www.rotoballer.com/player-news/harold-fannin-jr-a-steady-tight-end-play-after-midseason-qb-change/2036534"
+      },
+      "nfl_team": "CLE",
+      "player_id": "12506",
+      "player_name": "Harold Fannin Jr.",
+      "position": "TE",
+      "published": 1798843211000,
+      "source": "rotoballer",
+      "source_key": "232753",
+      "story_id": "nfl|12506|rotoballer|232753|1798843211000",
+      "title": "Harold Fannin Jr. a Steady Tight End Play After Midseason QB Change",
+      "url": "https://www.rotoballer.com/player-news/harold-fannin-jr-a-steady-tight-end-play-after-midseason-qb-change/2036534"
+    },
+    {
+      "analysis": "With DeVonta Smith (calf) already ruled out, Makai Lemon and Elijah Moore are left as Philadelphia's top healthy wide receivers. Cooper was a limited practice participant Thursday and Friday after sitting out the past two games. He should have a top-three role if he ends up playing.",
       "description": "Cooper (knee) is listed as questionable for Sunday's game at San Francisco.",
       "metadata": {
-        "analysis": "With DeVonta Smith (calf) already ruled out, Makai Lemon and Elijah Moore are left as Philadelphia's top healthy wide receivers. Cooper was a limited practice participant Thursday and Friday, after sitting out the past two games. He should have a top-three role if he ends up playing.",
+        "analysis": "With DeVonta Smith (calf) already ruled out, Makai Lemon and Elijah Moore are left as Philadelphia's top healthy wide receivers. Cooper was a limited practice participant Thursday and Friday after sitting out the past two games. He should have a top-three role if he ends up playing.",
         "description": "Cooper (knee) is listed as questionable for Sunday's game at San Francisco.",
         "title": "Darius Cooper - Questionable for Week 17",
         "topic_id": "1444858088543748096"
@@ -185,6 +290,46 @@
       "story_id": "nfl|13150|rotowire|656342|1798843118000",
       "title": "Darius Cooper - Questionable for Week 17",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New York Giants wide receiver Malik Nabers has cooled off recently, but his fantasy ceiling could be trending back upward amid the team's quarterback change. The Giants recently placed J.J. McCarthy (thumb) on injured reserve with a fractured right thumb, leaving Jameis Winston in line to start at quarterback. Winston is known for being a high-variance gunslinger, which means that he loves to air the ball out with a high probability of both touchdowns and interceptions. Other than ending drives early, the interceptions don't have a very negative impact on Nabers' fantasy outlook, but the touchdowns certainly have a positive impact. Nabers racked up high yardage and touchdown totals during Winston's brief stint as the starter earlier this year, so we know that the veteran quarterback can help him take his fantasy production to the next level. Across Winston's four starts earlier this year, Nabers averaged 12 targets, 8.5 catches, 106 yards, 0.5 touchdowns, and 22.1 PPR points per game. During that stretch, he had three consecutive games with 112+ yards and 23+ PPR points, headlined by a stunning 20-target performance in Week 5. We suspect that Winston will be allowed to air out the football this week as much as he did earlier in the year, which bodes well for Nabers' outlook over the final two games of the regular season. Even after a three-catch dud last Monday, he's back in the elite tier for this week, ranking as RotoBaller's WR4 against a porous Dallas Cowboys secondary.",
+      "metadata": {
+        "description": "New York Giants wide receiver Malik Nabers has cooled off recently, but his fantasy ceiling could be trending back upward amid the team's quarterback change. The Giants recently placed J.J. McCarthy (thumb) on injured reserve with a fractured right thumb, leaving Jameis Winston in line to start at quarterback. Winston is known for being a high-variance gunslinger, which means that he loves to air the ball out with a high probability of both touchdowns and interceptions. Other than ending drives early, the interceptions don't have a very negative impact on Nabers' fantasy outlook, but the touchdowns certainly have a positive impact. Nabers racked up high yardage and touchdown totals during Winston's brief stint as the starter earlier this year, so we know that the veteran quarterback can help him take his fantasy production to the next level. Across Winston's four starts earlier this year, Nabers averaged 12 targets, 8.5 catches, 106 yards, 0.5 touchdowns, and 22.1 PPR points per game. During that stretch, he had three consecutive games with 112+ yards and 23+ PPR points, headlined by a stunning 20-target performance in Week 5. We suspect that Winston will be allowed to air out the football this week as much as he did earlier in the year, which bodes well for Nabers' outlook over the final two games of the regular season. Even after a three-catch dud last Monday, he's back in the elite tier for this week, ranking as RotoBaller's WR4 against a porous Dallas Cowboys secondary.",
+        "title": "Malik Nabers Could Benefit Under New Quarterback",
+        "topic_id": "1444932333235896320",
+        "url": "https://www.rotoballer.com/player-news/malik-nabers-could-benefit-under-new-quarterback/2036532"
+      },
+      "nfl_team": "NYG",
+      "player_id": "11632",
+      "player_name": "Malik Nabers",
+      "position": "WR",
+      "published": 1798842911000,
+      "source": "rotoballer",
+      "source_key": "232751",
+      "story_id": "nfl|11632|rotoballer|232751|1798842911000",
+      "title": "Malik Nabers Could Benefit Under New Quarterback",
+      "url": "https://www.rotoballer.com/player-news/malik-nabers-could-benefit-under-new-quarterback/2036532"
+    },
+    {
+      "analysis": null,
+      "description": "Carolina Panthers wide receiver Tetairoa McMillan crossed the 100-yard mark for the fourth time this season, hauling in 10 of his 15 targets for 117 yards in their Week 16 matchup against the Steelers. This was also his second-highest target total of the year, which accounted for 44.1% of the team's targets. McMillan has 25 catches, 453 receiving yards, and four touchdowns on 37 targets over his previous four games, ranking him second in the league in fantasy points per game during this stretch at 21 half-PPR points. The Panthers' Week 17 opponent, the Seahawks, have given up the eighth-fewest fantasy points per game and only two touchdowns to the wide receiver position over the last four weeks. Even with a stiff test in Week 17, fantasy managers can count on McMillan to be highly involved and can slot him in as a high-end WR2 against the Seahawks.",
+      "metadata": {
+        "description": "Carolina Panthers wide receiver Tetairoa McMillan crossed the 100-yard mark for the fourth time this season, hauling in 10 of his 15 targets for 117 yards in their Week 16 matchup against the Steelers. This was also his second-highest target total of the year, which accounted for 44.1% of the team's targets. McMillan has 25 catches, 453 receiving yards, and four touchdowns on 37 targets over his previous four games, ranking him second in the league in fantasy points per game during this stretch at 21 half-PPR points. The Panthers' Week 17 opponent, the Seahawks, have given up the eighth-fewest fantasy points per game and only two touchdowns to the wide receiver position over the last four weeks. Even with a stiff test in Week 17, fantasy managers can count on McMillan to be highly involved and can slot him in as a high-end WR2 against the Seahawks.",
+        "title": "Tetairoa McMillan to Retain High-End WR2 Value in Week 17 Uphill Battle",
+        "topic_id": "1444932333231702016",
+        "url": "https://www.rotoballer.com/player-news/tetairoa-mcmillan-to-retain-high-end-wr2-value-in-week-17-uphill-battle-vs-seahawks/2036530"
+      },
+      "nfl_team": "CAR",
+      "player_id": "12526",
+      "player_name": "Tetairoa McMillan",
+      "position": "WR",
+      "published": 1798842611000,
+      "source": "rotoballer",
+      "source_key": "232752",
+      "story_id": "nfl|12526|rotoballer|232752|1798842611000",
+      "title": "Tetairoa McMillan to Retain High-End WR2 Value in Week 17 Uphill Battle",
+      "url": "https://www.rotoballer.com/player-news/tetairoa-mcmillan-to-retain-high-end-wr2-value-in-week-17-uphill-battle-vs-seahawks/2036530"
     },
     {
       "analysis": "Samuel was deemed unlikely to play by HC Kyle Shanahan, and that has come to fruition. With Samuel out, the Niners are very short handed with Mike Evans also ruled out. De'Zhaun Stribling has made a return to practice, but it's up in the air as to when he will make his return. Keenan Allen and George Kittle will likely take on additional work.",
@@ -290,10 +435,10 @@
       "url": null
     },
     {
-      "analysis": "Sarratt's snap count was fourth most among Ravens wide receivers behind Ja'Kobi Lane (59), Zay Flowers (57) and practice squad member Gage Larvadain (26). Sarratt has been a healthy scratch for most of the season but has suited up for the Ravens' last four games, but his role on offense has been minimal despite the absences of Rashod Bateman (Commissioner Exempt List) and Devontez Walker (knee, IR). The Ravens will wrap up their 2026 season in Week 18 against the Steelers.",
+      "analysis": "Sarratt's snap count was fourth most among Ravens wide receivers behind Ja'Kobi Lane (59), Zay Flowers (57) and practice squad member Gage Larvadain (26). Sarratt has been a healthy scratch for most of the season but has suited up for the Ravens' last four games. His role on offense has been minimal despite the absences of Rashod Bateman (Commissioner Exempt List) and Devontez Walker (knee, IR). The Ravens will wrap up their 2026 season in Week 18 against the Steelers.",
       "description": "Sarratt played 18 snaps on offense but didn't show up in the box score otherwise in Baltimore's 37-30 overtime loss to Cincinnati on Thursday.",
       "metadata": {
-        "analysis": "Sarratt's snap count was fourth most among Ravens wide receivers behind Ja'Kobi Lane (59), Zay Flowers (57) and practice squad member Gage Larvadain (26). Sarratt has been a healthy scratch for most of the season but has suited up for the Ravens' last four games, but his role on offense has been minimal despite the absences of Rashod Bateman (Commissioner Exempt List) and Devontez Walker (knee, IR). The Ravens will wrap up their 2026 season in Week 18 against the Steelers.",
+        "analysis": "Sarratt's snap count was fourth most among Ravens wide receivers behind Ja'Kobi Lane (59), Zay Flowers (57) and practice squad member Gage Larvadain (26). Sarratt has been a healthy scratch for most of the season but has suited up for the Ravens' last four games. His role on offense has been minimal despite the absences of Rashod Bateman (Commissioner Exempt List) and Devontez Walker (knee, IR). The Ravens will wrap up their 2026 season in Week 18 against the Steelers.",
         "description": "Sarratt played 18 snaps on offense but didn't show up in the box score otherwise in Baltimore's 37-30 overtime loss to Cincinnati on Thursday.",
         "title": "Elijah Sarratt - Not targeted in Week 17 loss",
         "topic_id": "1444851797645615104"
@@ -308,6 +453,26 @@
       "story_id": "nfl|13268|rotowire|656334|1798841686000",
       "title": "Elijah Sarratt - Not targeted in Week 17 loss",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New Orleans Saints tight end Juwan Johnson continues to be a viable starting fantasy option for managers in deeper leagues ahead of Sunday's Week 17 contest against the Atlanta Falcons. Johnson posted underwhelming numbers while catching passes from Tyler Shough (shoulder), but he has turned things around ever since Spencer Rattler took over as the team's starting quarterback with Shough hurt. Over the last three weeks, Johnson has 13 catches, 167 yards, and one touchdown. He has posted at least 11.3 PPR points in each of those three games, ranking as the overall TE7 during that span. Most of the hype for Johnson this week comes from his recent track record and rapport with Rattler, since his specific matchup is neither favorable nor unfavorable. The Falcons have allowed the 12th-most touchdowns and the 15th-fewest fantasy points to tight ends in 2026. Fueled by his rapport with Rattler, Johnson enters this week as the overall TE16 in RotoBaller's latest fantasy football rankings.",
+      "metadata": {
+        "description": "New Orleans Saints tight end Juwan Johnson continues to be a viable starting fantasy option for managers in deeper leagues ahead of Sunday's Week 17 contest against the Atlanta Falcons. Johnson posted underwhelming numbers while catching passes from Tyler Shough (shoulder), but he has turned things around ever since Spencer Rattler took over as the team's starting quarterback with Shough hurt. Over the last three weeks, Johnson has 13 catches, 167 yards, and one touchdown. He has posted at least 11.3 PPR points in each of those three games, ranking as the overall TE7 during that span. Most of the hype for Johnson this week comes from his recent track record and rapport with Rattler, since his specific matchup is neither favorable nor unfavorable. The Falcons have allowed the 12th-most touchdowns and the 15th-fewest fantasy points to tight ends in 2026. Fueled by his rapport with Rattler, Johnson enters this week as the overall TE16 in RotoBaller's latest fantasy football rankings.",
+        "title": "Juwan Johnson Remains Set Up for Success with Backup QB vs. Atlanta",
+        "topic_id": "1444928557737316352",
+        "url": "https://www.rotoballer.com/player-news/juwan-johnson-remains-set-up-for-success-with-backup-qb-vs-atlanta/2036526"
+      },
+      "nfl_team": "NO",
+      "player_id": "7002",
+      "player_name": "Juwan Johnson",
+      "position": "TE",
+      "published": 1798841661000,
+      "source": "rotoballer",
+      "source_key": "232749",
+      "story_id": "nfl|7002|rotoballer|232749|1798841661000",
+      "title": "Juwan Johnson Remains Set Up for Success with Backup QB vs. Atlanta",
+      "url": "https://www.rotoballer.com/player-news/juwan-johnson-remains-set-up-for-success-with-backup-qb-vs-atlanta/2036526"
     },
     {
       "analysis": "DeVito's been managing a chest/rib injury that he sustained Dec. 10 against the Vikings, and he was listed as a limited practice participant Wednesday through Friday. Still, there's little doubt that he'll be available for Sunday night's 8:20 p.m. ET kickoff, with the more pressing question being whether DeVito and his teammates can reset and bounce back from last weekend's 34-0 loss to the Jets, a game in which the QB threw for just 49 yards, after having completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions in the Patriots' gutsy 23-20 win over the Chiefs in Week 15.",
@@ -390,6 +555,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Pittsburgh Steelers tight end Pat Freiermuth (knee, hamstring) will return to the lineup after a one-game absence to face the Tennessee Titans in Week 17. The Titans have struggled mightily against the pass this season and have been a relatively favorable matchup for opposing tight ends. Nonetheless, it's difficult to trust Freiermuth for fantasy purposes with a new quarterback under center, as rookie Drew Allar prepares to make his first career start. Allar showed promise in limited action last week, but Pittsburgh's offensive woes throughout the season have given fantasy managers very little reason to be hopeful with fantasy championships on the line. Freiermuth should only be considered a viable option in deep formats.",
+      "metadata": {
+        "description": "Pittsburgh Steelers tight end Pat Freiermuth (knee, hamstring) will return to the lineup after a one-game absence to face the Tennessee Titans in Week 17. The Titans have struggled mightily against the pass this season and have been a relatively favorable matchup for opposing tight ends. Nonetheless, it's difficult to trust Freiermuth for fantasy purposes with a new quarterback under center, as rookie Drew Allar prepares to make his first career start. Allar showed promise in limited action last week, but Pittsburgh's offensive woes throughout the season have given fantasy managers very little reason to be hopeful with fantasy championships on the line. Freiermuth should only be considered a viable option in deep formats.",
+        "title": "Pat Freiermuth Not Worth the Risk in Week 17",
+        "topic_id": "1444924782180061184",
+        "url": "https://www.rotoballer.com/player-news/pat-freiermuth-not-worth-the-risk-in-week-17/2036524"
+      },
+      "nfl_team": "PIT",
+      "player_id": "7600",
+      "player_name": "Pat Freiermuth",
+      "position": "TE",
+      "published": 1798840974000,
+      "source": "rotoballer",
+      "source_key": "232748",
+      "story_id": "nfl|7600|rotoballer|232748|1798840974000",
+      "title": "Pat Freiermuth Not Worth the Risk in Week 17",
+      "url": "https://www.rotoballer.com/player-news/pat-freiermuth-not-worth-the-risk-in-week-17/2036524"
+    },
+    {
       "analysis": "Samuel and Mike Evans (Achilles) are both ruled out for a second straight week, leaving Keenan Allen, Demarcus Robinson and Jordan Watkins as San Francisco's top wide receivers this weekend. Samuel was spotted doing some side work Friday, but it would still be surprising to see him on the field before the playoffs.",
       "description": "Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports.",
       "metadata": {
@@ -408,6 +593,26 @@
       "story_id": "nfl|5872|rotowire|656327|1798840746000",
       "title": "Deebo Samuel - Officially out this week",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Carolina Panthers running back Jonathon Brooks had six rushes for 25 yards in a 16-6 win against the Steelers in Week 16, and was the only running back behind Chuba Hubbard to record a touch. Brooks has 30 touches over his four games since returning from injury, but has not seen his role increase significantly enough to warrant fantasy consideration. He will remain in a backup role, spelling workhorse Chuba Hubbard likely only a handful of times per game. The Seattle Seahawks, their Week 17 opponent, have given up the fourth-fewest fantasy points and only 3.22 yards per carry to opposing running backs this season. At this point in the season, Brooks only carries value as a handcuff in leagues with playoffs extending into Week 18. Brooks should remain on benches or waivers in Week 17 against the Seahawks.",
+      "metadata": {
+        "description": "Carolina Panthers running back Jonathon Brooks had six rushes for 25 yards in a 16-6 win against the Steelers in Week 16, and was the only running back behind Chuba Hubbard to record a touch. Brooks has 30 touches over his four games since returning from injury, but has not seen his role increase significantly enough to warrant fantasy consideration. He will remain in a backup role, spelling workhorse Chuba Hubbard likely only a handful of times per game. The Seattle Seahawks, their Week 17 opponent, have given up the fourth-fewest fantasy points and only 3.22 yards per carry to opposing running backs this season. At this point in the season, Brooks only carries value as a handcuff in leagues with playoffs extending into Week 18. Brooks should remain on benches or waivers in Week 17 against the Seahawks.",
+        "title": "Jonathon Brooks and His Limited Role Do Not Belong in Lineups in Week 17",
+        "topic_id": "1444923524392181760",
+        "url": "https://www.rotoballer.com/player-news/jonathon-brooks-and-his-limited-role-do-not-belong-in-lineups-in-week-17/2036521"
+      },
+      "nfl_team": "CAR",
+      "player_id": "11583",
+      "player_name": "Jonathon Brooks",
+      "position": "RB",
+      "published": 1798840698000,
+      "source": "rotoballer",
+      "source_key": "232747",
+      "story_id": "nfl|11583|rotoballer|232747|1798840698000",
+      "title": "Jonathon Brooks and His Limited Role Do Not Belong in Lineups in Week 17",
+      "url": "https://www.rotoballer.com/player-news/jonathon-brooks-and-his-limited-role-do-not-belong-in-lineups-in-week-17/2036521"
     },
     {
       "analysis": "Evans will miss a second straight game after sitting out practice all week. With Deebo Samuel (shoulder) also ruled out, the 49ers are left with Keenan Allen, Demarcus Robinson and Jordan Watkins as their top wide receivers in Week 17.",
@@ -430,6 +635,46 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "New Orleans Saints wide receiver Jordyn Tyson is coming off one of his better performances of the season. Last week, Tyson hauled in six of his 10 targets for 86 yards during the win over the Arizona Cardinals. This was a nice outing in what has been a mostly disappointing season for the rookie wideout. The hope is that Tyson will be able to carry that momentum into this weekend's matchup against the Atlanta Falcons. It'll be a plus-matchup for Tyson against the Falcons' defense that ranks 21st in the league in pass defense. Tyson saw 10 targets last week, but he has mostly played second fiddle to Chris Olave this season. The 22-year-old has good long-term upside, but isn't the best fantasy option right now. He could be worth a look as a deep league flex option, but isn't an ideal streaming option even in a plus-matchup in Week 17.",
+      "metadata": {
+        "description": "New Orleans Saints wide receiver Jordyn Tyson is coming off one of his better performances of the season. Last week, Tyson hauled in six of his 10 targets for 86 yards during the win over the Arizona Cardinals. This was a nice outing in what has been a mostly disappointing season for the rookie wideout. The hope is that Tyson will be able to carry that momentum into this weekend's matchup against the Atlanta Falcons. It'll be a plus-matchup for Tyson against the Falcons' defense that ranks 21st in the league in pass defense. Tyson saw 10 targets last week, but he has mostly played second fiddle to Chris Olave this season. The 22-year-old has good long-term upside, but isn't the best fantasy option right now. He could be worth a look as a deep league flex option, but isn't an ideal streaming option even in a plus-matchup in Week 17.",
+        "title": "Jordyn Tyson Could Offer Deep-League Flex Value",
+        "topic_id": "1444922265786388480",
+        "url": "https://www.rotoballer.com/player-news/jordyn-tyson-could-offer-deep-league-flex-value/2036519"
+      },
+      "nfl_team": "NO",
+      "player_id": "13281",
+      "player_name": "Jordyn Tyson",
+      "position": "WR",
+      "published": 1798840571000,
+      "source": "rotoballer",
+      "source_key": "232745",
+      "story_id": "nfl|13281|rotoballer|232745|1798840571000",
+      "title": "Jordyn Tyson Could Offer Deep-League Flex Value",
+      "url": "https://www.rotoballer.com/player-news/jordyn-tyson-could-offer-deep-league-flex-value/2036519"
+    },
+    {
+      "analysis": null,
+      "description": "Carolina Panthers running back Chuba Hubbard ran the ball 27 times for 124 yards and a touchdown, while catching two passes for 13 yards in their Week 16 bout versus a respectable Steelers defense. Hubbard has 20 total touchdowns over the course of the season, with six touchdowns and 524 all-purpose yards on 24.8 touches per game over their last four-game stretch. With no Pro Bowl nomination earned for his monstrous 2026 season, Hubbard may be running with a chip on his shoulder in Week 17 against the league's second-best fantasy run defense over the last four games, the Seahawks. They have only allowed one rushing touchdown during this time. A difficult but not insurmountable test looms in front of Hubbard, who is currently RB2 in fantasy and has excelled even in dismal matchups. Hubbard is a must-start, mid-tier RB1, coming in as RotoBaller's RB7 in Week 17.",
+      "metadata": {
+        "description": "Carolina Panthers running back Chuba Hubbard ran the ball 27 times for 124 yards and a touchdown, while catching two passes for 13 yards in their Week 16 bout versus a respectable Steelers defense. Hubbard has 20 total touchdowns over the course of the season, with six touchdowns and 524 all-purpose yards on 24.8 touches per game over their last four-game stretch. With no Pro Bowl nomination earned for his monstrous 2026 season, Hubbard may be running with a chip on his shoulder in Week 17 against the league's second-best fantasy run defense over the last four games, the Seahawks. They have only allowed one rushing touchdown during this time. A difficult but not insurmountable test looms in front of Hubbard, who is currently RB2 in fantasy and has excelled even in dismal matchups. Hubbard is a must-start, mid-tier RB1, coming in as RotoBaller's RB7 in Week 17.",
+        "title": "Chuba Hubbard Not to Be Discounted Despite Tough Week 17 Opponent",
+        "topic_id": "1444922265782194176",
+        "url": "https://www.rotoballer.com/player-news/chuba-hubbard-disrespected-but-not-to-be-discounted-despite-tough-week-17-opponent/2036516"
+      },
+      "nfl_team": "CAR",
+      "player_id": "7594",
+      "player_name": "Chuba Hubbard",
+      "position": "RB",
+      "published": 1798840374000,
+      "source": "rotoballer",
+      "source_key": "232746",
+      "story_id": "nfl|7594|rotoballer|232746|1798840374000",
+      "title": "Chuba Hubbard Not to Be Discounted Despite Tough Week 17 Opponent",
+      "url": "https://www.rotoballer.com/player-news/chuba-hubbard-disrespected-but-not-to-be-discounted-despite-tough-week-17-opponent/2036516"
+    },
+    {
       "analysis": "McCarthy is officially ineligible for the rest of the regular season and the first two rounds of the playoffs. Jameis Winston takes over as the Giants' starting quarterback for the stretch run, with Carson Wentz having been claimed on waivers Friday in order to back him up.",
       "description": "McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",
       "metadata": {
@@ -448,6 +693,66 @@
       "story_id": "nfl|11565|rotowire|656325|1798840339000",
       "title": "J.J. McCarthy - Lands on injured reserve",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Pittsburgh Steelers wide receiver Germie Bernard earned six targets while operating as the team's clear WR2 last week and will hope to establish chemistry with a new quarterback against the Tennessee Titans in Week 17. Rookie signal-caller Drew Allar will make his first NFL start against the Titans, who surrender the most passing yards per contest and the most fantasy points to opposing wideouts. It's worth noting that Bernard was the recipient of two of Allar's six completions in the fourth quarter of last week's loss. Given the favorable matchup, it wouldn't be shocking to see Bernard put up solid numbers on Sunday. However, the rookie receiver's inconsistent utilization throughout the year should keep him out of fantasy consideration with a championship on the line in many leagues.",
+      "metadata": {
+        "description": "Pittsburgh Steelers wide receiver Germie Bernard earned six targets while operating as the team's clear WR2 last week and will hope to establish chemistry with a new quarterback against the Tennessee Titans in Week 17. Rookie signal-caller Drew Allar will make his first NFL start against the Titans, who surrender the most passing yards per contest and the most fantasy points to opposing wideouts. It's worth noting that Bernard was the recipient of two of Allar's six completions in the fourth quarter of last week's loss. Given the favorable matchup, it wouldn't be shocking to see Bernard put up solid numbers on Sunday. However, the rookie receiver's inconsistent utilization throughout the year should keep him out of fantasy consideration with a championship on the line in many leagues.",
+        "title": "Germie Bernard Remains Off Fantasy Radar Against Titans",
+        "topic_id": "1444921007348412416",
+        "url": "https://www.rotoballer.com/player-news/germie-bernard-remains-off-fantasy-radar-against-titans/2036514"
+      },
+      "nfl_team": "PIT",
+      "player_id": "13274",
+      "player_name": "Germie Bernard",
+      "position": "WR",
+      "published": 1798840272000,
+      "source": "rotoballer",
+      "source_key": "232743",
+      "story_id": "nfl|13274|rotoballer|232743|1798840272000",
+      "title": "Germie Bernard Remains Off Fantasy Radar Against Titans",
+      "url": "https://www.rotoballer.com/player-news/germie-bernard-remains-off-fantasy-radar-against-titans/2036514"
+    },
+    {
+      "analysis": null,
+      "description": "New Orleans Saints wide receiver Chris Olave is looking to extend his three-game touchdown streak during the upcoming Week 17 matchup against the Atlanta Falcons. Outside of a few duds, Olave has been a top-tier fantasy wideout throughout most of the season. Over his last six games, Olave has finished with 79 receiving yards or more in five of them. During that span, Olave has four 100-yard games as well. The change at quarterback has not impacted his fantasy value. It appears that Olave and quarterback Spencer Rattler have good chemistry together. The two of them should continue to succeed this weekend. The Falcons currently have the 21st-ranked pass defense in the league. Olave is one of the best wideouts in the league with a favorable matchup this weekend. He should be a no-brainer WR1 for Championship Weekend.",
+      "metadata": {
+        "description": "New Orleans Saints wide receiver Chris Olave is looking to extend his three-game touchdown streak during the upcoming Week 17 matchup against the Atlanta Falcons. Outside of a few duds, Olave has been a top-tier fantasy wideout throughout most of the season. Over his last six games, Olave has finished with 79 receiving yards or more in five of them. During that span, Olave has four 100-yard games as well. The change at quarterback has not impacted his fantasy value. It appears that Olave and quarterback Spencer Rattler have good chemistry together. The two of them should continue to succeed this weekend. The Falcons currently have the 21st-ranked pass defense in the league. Olave is one of the best wideouts in the league with a favorable matchup this weekend. He should be a no-brainer WR1 for Championship Weekend.",
+        "title": "Chris Olave Remains Strong WR1 for Week 17",
+        "topic_id": "1444921007348412417",
+        "url": "https://www.rotoballer.com/player-news/chris-olave-remains-strong-wr1-for-week-17/2036512"
+      },
+      "nfl_team": "NO",
+      "player_id": "8144",
+      "player_name": "Chris Olave",
+      "position": "WR",
+      "published": 1798840156000,
+      "source": "rotoballer",
+      "source_key": "232744",
+      "story_id": "nfl|8144|rotoballer|232744|1798840156000",
+      "title": "Chris Olave Remains Strong WR1 for Week 17",
+      "url": "https://www.rotoballer.com/player-news/chris-olave-remains-strong-wr1-for-week-17/2036512"
+    },
+    {
+      "analysis": null,
+      "description": "Pittsburgh Steelers wide receiver DK Metcalf led the team with 11 targets in Week 16 and should remain busy against a beatable Tennessee Titans secondary in Week 17. The Titans have given up the most passing yards per game and the most fantasy points to receivers this season. Of course, Metcalf will be taking the field with a new quarterback for the second time in two weeks, as rookie Drew Allar is set to make his first NFL start. Allar's first professional pass attempt was a 14-yard strike to Metcalf in the fourth quarter of last week's loss. Regardless of who has been under center, Metcalf has operated as the clear WR1 for the Steelers throughout the campaign, though it hasn't resulted in much production. While he won't be a recommended option in most formats, fantasy managers in deeper leagues can flex Metcalf in a plus matchup and hope that Allar can provide a boost to Pittsburgh's passing attack.",
+      "metadata": {
+        "description": "Pittsburgh Steelers wide receiver DK Metcalf led the team with 11 targets in Week 16 and should remain busy against a beatable Tennessee Titans secondary in Week 17. The Titans have given up the most passing yards per game and the most fantasy points to receivers this season. Of course, Metcalf will be taking the field with a new quarterback for the second time in two weeks, as rookie Drew Allar is set to make his first NFL start. Allar's first professional pass attempt was a 14-yard strike to Metcalf in the fourth quarter of last week's loss. Regardless of who has been under center, Metcalf has operated as the clear WR1 for the Steelers throughout the campaign, though it hasn't resulted in much production. While he won't be a recommended option in most formats, fantasy managers in deeper leagues can flex Metcalf in a plus matchup and hope that Allar can provide a boost to Pittsburgh's passing attack.",
+        "title": "DK Metcalf a Volume-Based Flex Option in Week 17",
+        "topic_id": "1444918490925391872",
+        "url": "https://www.rotoballer.com/player-news/dk-metcalf-a-volume-based-flex-option-in-week-17/2036507"
+      },
+      "nfl_team": "PIT",
+      "player_id": "5846",
+      "player_name": "DK Metcalf",
+      "position": "WR",
+      "published": 1798839671000,
+      "source": "rotoballer",
+      "source_key": "232742",
+      "story_id": "nfl|5846|rotoballer|232742|1798839671000",
+      "title": "DK Metcalf a Volume-Based Flex Option in Week 17",
+      "url": "https://www.rotoballer.com/player-news/dk-metcalf-a-volume-based-flex-option-in-week-17/2036507"
     },
     {
       "analysis": "Charbonnet thus will miss just one game due to a concussion, while fellow RB Emanuel Wilson (shoulder) also is available in Week 17. As such, Charbonnet should be good for something along the lines of the 19.8 touches per game he's handled in four appearances since the Seahawks' Week 11 bye.",
@@ -552,6 +857,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "New Orleans Saints running back Travis Etienne Jr. saw his two-game touchdown streak come to an end during last week's game against the Arizona Cardinals. Etienne carried the ball 14 times for 55 yards in the victory. The results haven't always been there for Etienne, but he has seen 13 carries or more in five of his last six games. The downside is that Audric Estime (illness) is beginning to eat away at his playing time in the backfield. This is becoming a timeshare in the backfield due to Estime's hot play recently. The expectation is that the two of them will continue to split up the carries during the upcoming Week 17 matchup against the Atlanta Falcons. It's a plus-matchup for both backs against a Falcons' defense that ranks 21st in the league in rush defense. It's worth noting that Estime is questionable coming into this game. If he sits, Etienne would become a more appealing streaming option. If they both play, Etienne should be viewed as more of a deep league flex option for Week 17.",
+      "metadata": {
+        "description": "New Orleans Saints running back Travis Etienne Jr. saw his two-game touchdown streak come to an end during last week's game against the Arizona Cardinals. Etienne carried the ball 14 times for 55 yards in the victory. The results haven't always been there for Etienne, but he has seen 13 carries or more in five of his last six games. The downside is that Audric Estime (illness) is beginning to eat away at his playing time in the backfield. This is becoming a timeshare in the backfield due to Estime's hot play recently. The expectation is that the two of them will continue to split up the carries during the upcoming Week 17 matchup against the Atlanta Falcons. It's a plus-matchup for both backs against a Falcons' defense that ranks 21st in the league in rush defense. It's worth noting that Estime is questionable coming into this game. If he sits, Etienne would become a more appealing streaming option. If they both play, Etienne should be viewed as more of a deep league flex option for Week 17.",
+        "title": "Travis Etienne Jr. Could be a Deep-League Flex Play",
+        "topic_id": "1444917232210542592",
+        "url": "https://www.rotoballer.com/player-news/travis-etienne-jr-could-be-a-deep-league-flex-play/2036505"
+      },
+      "nfl_team": "NO",
+      "player_id": "7543",
+      "player_name": "Travis Etienne Jr.",
+      "position": "RB",
+      "published": 1798839256000,
+      "source": "rotoballer",
+      "source_key": "232741",
+      "story_id": "nfl|7543|rotoballer|232741|1798839256000",
+      "title": "Travis Etienne Jr. Could be a Deep-League Flex Play",
+      "url": "https://www.rotoballer.com/player-news/travis-etienne-jr-could-be-a-deep-league-flex-play/2036505"
+    },
+    {
       "analysis": "McBride opened Week 17 prep with back-to-back limited listings due to a knee injury, but after logging a full session Friday, he's in the clear for Sunday's matchup. He's just 87 receiving yards shy of reaching 1,000 for a third consecutive season.",
       "description": "McBride (knee) doesn't have a designation for Sunday's game against the Raiders, Tyler Drake of ArizonaSports.com reports.",
       "metadata": {
@@ -570,6 +895,26 @@
       "story_id": "nfl|8130|rotowire|656321|1798838992000",
       "title": "Trey McBride - Set for Week 17",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Pittsburgh Steelers running back Rico Dowdle has not produced much for fantasy purposes this season and will be difficult to trust in Week 17 against the Tennessee Titans. This is a solid matchup for both Dowdle and teammate Jaylen Warren, as the Titans allow the 12th-most fantasy points to opposing backs. Additionally, Pittsburgh's running game could benefit greatly from the potential return of starting guard Mason McCormick (ankle), who has been sidelined since Week 10. While rookie quarterback Drew Allar impressed in limited action last week, it's unlikely that the Steelers will completely turn things around in his first career start. As a secondary option in a backfield on a struggling offense, Dowdle remains off the fantasy radar in most formats.",
+      "metadata": {
+        "description": "Pittsburgh Steelers running back Rico Dowdle has not produced much for fantasy purposes this season and will be difficult to trust in Week 17 against the Tennessee Titans. This is a solid matchup for both Dowdle and teammate Jaylen Warren, as the Titans allow the 12th-most fantasy points to opposing backs. Additionally, Pittsburgh's running game could benefit greatly from the potential return of starting guard Mason McCormick (ankle), who has been sidelined since Week 10. While rookie quarterback Drew Allar impressed in limited action last week, it's unlikely that the Steelers will completely turn things around in his first career start. As a secondary option in a backfield on a struggling offense, Dowdle remains off the fantasy radar in most formats.",
+        "title": "Rico Dowdle Offers Limited Fantasy Appeal Against Titans",
+        "topic_id": "1444915973818716160",
+        "url": "https://www.rotoballer.com/player-news/rico-dowdle-offers-limited-fantasy-appeal-against-titans/2036500"
+      },
+      "nfl_team": "PIT",
+      "player_id": "7021",
+      "player_name": "Rico Dowdle",
+      "position": "RB",
+      "published": 1798838897000,
+      "source": "rotoballer",
+      "source_key": "232740",
+      "story_id": "nfl|7021|rotoballer|232740|1798838897000",
+      "title": "Rico Dowdle Offers Limited Fantasy Appeal Against Titans",
+      "url": "https://www.rotoballer.com/player-news/rico-dowdle-offers-limited-fantasy-appeal-against-titans/2036500"
     },
     {
       "analysis": "Lamb was injured in the fourth quarter of last week's loss to Jacksonville and didn't practice this week. Cowboys coach Brian Schottenheimer has already said that he doesn't expect Lamb to play. George Pickens gets a big boost in target-share projection, and Ryan Flournoy should take on extra snaps and targets.",
@@ -592,6 +937,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "New Orleans Saints running back Audric Estime (illness) has come out of nowhere and put together two straight excellent fantasy performances. Estime was a non-factor through the first half of the season, but he has taken on a more important role in the second half of the season. Over the last two weeks, Estime has carried the ball 20 times for 136 rushing yards with four touchdowns. He is currently considered questionable heading into this Week 17 matchup against the Atlanta Falcons. If active, Estime could be an appealing flex option in deep leagues. The Falcons rank 21st in the league in rush defense coming into this game. Estime's solid play over the last few weeks has turned this backfield into a timeshare situation with Travis Etienne Jr. still as the technical starter. Given his recent success, the Saints are expected to continue leaning on Estime. Fantasy managers should continue to monitor his status this weekend.",
+      "metadata": {
+        "description": "New Orleans Saints running back Audric Estime (illness) has come out of nowhere and put together two straight excellent fantasy performances. Estime was a non-factor through the first half of the season, but he has taken on a more important role in the second half of the season. Over the last two weeks, Estime has carried the ball 20 times for 136 rushing yards with four touchdowns. He is currently considered questionable heading into this Week 17 matchup against the Atlanta Falcons. If active, Estime could be an appealing flex option in deep leagues. The Falcons rank 21st in the league in rush defense coming into this game. Estime's solid play over the last few weeks has turned this backfield into a timeshare situation with Travis Etienne Jr. still as the technical starter. Given his recent success, the Saints are expected to continue leaning on Estime. Fantasy managers should continue to monitor his status this weekend.",
+        "title": "Audric Estime Offers Deep-League Flex Appeal",
+        "topic_id": "1444914714978050048",
+        "url": "https://www.rotoballer.com/player-news/audric-estime-offers-deep-league-flex-appeal/2036495"
+      },
+      "nfl_team": "NO",
+      "player_id": "11579",
+      "player_name": "Audric Estime",
+      "position": "RB",
+      "published": 1798838472000,
+      "source": "rotoballer",
+      "source_key": "232738",
+      "story_id": "nfl|11579|rotoballer|232738|1798838472000",
+      "title": "Audric Estime Offers Deep-League Flex Appeal",
+      "url": "https://www.rotoballer.com/player-news/audric-estime-offers-deep-league-flex-appeal/2036495"
+    },
+    {
       "analysis": "After a third straight absence due to a calf injury during Week 17 prep, Smith will miss his sixth game of the campaign. With fellow WR Darius Cooper (knee) listed as questionable, Makai Lemon, Elijah Moore, Britain Covey and Emmanuel Henderson are the healthy options at the position on the Eagles' active roster.",
       "description": "Smith (calf) has been ruled out for Sunday's game at San Francisco.",
       "metadata": {
@@ -612,6 +977,26 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "After a great start to the campaign, Pittsburgh Steelers running back Jaylen Warren has failed to make much of an impact for fantasy purposes over the past seven weeks. However, there is reason to believe he can turn things around in Week 17 against the Tennessee Titans. For starters, the Titans are surrendering the 10th-most rushing yards per game, as well as the 12th-most fantasy points to opposing running backs this season. Perhaps more importantly, starting guard Mason McCormick (ankle) practiced in full on Friday and could return to the lineup for the first time since Week 10. While the Steelers' offensive struggles can't be entirely tied to McCormick's absence, the team's running game has been noticeably less effective with him sidelined. If rookie quarterback Drew Allar can give Pittsburgh a much-needed spark in his first career start, Warren could surprise with a solid fantasy performance. While he's not a must-start option on Sunday, Warren should be considered a flex option with upside in this matchup.",
+      "metadata": {
+        "description": "After a great start to the campaign, Pittsburgh Steelers running back Jaylen Warren has failed to make much of an impact for fantasy purposes over the past seven weeks. However, there is reason to believe he can turn things around in Week 17 against the Tennessee Titans. For starters, the Titans are surrendering the 10th-most rushing yards per game, as well as the 12th-most fantasy points to opposing running backs this season. Perhaps more importantly, starting guard Mason McCormick (ankle) practiced in full on Friday and could return to the lineup for the first time since Week 10. While the Steelers' offensive struggles can't be entirely tied to McCormick's absence, the team's running game has been noticeably less effective with him sidelined. If rookie quarterback Drew Allar can give Pittsburgh a much-needed spark in his first career start, Warren could surprise with a solid fantasy performance. While he's not a must-start option on Sunday, Warren should be considered a flex option with upside in this matchup.",
+        "title": "Jaylen Warren Could Surprise in Week 17",
+        "topic_id": "1444914714982244352",
+        "url": "https://www.rotoballer.com/player-news/jaylen-warren-could-surprise-in-week-17/2036493"
+      },
+      "nfl_team": "PIT",
+      "player_id": "8228",
+      "player_name": "Jaylen Warren",
+      "position": "RB",
+      "published": 1798838309000,
+      "source": "rotoballer",
+      "source_key": "232739",
+      "story_id": "nfl|8228|rotoballer|232739|1798838309000",
+      "title": "Jaylen Warren Could Surprise in Week 17",
+      "url": "https://www.rotoballer.com/player-news/jaylen-warren-could-surprise-in-week-17/2036493"
+    },
+    {
       "analysis": "The Bills are also banged up at tight end, with Dawson Knox (ankle/knee) and Keleki Latu (thumb) ruled out and Dalton Kincaid (hip) listed as questionable. It's a big opportunity for Coleman, who has finished south of 25 receiving yards in eight straight games. His season-long mark of 1.12 yards per route ranks 54th out of 66 WRs with 300-plus routes run this year.",
       "description": "Coleman figures to take on a larger role in Buffalo's passing game with DJ Moore (knee) ruled out for Sunday's matchup in Miami, ESPN.com's Nick Suss reports.",
       "metadata": {
@@ -630,6 +1015,26 @@
       "story_id": "nfl|11637|rotowire|656317|1798838160000",
       "title": "Keon Coleman - Set up for starring role?",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "New Orleans Saints quarterback Spencer Rattler will look to keep his momentum rolling after an excellent performance against the Arizona Cardinals. Last week, Rattler threw for 293 yards with three touchdowns and zero interceptions in the win. The 26-year-old looked comfortable under center and really had no issues throughout that contest. Over his four starts, Rattler had posted three multi-touchdown performances. He'll look to continue his success against the Atlanta Falcons in Week 17. Rattler should be able to have success against the Falcons' defense who ranks 21st in the league in pass defense. The third-year quarterback has taken advantage of bad secondaries when he has played them this season. Fantasy managers should feel comfortable with Rattler as a QB2 for this upcoming road contest.",
+      "metadata": {
+        "description": "New Orleans Saints quarterback Spencer Rattler will look to keep his momentum rolling after an excellent performance against the Arizona Cardinals. Last week, Rattler threw for 293 yards with three touchdowns and zero interceptions in the win. The 26-year-old looked comfortable under center and really had no issues throughout that contest. Over his four starts, Rattler had posted three multi-touchdown performances. He'll look to continue his success against the Atlanta Falcons in Week 17. Rattler should be able to have success against the Falcons' defense who ranks 21st in the league in pass defense. The third-year quarterback has taken advantage of bad secondaries when he has played them this season. Fantasy managers should feel comfortable with Rattler as a QB2 for this upcoming road contest.",
+        "title": "Spencer Rattler Sits in QB2 Territory for Week 17",
+        "topic_id": "1444910940003790848",
+        "url": "https://www.rotoballer.com/player-news/spencer-rattler-sits-in-qb2-territory-for-week-17/2036490"
+      },
+      "nfl_team": "NO",
+      "player_id": "11562",
+      "player_name": "Spencer Rattler",
+      "position": "QB",
+      "published": 1798837931000,
+      "source": "rotoballer",
+      "source_key": "232737",
+      "story_id": "nfl|11562|rotoballer|232737|1798837931000",
+      "title": "Spencer Rattler Sits in QB2 Territory for Week 17",
+      "url": "https://www.rotoballer.com/player-news/spencer-rattler-sits-in-qb2-territory-for-week-17/2036490"
     },
     {
       "analysis": "Shakir has scored touchdowns in four straight games, enjoying the most productive stretch of his career in an offense where Moore is also thriving. The Bills may not have anything left to play for by Week 18, but it shouldn't be too hard this Sunday to get Shakir the 37 yards he needs to reach 1,000 for the first time. With Moore out, fantasy managers will be expecting that and more.",
@@ -712,6 +1117,46 @@
       "url": null
     },
     {
+      "analysis": null,
+      "description": "Green Bay Packers running back Josh Jacobs (quadriceps) missed practice Friday ahead of Monday night's matchup against the Houston Texans. Jacobs has averaged 21 touches per game over his last four outings but just 3.4 yards per carry. Houston has given up at least 113 rushing yards and a touchdown to opposing running backs in three straight games. Jacobs checks in as RotoBaller's RB23 for Week 17 and offers some upside if he's healthy enough to handle his usual workload. Fantasy managers should keep an eye on Saturday's injury report and have a backup plan for Monday night. With so much on the line this week, those without a Monday night alternative may be better off rolling with a healthy RB2 if Jacobs' availability is still up in the air Sunday morning.",
+      "metadata": {
+        "description": "Green Bay Packers running back Josh Jacobs (quadriceps) missed practice Friday ahead of Monday night's matchup against the Houston Texans. Jacobs has averaged 21 touches per game over his last four outings but just 3.4 yards per carry. Houston has given up at least 113 rushing yards and a touchdown to opposing running backs in three straight games. Jacobs checks in as RotoBaller's RB23 for Week 17 and offers some upside if he's healthy enough to handle his usual workload. Fantasy managers should keep an eye on Saturday's injury report and have a backup plan for Monday night. With so much on the line this week, those without a Monday night alternative may be better off rolling with a healthy RB2 if Jacobs' availability is still up in the air Sunday morning.",
+        "title": "Josh Jacobs a Risky RB2 Ahead of Monday Night",
+        "topic_id": "1444908423425585152",
+        "url": "https://www.rotoballer.com/player-news/josh-jacobs-a-risky-rb2-ahead-of-monday-night/2036487"
+      },
+      "nfl_team": "GB",
+      "player_id": "5850",
+      "player_name": "Josh Jacobs",
+      "position": "RB",
+      "published": 1798837151000,
+      "source": "rotoballer",
+      "source_key": "232735",
+      "story_id": "nfl|5850|rotoballer|232735|1798837151000",
+      "title": "Josh Jacobs a Risky RB2 Ahead of Monday Night",
+      "url": "https://www.rotoballer.com/player-news/josh-jacobs-a-risky-rb2-ahead-of-monday-night/2036487"
+    },
+    {
+      "analysis": null,
+      "description": "Pittsburgh Steelers quarterback Drew Allar, a third-round pick in the 2026 NFL Draft, is set to make the first start of his professional career against the Tennessee Titans in Week 17. Allar entered last week's contest in the fourth quarter after Will Howard threw his fourth interception and immediately made an impact, completing all six of his passes and scoring a rushing touchdown on his first drive. He should be able to replicate some of that success against a Tennessee defense allowing the most passing yards per game and the most fantasy points to opposing quarterbacks. That said, the Steelers' offensive woes and play-calling issues throughout the season have been well documented. Even if Allar flashes some potential as a starting-caliber quarterback, the rookie should not be considered in fantasy lineups, especially with a championship on the line in most leagues. The 22-year-old is best viewed as an intriguing dynasty stash as the NFL regular season comes to a close.",
+      "metadata": {
+        "description": "Pittsburgh Steelers quarterback Drew Allar, a third-round pick in the 2026 NFL Draft, is set to make the first start of his professional career against the Tennessee Titans in Week 17. Allar entered last week's contest in the fourth quarter after Will Howard threw his fourth interception and immediately made an impact, completing all six of his passes and scoring a rushing touchdown on his first drive. He should be able to replicate some of that success against a Tennessee defense allowing the most passing yards per game and the most fantasy points to opposing quarterbacks. That said, the Steelers' offensive woes and play-calling issues throughout the season have been well documented. Even if Allar flashes some potential as a starting-caliber quarterback, the rookie should not be considered in fantasy lineups, especially with a championship on the line in most leagues. The 22-year-old is best viewed as an intriguing dynasty stash as the NFL regular season comes to a close.",
+        "title": "Drew Allar Draws Great Matchup in First Career Start",
+        "topic_id": "1444908423425585153",
+        "url": "https://www.rotoballer.com/player-news/drew-allar-draws-great-matchup-in-first-career-start/2036485"
+      },
+      "nfl_team": "PIT",
+      "player_id": "13289",
+      "player_name": "Drew Allar",
+      "position": "QB",
+      "published": 1798837092000,
+      "source": "rotoballer",
+      "source_key": "232736",
+      "story_id": "nfl|13289|rotoballer|232736|1798837092000",
+      "title": "Drew Allar Draws Great Matchup in First Career Start",
+      "url": "https://www.rotoballer.com/player-news/drew-allar-draws-great-matchup-in-first-career-start/2036485"
+    },
+    {
       "analysis": "After back-to-back absences on the 49ers' injury report Wednesday and Thursday, Samuel's presence during the open portion of practice at least offers a sign of progress. He still seems unlikely to play Sunday against the Eagles, but he could perhaps come back for Week 18 if the 49ers still have anything to play for.",
       "description": "Samuel (shoulder) worked on the side during the portion of Friday's practice open to the media, Nick Wagoner of ESPN.com reports.",
       "metadata": {
@@ -790,6 +1235,26 @@
       "story_id": "nfl|13305|rotowire|656307|1798836438000",
       "title": "Mike Washington - Out this week",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Dallas Cowboys head coach Brian Schottenheimer was asked on Thursday about his relationship with wide receiver George Pickens after Pickens was fined $100,000 for refusing to speak to the media, according to Nick Harris of the Fort Worth Star-Telegram. \"I'm aware of George's comments, and this is what I'll say. At the heart of this deal, I have very open and honest conversations with GP in all matters. I think that's my responsibility as the head coach of this football team. I don't do it just with George, I do it with everybody. When you have those conversations, you talk through things, you discuss a lot of different things, and you move forward. And there are times where we don't always agree on things, and that's OK. That's part of what pro football is about. Again, it's my responsibility to have those conversations, and those conversations will remain private. I've said this on a number of occasions; I'm very, very proud of GP for how he's responded on the football field. He loves the game, and he's a very, very talented player,\" Schottenheimer said. Pickens has not spoken to the media since Oct. 23 and has not talked after a game since Nov. 22. He's also been fined by the team for missing or being late to meetings during the season. The 25-year-old will play this Sunday against the division-rival New York Giants, though, and he could be in line for a second straight big game with CeeDee Lamb (concussion) doubtful to play. Pickens has recorded 1,000 receiving yards for a second straight season in Dallas and is coming off a 10-catch, 93-yard, two-touchdown performance in the Week 16 loss to the Jacksonville Jaguars on Sunday night.",
+      "metadata": {
+        "description": "Dallas Cowboys head coach Brian Schottenheimer was asked on Thursday about his relationship with wide receiver George Pickens after Pickens was fined $100,000 for refusing to speak to the media, according to Nick Harris of the Fort Worth Star-Telegram. \"I'm aware of George's comments, and this is what I'll say. At the heart of this deal, I have very open and honest conversations with GP in all matters. I think that's my responsibility as the head coach of this football team. I don't do it just with George, I do it with everybody. When you have those conversations, you talk through things, you discuss a lot of different things, and you move forward. And there are times where we don't always agree on things, and that's OK. That's part of what pro football is about. Again, it's my responsibility to have those conversations, and those conversations will remain private. I've said this on a number of occasions; I'm very, very proud of GP for how he's responded on the football field. He loves the game, and he's a very, very talented player,\" Schottenheimer said. Pickens has not spoken to the media since Oct. 23 and has not talked after a game since Nov. 22. He's also been fined by the team for missing or being late to meetings during the season. The 25-year-old will play this Sunday against the division-rival New York Giants, though, and he could be in line for a second straight big game with CeeDee Lamb (concussion) doubtful to play. Pickens has recorded 1,000 receiving yards for a second straight season in Dallas and is coming off a 10-catch, 93-yard, two-touchdown performance in the Week 16 loss to the Jacksonville Jaguars on Sunday night.",
+        "title": "Brian Schottenheimer has had Open Conversations With George Pickens",
+        "topic_id": "1444903390076211200",
+        "url": "https://www.rotoballer.com/player-news/hc-schottenheimer-says-he-has-open-conversations-with-george-pickens-amid-recent/2035898"
+      },
+      "nfl_team": "DAL",
+      "player_id": "8137",
+      "player_name": "George Pickens",
+      "position": "WR",
+      "published": 1798835958000,
+      "source": "rotoballer",
+      "source_key": "232731",
+      "story_id": "nfl|8137|rotoballer|232731|1798835958000",
+      "title": "Brian Schottenheimer has had Open Conversations With George Pickens",
+      "url": "https://www.rotoballer.com/player-news/hc-schottenheimer-says-he-has-open-conversations-with-george-pickens-amid-recent/2035898"
     },
     {
       "analysis": "Adams was gearing up for a return last week but then felt \"grabbing\" in his hamstring during a practice. He didn't end up playing, hasn't practiced since, and will now miss another game. The Rams may be eliminated from playoff contention before Week 18, in which case Adams likely would sit even if his hamstring improves.",
@@ -873,6 +1338,66 @@
       "url": "https://www.fantasypros.com/nfl/news/630412/denzel-boston-hamstring-off-injury-report-week-17.php"
     },
     {
+      "analysis": null,
+      "description": "San Francisco 49ers rookie second-round wide receiver De'Zhaun Stribling (ankle) had a good week of practice, per head coach Kyle Shanahan, but he will not be activated from Injured Reserve to play on Sunday against the Philadelphia Eagles, according to Nick Wagoner of ESPN.com. Stribling was officially listed as questionable on the final Week 17 injury report on Friday. The 24-year-old rookie from Ole Miss practiced for the first time this week since suffering a deltoid sprain in his left ankle in his NFL debut in a Week 1 win over the division-rival Los Angeles Rams in Australia. Veteran wideouts Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) will both miss a second straight game this weekend, leaving Keenan Allen, Demarcus Robinson, and Jordan Watkins to start in three-wide sets in a plus matchup at home against the Eagles. The 49ers are taking their time with Stribling, but if he makes more strides in practice next week, he could be activated and return in the Week 18 regular-season finale versus the Arizona Cardinals. At the very least, he should be an option for the Niners in the postseason, but he might not have as big of a role as he did for the team during training camp and the preseason.",
+      "metadata": {
+        "description": "San Francisco 49ers rookie second-round wide receiver De'Zhaun Stribling (ankle) had a good week of practice, per head coach Kyle Shanahan, but he will not be activated from Injured Reserve to play on Sunday against the Philadelphia Eagles, according to Nick Wagoner of ESPN.com. Stribling was officially listed as questionable on the final Week 17 injury report on Friday. The 24-year-old rookie from Ole Miss practiced for the first time this week since suffering a deltoid sprain in his left ankle in his NFL debut in a Week 1 win over the division-rival Los Angeles Rams in Australia. Veteran wideouts Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) will both miss a second straight game this weekend, leaving Keenan Allen, Demarcus Robinson, and Jordan Watkins to start in three-wide sets in a plus matchup at home against the Eagles. The 49ers are taking their time with Stribling, but if he makes more strides in practice next week, he could be activated and return in the Week 18 regular-season finale versus the Arizona Cardinals. At the very least, he should be an option for the Niners in the postseason, but he might not have as big of a role as he did for the team during training camp and the preseason.",
+        "title": "De'Zhaun Stribling Will Not be Activated for Sunday",
+        "topic_id": "1444894581165420544",
+        "url": "https://www.rotoballer.com/player-news/dezhaun-stribling-will-not-be-activated-for-sunday/2036276"
+      },
+      "nfl_team": "SF",
+      "player_id": "13417",
+      "player_name": "De'Zhaun Stribling",
+      "position": "WR",
+      "published": 1798833913000,
+      "source": "rotoballer",
+      "source_key": "232727",
+      "story_id": "nfl|13417|rotoballer|232727|1798833913000",
+      "title": "De'Zhaun Stribling Will Not be Activated for Sunday",
+      "url": "https://www.rotoballer.com/player-news/dezhaun-stribling-will-not-be-activated-for-sunday/2036276"
+    },
+    {
+      "analysis": null,
+      "description": "Updating a previous report, Houston Texans running back Woody Marks (ankle) missed a second straight day of practice on Friday, according to the team. Things are trending in the wrong direction for Marks as the Texans continue preparing to face the Green Bay Packers at Lambeau Field in Week 17 on Monday Night Football. If the 26-year-old is a game-time decision for Monday night's contest, fantasy managers might be better off benching him and avoiding the risk, with Emarci Demercado and Jawhar Jordan being the handcuff options in a bad matchup on the road this week. Marks has underwhelmed in his second season in the NFL with the Texans in 2026, especially with David Montgomery (foot) missing multiple games with injuries. Volume has not been the problem; Marks has eight games with double-digit carries in his last 10 games, but he's averaging a mere 3.6 yards per attempt for 564 rushing yards and only two touchdowns on the ground in 14 games played. The former fourth-rounder from USC has pitched in 30 catches on 44 targets for 197 yards in the passing game as well. While lacking efficiency in Houston's lackluster rushing attack and now looking questionable to play during championship week, Marks ranks as RotoBaller's No. 38 fantasy RB in Week 17. Check back on Saturday to see if he can return to practice and give himself a shot at playing on Monday evening.",
+      "metadata": {
+        "description": "Updating a previous report, Houston Texans running back Woody Marks (ankle) missed a second straight day of practice on Friday, according to the team. Things are trending in the wrong direction for Marks as the Texans continue preparing to face the Green Bay Packers at Lambeau Field in Week 17 on Monday Night Football. If the 26-year-old is a game-time decision for Monday night's contest, fantasy managers might be better off benching him and avoiding the risk, with Emarci Demercado and Jawhar Jordan being the handcuff options in a bad matchup on the road this week. Marks has underwhelmed in his second season in the NFL with the Texans in 2026, especially with David Montgomery (foot) missing multiple games with injuries. Volume has not been the problem; Marks has eight games with double-digit carries in his last 10 games, but he's averaging a mere 3.6 yards per attempt for 564 rushing yards and only two touchdowns on the ground in 14 games played. The former fourth-rounder from USC has pitched in 30 catches on 44 targets for 197 yards in the passing game as well. While lacking efficiency in Houston's lackluster rushing attack and now looking questionable to play during championship week, Marks ranks as RotoBaller's No. 38 fantasy RB in Week 17. Check back on Saturday to see if he can return to practice and give himself a shot at playing on Monday evening.",
+        "title": "Woody Marks Officially Misses Practice Again on Friday",
+        "topic_id": "1444893322526072832",
+        "url": "https://www.rotoballer.com/player-news/woody-marks-tank-dell-officially-miss-practice-for-second-straight-day-friday/2036224"
+      },
+      "nfl_team": "HOU",
+      "player_id": "12474",
+      "player_name": "Woody Marks",
+      "position": "RB",
+      "published": 1798833433000,
+      "source": "rotoballer",
+      "source_key": "232726",
+      "story_id": "nfl|12474|rotoballer|232726|1798833433000",
+      "title": "Woody Marks Officially Misses Practice Again on Friday",
+      "url": "https://www.rotoballer.com/player-news/woody-marks-tank-dell-officially-miss-practice-for-second-straight-day-friday/2036224"
+    },
+    {
+      "analysis": null,
+      "description": "The New York Giants placed quarterback J.J. McCarthy (thumb) on Injured Reserve on Friday, according to Mike Garafolo of the NFL Network. McCarthy will now be forced to sit out for four games after fracturing his right thumb in the Monday night loss to the Detroit Lions. The 23-year-old will miss the final two regular-season games against the Dallas Cowboys and Philadelphia Eagles, and then will be forced to miss two postseason games if the Giants advance that far. Veteran Jameis Winston is expected to start the final two regular-season games, but if New York advances to the playoffs, Jaxson Dart (knee) could be in play to return after having knee surgery in late September. McCarthy, the 10th overall pick by the Minnesota Vikings in the 2024 NFL Draft, has not lived up to his draft pedigree and has dealt with various injuries along the way. After missing all of his rookie campaign with a knee injury, the Michigan star has played in 21 games (19 starts) over the last two years for Minnesota and New York. He showed some positive signs in 11 games (nine starts) in 2026 after being traded to the Giants, but ultimately, he had a low ceiling as a QB2 streamer in superflex fantasy leagues, and as long as Dart is healthy next year, he'll be set for backup duties if he stays in the Big Apple. McCarthy ends 2026 with a 58.2% completion percentage, 2,075 passing yards, nine touchdowns, and six interceptions.",
+      "metadata": {
+        "description": "The New York Giants placed quarterback J.J. McCarthy (thumb) on Injured Reserve on Friday, according to Mike Garafolo of the NFL Network. McCarthy will now be forced to sit out for four games after fracturing his right thumb in the Monday night loss to the Detroit Lions. The 23-year-old will miss the final two regular-season games against the Dallas Cowboys and Philadelphia Eagles, and then will be forced to miss two postseason games if the Giants advance that far. Veteran Jameis Winston is expected to start the final two regular-season games, but if New York advances to the playoffs, Jaxson Dart (knee) could be in play to return after having knee surgery in late September. McCarthy, the 10th overall pick by the Minnesota Vikings in the 2024 NFL Draft, has not lived up to his draft pedigree and has dealt with various injuries along the way. After missing all of his rookie campaign with a knee injury, the Michigan star has played in 21 games (19 starts) over the last two years for Minnesota and New York. He showed some positive signs in 11 games (nine starts) in 2026 after being traded to the Giants, but ultimately, he had a low ceiling as a QB2 streamer in superflex fantasy leagues, and as long as Dart is healthy next year, he'll be set for backup duties if he stays in the Big Apple. McCarthy ends 2026 with a 58.2% completion percentage, 2,075 passing yards, nine touchdowns, and six interceptions.",
+        "title": "J.J. McCarthy Placed on Injured Reserve, Out at Least Four Games",
+        "topic_id": "1444890805318729728",
+        "url": "https://www.rotoballer.com/player-news/j-j-mccarthy-placed-on-ir-out-at-least-four-games/2036293"
+      },
+      "nfl_team": "NYG",
+      "player_id": "11565",
+      "player_name": "J.J. McCarthy",
+      "position": "QB",
+      "published": 1798832774000,
+      "source": "rotoballer",
+      "source_key": "232725",
+      "story_id": "nfl|11565|rotoballer|232725|1798832774000",
+      "title": "J.J. McCarthy Placed on Injured Reserve, Out at Least Four Games",
+      "url": "https://www.rotoballer.com/player-news/j-j-mccarthy-placed-on-ir-out-at-least-four-games/2036293"
+    },
+    {
       "analysis": "Kincaid will look to progress through pregame testing without any issues in hopes of suiting up against the Dolphins. Jackson Hawes and Zach Davidson could be in line for large workloads at tight end with Dawson Knox (ankle/knee) already ruled out.",
       "description": "Dalton Kincaid (hip) is questionable for Week 17 for the Buffalo Bills against the Miami Dolphins according to Cameron Wolfe.",
       "metadata": {
@@ -894,6 +1419,46 @@
       "url": "https://www.fantasypros.com/nfl/news/630408/dalton-kincaid-hip-questionable-week-17.php"
     },
     {
+      "analysis": null,
+      "description": "Rookie tight end Eli Stowers saw just one target and did not catch a pass for the Philadelphia Eagles in a 17-13 loss to the Houston Texans in Week 16, despite playing 27 offensive snaps. He will look to rebound and get more involved in Week 17 against the San Francisco 49ers. According to Pro Football Reference, San Francisco gives up 7.7 fantasy points per game to tight ends (17th in the NFL). The 49ers also allow 220.8 passing yards per game (16th in the NFL). While Philadelphia's leading wide receiver DeVonta Smith (calf), has been ruled out against the 49ers, Stowers still has plenty of competition for targets. In the tight end room, Dallas Goedert leads the way, while Zach Ertz, Johnny Mundt and Grant Calcaterra could be involved as well. At wide receiver, the Eagles will look to Makai Lemon and others. Through nine appearances in 2026, Stowers has recorded 10 receptions on 17 targets for 108 yards (10.8 yards per reception). He has not yet scored a touchdown in the NFL. Stowers ranks as RotoBaller's No. 45 tight end for Week 17. It would not be wise to start Stowers against the 49ers.",
+      "metadata": {
+        "description": "Rookie tight end Eli Stowers saw just one target and did not catch a pass for the Philadelphia Eagles in a 17-13 loss to the Houston Texans in Week 16, despite playing 27 offensive snaps. He will look to rebound and get more involved in Week 17 against the San Francisco 49ers. According to Pro Football Reference, San Francisco gives up 7.7 fantasy points per game to tight ends (17th in the NFL). The 49ers also allow 220.8 passing yards per game (16th in the NFL). While Philadelphia's leading wide receiver DeVonta Smith (calf), has been ruled out against the 49ers, Stowers still has plenty of competition for targets. In the tight end room, Dallas Goedert leads the way, while Zach Ertz, Johnny Mundt and Grant Calcaterra could be involved as well. At wide receiver, the Eagles will look to Makai Lemon and others. Through nine appearances in 2026, Stowers has recorded 10 receptions on 17 targets for 108 yards (10.8 yards per reception). He has not yet scored a touchdown in the NFL. Stowers ranks as RotoBaller's No. 45 tight end for Week 17. It would not be wise to start Stowers against the 49ers.",
+        "title": "Will Rookie Eli Stowers Be More Involved for Eagles Vs. 49ers?",
+        "topic_id": "1444888288946036736",
+        "url": "https://www.rotoballer.com/player-news/will-rookie-eli-stowers-be-more-involved-for-eagles-vs-49ers/2036431"
+      },
+      "nfl_team": "PHI",
+      "player_id": "13349",
+      "player_name": "Eli Stowers",
+      "position": "TE",
+      "published": 1798832411000,
+      "source": "rotoballer",
+      "source_key": "232721",
+      "story_id": "nfl|13349|rotoballer|232721|1798832411000",
+      "title": "Will Rookie Eli Stowers Be More Involved for Eagles Vs. 49ers?",
+      "url": "https://www.rotoballer.com/player-news/will-rookie-eli-stowers-be-more-involved-for-eagles-vs-49ers/2036431"
+    },
+    {
+      "analysis": null,
+      "description": "Philadelphia Eagles wide receiver Darius Cooper (knee) is questionable for the Week 17 matchup versus the San Francisco 49ers. If he is able to play, Cooper could work as Philadelphia's No. 2 wide receiver behind Makai Lemon, as DeVonta Smith (calf) will not play in Week 17. Cooper did not practice on Wednesday, but logged limited sessions on Thursday and Friday this week. He has missed the last two games due to the knee injury, including a Week 16 loss to the Houston Texans and a Week 15 defeat to the Seattle Seahawks. Cooper played a fairly high number of offensive snaps for the Eagles prior to the injury, as he amassed 547 snaps through 13 appearances in 2026, but the consistency has not been there for Cooper, and his production has been low. Cooper has recorded three receptions or more in just two games this season, and he has only produced 305 receiving yards. Cooper has found the end zone on 22.7% of his receptions, though, as he has scored five touchdowns on just 22 receptions in 2026. Cooper faces a San Francisco defense this weekend that allows 220.8 passing yards per game (16th in the NFL) and, according to Pro Football Reference, 20.6 fantasy points per game to wide receivers (14th in the NFL). Cooper should not be started in fantasy lineups.",
+      "metadata": {
+        "description": "Philadelphia Eagles wide receiver Darius Cooper (knee) is questionable for the Week 17 matchup versus the San Francisco 49ers. If he is able to play, Cooper could work as Philadelphia's No. 2 wide receiver behind Makai Lemon, as DeVonta Smith (calf) will not play in Week 17. Cooper did not practice on Wednesday, but logged limited sessions on Thursday and Friday this week. He has missed the last two games due to the knee injury, including a Week 16 loss to the Houston Texans and a Week 15 defeat to the Seattle Seahawks. Cooper played a fairly high number of offensive snaps for the Eagles prior to the injury, as he amassed 547 snaps through 13 appearances in 2026, but the consistency has not been there for Cooper, and his production has been low. Cooper has recorded three receptions or more in just two games this season, and he has only produced 305 receiving yards. Cooper has found the end zone on 22.7% of his receptions, though, as he has scored five touchdowns on just 22 receptions in 2026. Cooper faces a San Francisco defense this weekend that allows 220.8 passing yards per game (16th in the NFL) and, according to Pro Football Reference, 20.6 fantasy points per game to wide receivers (14th in the NFL). Cooper should not be started in fantasy lineups.",
+        "title": "Darius Cooper Could Return and Play Increased Role Vs. 49ers",
+        "topic_id": "1444888288941842432",
+        "url": "https://www.rotoballer.com/player-news/darius-cooper-could-return-and-play-increased-role-vs-49ers/2036429"
+      },
+      "nfl_team": "PHI",
+      "player_id": "13150",
+      "player_name": "Darius Cooper",
+      "position": "WR",
+      "published": 1798832356000,
+      "source": "rotoballer",
+      "source_key": "232722",
+      "story_id": "nfl|13150|rotoballer|232722|1798832356000",
+      "title": "Darius Cooper Could Return and Play Increased Role Vs. 49ers",
+      "url": "https://www.rotoballer.com/player-news/darius-cooper-could-return-and-play-increased-role-vs-49ers/2036429"
+    },
+    {
       "analysis": "Moore will not suit up after being unable to practice throughout the week for head coach Joe Brady, with Khalil Shakir, Keon Coleman, and Tyrell Shavers to see increased snaps against the Dolphins Sunday.",
       "description": "DJ Moore (knee) has been ruled out for Week 17's matchup between the Buffalo Bills and Miami Dolphins according to Cameron Wolfe.",
       "metadata": {
@@ -913,6 +1478,66 @@
       "story_id": "nfl|4983|fantasy_pros|630406|1798832121572",
       "title": "DJ Moore (knee) ruled out for Week 17",
       "url": "https://www.fantasypros.com/nfl/news/630406/dj-moore-knee-ruled-out-week-17.php"
+    },
+    {
+      "analysis": null,
+      "description": "Philadelphia Eagles tight end Dallas Goedert is still a vital part of the offense despite the injuries he has dealt with and the revolving door of quarterbacks the Eagles have had in 2026. According to RotoBaller, Goedert averages 7.0 fantasy points per game (half-PPR), providing a solid floor for fantasy managers. He has recorded 36 receptions on 48 targets for 394 yards (10.9 yards per catch) and two touchdowns in 10 games in 2026. Last time out, in a Week 16 loss to the Houston Texans, Goedert caught all three of his targets for 39 yards (13.0 yards per reception) while playing with quarterback Tanner McKee. In Week 17, Goedert matches up with a San Francisco 49ers defense that surrenders 220.8 passing yards per game (16th in the NFL). Additionally, per Pro Football Reference, San Francisco gives up 7.7 fantasy points per game to tight ends (17th in the NFL). With wide receiver DeVonta Smith (calf) ruled out in Week 17, Goedert could be Philadelphia's No. 1 option in the passing game. Goedert ranks as RotoBaller's No. 22 tight end this week.",
+      "metadata": {
+        "description": "Philadelphia Eagles tight end Dallas Goedert is still a vital part of the offense despite the injuries he has dealt with and the revolving door of quarterbacks the Eagles have had in 2026. According to RotoBaller, Goedert averages 7.0 fantasy points per game (half-PPR), providing a solid floor for fantasy managers. He has recorded 36 receptions on 48 targets for 394 yards (10.9 yards per catch) and two touchdowns in 10 games in 2026. Last time out, in a Week 16 loss to the Houston Texans, Goedert caught all three of his targets for 39 yards (13.0 yards per reception) while playing with quarterback Tanner McKee. In Week 17, Goedert matches up with a San Francisco 49ers defense that surrenders 220.8 passing yards per game (16th in the NFL). Additionally, per Pro Football Reference, San Francisco gives up 7.7 fantasy points per game to tight ends (17th in the NFL). With wide receiver DeVonta Smith (calf) ruled out in Week 17, Goedert could be Philadelphia's No. 1 option in the passing game. Goedert ranks as RotoBaller's No. 22 tight end this week.",
+        "title": "Dallas Goedert Has Safe Floor in Matchup Vs. 49ers",
+        "topic_id": "1444887030545793025",
+        "url": "https://www.rotoballer.com/player-news/dallas-goedert-has-safe-floor-in-matchup-vs-49ers/2036422"
+      },
+      "nfl_team": "PHI",
+      "player_id": "5022",
+      "player_name": "Dallas Goedert",
+      "position": "TE",
+      "published": 1798832055000,
+      "source": "rotoballer",
+      "source_key": "232717",
+      "story_id": "nfl|5022|rotoballer|232717|1798832055000",
+      "title": "Dallas Goedert Has Safe Floor in Matchup Vs. 49ers",
+      "url": "https://www.rotoballer.com/player-news/dallas-goedert-has-safe-floor-in-matchup-vs-49ers/2036422"
+    },
+    {
+      "analysis": null,
+      "description": "First-round rookie wide receiver Makai Lemon should operate as the No. 1 wide receiver for the Philadelphia Eagles in a Week 17 matchup against the 49ers, as DeVonta Smith (calf) has been ruled out for the game. Lemon continues to see opportunities for Philadelphia, but he doesn't produce big fantasy football numbers because he doesn't often put up a lot of receiving yards or record many touchdowns. Through 15 games in 2026, Lemon has amassed a team-high 58 receptions (on 84 targets) for 532 yards (9.2 yards per reception) and two touchdowns. According to RotoBaller, Lemon averages just 6.2 fantasy points per game (half-PPR). He has not recorded more than 67 receiving yards in a game this season. Most recently, in a 17-13 loss to the Houston Texans in Week 16, Lemon was tied for the team-high in targets (seven) and led the Eagles in receptions (four), but ranked just third on the squad with 34 receiving yards. The 49ers allow 220.8 passing yards per game (16th in the NFL). According to Pro Football Reference, San Francisco allows 20.6 fantasy points per game to wide receivers (14th in the NFL). Lemon ranks as RotoBaller's 60th wide receiver for Week 17.",
+      "metadata": {
+        "description": "First-round rookie wide receiver Makai Lemon should operate as the No. 1 wide receiver for the Philadelphia Eagles in a Week 17 matchup against the 49ers, as DeVonta Smith (calf) has been ruled out for the game. Lemon continues to see opportunities for Philadelphia, but he doesn't produce big fantasy football numbers because he doesn't often put up a lot of receiving yards or record many touchdowns. Through 15 games in 2026, Lemon has amassed a team-high 58 receptions (on 84 targets) for 532 yards (9.2 yards per reception) and two touchdowns. According to RotoBaller, Lemon averages just 6.2 fantasy points per game (half-PPR). He has not recorded more than 67 receiving yards in a game this season. Most recently, in a 17-13 loss to the Houston Texans in Week 16, Lemon was tied for the team-high in targets (seven) and led the Eagles in receptions (four), but ranked just third on the squad with 34 receiving yards. The 49ers allow 220.8 passing yards per game (16th in the NFL). According to Pro Football Reference, San Francisco allows 20.6 fantasy points per game to wide receivers (14th in the NFL). Lemon ranks as RotoBaller's 60th wide receiver for Week 17.",
+        "title": "Makai Lemon Should Operate as No. 1 WR for Eagles Vs. 49ers",
+        "topic_id": "1444887030545793024",
+        "url": "https://www.rotoballer.com/player-news/makai-lemon-should-operate-as-no-1-wr-for-eagles-vs-49ers/2036420"
+      },
+      "nfl_team": "PHI",
+      "player_id": "13294",
+      "player_name": "Makai Lemon",
+      "position": "WR",
+      "published": 1798831993000,
+      "source": "rotoballer",
+      "source_key": "232718",
+      "story_id": "nfl|13294|rotoballer|232718|1798831993000",
+      "title": "Makai Lemon Should Operate as No. 1 WR for Eagles Vs. 49ers",
+      "url": "https://www.rotoballer.com/player-news/makai-lemon-should-operate-as-no-1-wr-for-eagles-vs-49ers/2036420"
+    },
+    {
+      "analysis": null,
+      "description": "Philadelphia Eagles running back Tank Bigsby is coming off of a Week 16 performance in which he set a new season high in rushing yards with 69 on 12 carries (5.8 yards per carry) and recorded a touchdown in a 17-13 loss to the Houston Texans. Bigsby added two receptions against the Texans, but he lost a combined 12 yards on those catches. Bigsby played 20 offensive snaps in the Thursday Night Football tilt, but he trailed fellow running back AJ Dillon, who played 37 snaps. However, Bigsby outproduced Dillon on the ground despite having fewer carries. Dillon tallied 44 rushing yards on 14 carries (3.1 yards per carry) and two catches on four targets for 14 yards (7.0 yards per reception) against Houston. With Saquon Barkley (neck) on injured reserve and Will Shipley (abdomen) out for Week 17 against the San Francisco 49ers, Bigsby has another opportunity to lead Philadelphia's run game. It will be easier said than done, though, as the 49ers allow just 84.7 rushing yards per game, which is tied for the best mark in the NFL. Per Pro Football Reference, San Francisco allows just 13.3 fantasy points per game to running backs (second in the NFL). Bigsby ranks as RotoBaller's No. 42 running back for Week 17.",
+      "metadata": {
+        "description": "Philadelphia Eagles running back Tank Bigsby is coming off of a Week 16 performance in which he set a new season high in rushing yards with 69 on 12 carries (5.8 yards per carry) and recorded a touchdown in a 17-13 loss to the Houston Texans. Bigsby added two receptions against the Texans, but he lost a combined 12 yards on those catches. Bigsby played 20 offensive snaps in the Thursday Night Football tilt, but he trailed fellow running back AJ Dillon, who played 37 snaps. However, Bigsby outproduced Dillon on the ground despite having fewer carries. Dillon tallied 44 rushing yards on 14 carries (3.1 yards per carry) and two catches on four targets for 14 yards (7.0 yards per reception) against Houston. With Saquon Barkley (neck) on injured reserve and Will Shipley (abdomen) out for Week 17 against the San Francisco 49ers, Bigsby has another opportunity to lead Philadelphia's run game. It will be easier said than done, though, as the 49ers allow just 84.7 rushing yards per game, which is tied for the best mark in the NFL. Per Pro Football Reference, San Francisco allows just 13.3 fantasy points per game to running backs (second in the NFL). Bigsby ranks as RotoBaller's No. 42 running back for Week 17.",
+        "title": "Tank Bigsby Could Lead Philly's Backfield Vs. 49ers",
+        "topic_id": "1444887030600318976",
+        "url": "https://www.rotoballer.com/player-news/tank-bigsby-could-lead-phillys-backfield-vs-49ers/2036416"
+      },
+      "nfl_team": "PHI",
+      "player_id": "9225",
+      "player_name": "Tank Bigsby",
+      "position": "RB",
+      "published": 1798831872000,
+      "source": "rotoballer",
+      "source_key": "232719",
+      "story_id": "nfl|9225|rotoballer|232719|1798831872000",
+      "title": "Tank Bigsby Could Lead Philly's Backfield Vs. 49ers",
+      "url": "https://www.rotoballer.com/player-news/tank-bigsby-could-lead-phillys-backfield-vs-49ers/2036416"
     },
     {
       "analysis": "Higgins has heated back up in the Cincinnati passing attack of late, recording six or more receptions and over 95 receiving yards in two of his last three games. The streaky wideout could be in line for reduced snaps for a Bengals team with little to play for in a Week 18 matchup against the Cleveland Browns.",
@@ -978,6 +1603,26 @@
       "url": "https://www.fantasypros.com/nfl/news/630405/joe-burrow-tosses-four-touchdowns-week-17-win-over-ravens.php"
     },
     {
+      "analysis": null,
+      "description": "Green Bay Packers wide receiver Savion Williams is coming off his first career 100-yard receiving game after catching six of eight targets for 105 yards and a touchdown against the Chicago Bears. The second-year wideout has led Green Bay in receiving yards in consecutive games, catching 11 of 14 targets for 167 yards and a touchdown over that stretch. With Derek Stingley Jr. and Kamari Lassiter patrolling the outside, Williams could see plenty of Jalen Pitre in coverage Monday night. Williams has run 57% of his routes from the slot this season, where Houston has surrendered the third-fewest receiving yards. Despite his emerging role in Green Bay's passing attack, Williams checks in as RotoBaller's WR47 and remains a risky flex option with so much at stake in Week 17.",
+      "metadata": {
+        "description": "Green Bay Packers wide receiver Savion Williams is coming off his first career 100-yard receiving game after catching six of eight targets for 105 yards and a touchdown against the Chicago Bears. The second-year wideout has led Green Bay in receiving yards in consecutive games, catching 11 of 14 targets for 167 yards and a touchdown over that stretch. With Derek Stingley Jr. and Kamari Lassiter patrolling the outside, Williams could see plenty of Jalen Pitre in coverage Monday night. Williams has run 57% of his routes from the slot this season, where Houston has surrendered the third-fewest receiving yards. Despite his emerging role in Green Bay's passing attack, Williams checks in as RotoBaller's WR47 and remains a risky flex option with so much at stake in Week 17.",
+        "title": "Savion Williams Faces Tough Test Against Houston",
+        "topic_id": "1444883255059845120",
+        "url": "https://www.rotoballer.com/player-news/savion-williams-faces-tough-test-against-houston/2036408"
+      },
+      "nfl_team": "GB",
+      "player_id": "12482",
+      "player_name": "Savion Williams",
+      "position": "WR",
+      "published": 1798831455000,
+      "source": "rotoballer",
+      "source_key": "232715",
+      "story_id": "nfl|12482|rotoballer|232715|1798831455000",
+      "title": "Savion Williams Faces Tough Test Against Houston",
+      "url": "https://www.rotoballer.com/player-news/savion-williams-faces-tough-test-against-houston/2036408"
+    },
+    {
       "analysis": "After opening the week with back-to-back absences due to the illness, Estime returned to a limited practice Friday. Saints coach Kellen Moore said he expects Estime to play, in which case the RB will continue in his timeshare with Travis Etienne.",
       "description": "Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports.",
       "metadata": {
@@ -1016,6 +1661,26 @@
       "story_id": "nfl|9221|rotowire|656298|1798831136000",
       "title": "Jahmyr Gibbs - Practicing Friday",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Green Bay Packers wide receiver Christian Watson has seen 30 targets over his last three games but hasn't topped 60 receiving yards in any of those contests. Watson has averaged 14.8 PPR fantasy points during that stretch, down from his season average of 17.7. The 27-year-old is off the injury report after dealing with a quadriceps injury last week. However, Watson could find himself matched up against Pro Bowl cornerback Derek Stingley Jr. on Monday night. The Houston Texans have allowed just five players to eclipse 100 receiving yards in a game this season. While the matchup isn't ideal, Watson's recent target volume makes him difficult to bench. Ranked as RotoBaller's WR9 for Week 17, Watson should remain in starting lineups with a fantasy championship on the line.",
+      "metadata": {
+        "description": "Green Bay Packers wide receiver Christian Watson has seen 30 targets over his last three games but hasn't topped 60 receiving yards in any of those contests. Watson has averaged 14.8 PPR fantasy points during that stretch, down from his season average of 17.7. The 27-year-old is off the injury report after dealing with a quadriceps injury last week. However, Watson could find himself matched up against Pro Bowl cornerback Derek Stingley Jr. on Monday night. The Houston Texans have allowed just five players to eclipse 100 receiving yards in a game this season. While the matchup isn't ideal, Watson's recent target volume makes him difficult to bench. Ranked as RotoBaller's WR9 for Week 17, Watson should remain in starting lineups with a fantasy championship on the line.",
+        "title": "Christian Watson Looks to Bounce Back Against Texans",
+        "topic_id": "1444881996831526924",
+        "url": "https://www.rotoballer.com/player-news/christian-watson-looks-to-bounce-back-against-texans/2036398"
+      },
+      "nfl_team": "GB",
+      "player_id": "8167",
+      "player_name": "Christian Watson",
+      "position": "WR",
+      "published": 1798830971000,
+      "source": "rotoballer",
+      "source_key": "232714",
+      "story_id": "nfl|8167|rotoballer|232714|1798830971000",
+      "title": "Christian Watson Looks to Bounce Back Against Texans",
+      "url": "https://www.rotoballer.com/player-news/christian-watson-looks-to-bounce-back-against-texans/2036398"
     },
     {
       "analysis": "Brown fell victim to a strong Baltimore rushing defense Thursday night, rushing for less than 4.5 yards per carry for the first time in his last four games. The running back will look for more productive results in a Week 18 matchup against the Cleveland Browns.",
@@ -1118,6 +1783,46 @@
       "story_id": "nfl|10236|rotowire|656295|1798830130000",
       "title": "Dalton Kincaid - Listed as questionable for Week 17",
       "url": null
+    },
+    {
+      "analysis": null,
+      "description": "Seattle Seahawks wide receiver Cooper Kupp is not a trustworthy option in Week 17 against the Carolina Panthers. Kupp's volume has simply been too low to provide solid fantasy production. Kupp has caught just one pass in three of his last four games. The outlier came in Week 15 against the Eagles, in which Kupp caught six passes for 48 yards. With Seattle turning to a more run-heavy approach in recent weeks, there has not been much space for a pass catcher to produce for fantasy outside of wide receiver Jaxon Smith-Njigba. On the bright side, Kupp has scored six touchdowns this season, with five of them coming since Week 8. You could find yourself lucky in a deep league if Kupp finds the end zone. However, he is an extremely risky play should you decide to start him despite a matchup against the No. 26 defense against opposing wide receivers in fantasy.",
+      "metadata": {
+        "description": "Seattle Seahawks wide receiver Cooper Kupp is not a trustworthy option in Week 17 against the Carolina Panthers. Kupp's volume has simply been too low to provide solid fantasy production. Kupp has caught just one pass in three of his last four games. The outlier came in Week 15 against the Eagles, in which Kupp caught six passes for 48 yards. With Seattle turning to a more run-heavy approach in recent weeks, there has not been much space for a pass catcher to produce for fantasy outside of wide receiver Jaxon Smith-Njigba. On the bright side, Kupp has scored six touchdowns this season, with five of them coming since Week 8. You could find yourself lucky in a deep league if Kupp finds the end zone. However, he is an extremely risky play should you decide to start him despite a matchup against the No. 26 defense against opposing wide receivers in fantasy.",
+        "title": "Cooper Kupp Difficult to Trust in Week 17",
+        "topic_id": "1444878226059984896",
+        "url": "https://www.rotoballer.com/player-news/cooper-kupp-difficult-to-trust-in-week-17/2036387"
+      },
+      "nfl_team": "SEA",
+      "player_id": "4039",
+      "player_name": "Cooper Kupp",
+      "position": "WR",
+      "published": 1798830072000,
+      "source": "rotoballer",
+      "source_key": "232712",
+      "story_id": "nfl|4039|rotoballer|232712|1798830072000",
+      "title": "Cooper Kupp Difficult to Trust in Week 17",
+      "url": "https://www.rotoballer.com/player-news/cooper-kupp-difficult-to-trust-in-week-17/2036387"
+    },
+    {
+      "analysis": null,
+      "description": "Green Bay Packers wide receiver Matthew Golden has caught 12 of 17 targets for 197 yards and three touchdowns over his last three games. That's solid production considering Golden is averaging 8.8 targets per game this season. The second-year wideout draws a tough matchup Monday night against the Houston Texans, who have allowed the fewest fantasy points to opposing wide receivers over the last four weeks. Golden runs roughly 81% of his routes on the outside, and Houston has a talented cornerback tandem in Derek Stingley Jr. and Kamari Lassiter. The latter has allowed a 53.3% completion rate and a 69.3 passer rating when targeted this season. While the matchup could limit his ceiling, Golden checks in as RotoBaller's WR10 for Week 17 and remains a strong play in your fantasy championship lineup.",
+      "metadata": {
+        "description": "Green Bay Packers wide receiver Matthew Golden has caught 12 of 17 targets for 197 yards and three touchdowns over his last three games. That's solid production considering Golden is averaging 8.8 targets per game this season. The second-year wideout draws a tough matchup Monday night against the Houston Texans, who have allowed the fewest fantasy points to opposing wide receivers over the last four weeks. Golden runs roughly 81% of his routes on the outside, and Houston has a talented cornerback tandem in Derek Stingley Jr. and Kamari Lassiter. The latter has allowed a 53.3% completion rate and a 69.3 passer rating when targeted this season. While the matchup could limit his ceiling, Golden checks in as RotoBaller's WR10 for Week 17 and remains a strong play in your fantasy championship lineup.",
+        "title": "Matthew Golden Remains a WR1 Against Houston",
+        "topic_id": "1444878226068373504",
+        "url": "https://www.rotoballer.com/player-news/matthew-golden-remains-a-wr1-against-houston/2036383"
+      },
+      "nfl_team": "GB",
+      "player_id": "12501",
+      "player_name": "Matthew Golden",
+      "position": "WR",
+      "published": 1798829832000,
+      "source": "rotoballer",
+      "source_key": "232713",
+      "story_id": "nfl|12501|rotoballer|232713|1798829832000",
+      "title": "Matthew Golden Remains a WR1 Against Houston",
+      "url": "https://www.rotoballer.com/player-news/matthew-golden-remains-a-wr1-against-houston/2036383"
     },
     {
       "analysis": "Boston was added to the Browns' Week 17 injury report Thursday due to a listed hamstring injury. However, coach Todd Monken downplayed the wideout's downgrade in participation, noting that Boston simply had some hamstring tightness, so the team was cautious with him Thursday, per Scott Petrak of the Elyria Chronicle-Telegram. Following his return to practice Friday, Boston was cleared to face Indy on Sunday, and he'll look to build off a Week 16 effort that saw him catch five of his six targets for 79 yards and a touchdown in a 23-20 overtime loss to the Ravens this past Sunday.",
@@ -129214,146 +129919,6 @@
       "story_id": "nfl|6806|rotoballer|229402|1796289977000",
       "title": "\"It Wouldn't Be a Surprise\" if Giants Claim J.K. Dobbins",
       "url": "https://www.rotoballer.com/player-news/it-wouldnt-be-a-surprise-if-the-giants-claim-j-k-dobbins/2011132"
-    },
-    {
-      "analysis": "Price popped up on the injury report Wednesday after logging a kick return touchdown during the Week 12 win over the Falcons. Tai Felton could be in line to take over as the team's primary returner if Price ends up being sidelined versus the Panthers on Sunday.",
-      "description": "Price (groin) was a limited participant in Minnesota's practice Wednesday,Ben Goessling of The Minnesota Star Tribune reports.",
-      "metadata": {
-        "analysis": "Price popped up on the injury report Wednesday after logging a kick return touchdown during the Week 12 win over the Falcons. Tai Felton could be in line to take over as the team's primary returner if Price ends up being sidelined versus the Panthers on Sunday.",
-        "description": "Price (groin) was a limited participant in Minnesota's practice Wednesday,Ben Goessling of The Minnesota Star Tribune reports.",
-        "title": "Myles Price - Limited in practice",
-        "topic_id": "1434041936842358784"
-      },
-      "nfl_team": "MIN",
-      "player_id": "13075",
-      "player_name": "Myles Price",
-      "position": "WR",
-      "published": 1796264294000,
-      "source": "rotowire",
-      "source_key": "651138",
-      "story_id": "nfl|13075|rotowire|651138|1796264294000",
-      "title": "Myles Price - Limited in practice",
-      "url": null
-    },
-    {
-      "analysis": null,
-      "description": "Chicago Bears running back D'Andre Swift retains solid RB1 value despite a significant dip in snap share since teammate Kyle Monangai returned. Monangai missed Weeks 5-9 with multiple injuries, a period when Swift had the backfield almost entirely to himself. The latter saw bell-cow volume and was superb for fantasy, averaging 70.2% of the team's snaps. However, his efficiency would plummet. Swift has already been more effective with Monangai back in tow, and posted a career-high 97 receiving yards on 7-of-8 targets in a critical win over the Lions on Thanksgiving. He also averaged 7.22 yards per tote against a stout Detroit run defense. Jacksonville poses a similar threat, though they've given up the fourth-most receptions to RBs (58), setting up another favorable outing for Swift in Week 13. As it stands, he remains a reliable option at the position with a favorable schedule for the fantasy playoffs.",
-      "metadata": {
-        "description": "Chicago Bears running back D'Andre Swift retains solid RB1 value despite a significant dip in snap share since teammate Kyle Monangai returned. Monangai missed Weeks 5-9 with multiple injuries, a period when Swift had the backfield almost entirely to himself. The latter saw bell-cow volume and was superb for fantasy, averaging 70.2% of the team's snaps. However, his efficiency would plummet. Swift has already been more effective with Monangai back in tow, and posted a career-high 97 receiving yards on 7-of-8 targets in a critical win over the Lions on Thanksgiving. He also averaged 7.22 yards per tote against a stout Detroit run defense. Jacksonville poses a similar threat, though they've given up the fourth-most receptions to RBs (58), setting up another favorable outing for Swift in Week 13. As it stands, he remains a reliable option at the position with a favorable schedule for the fantasy playoffs.",
-        "title": "D'Andre Swift a Reliable RB1 Down the Stretch",
-        "topic_id": "1434107373856780288",
-        "url": "https://www.rotoballer.com/player-news/dandre-swift-a-reliable-rb1-down-the-stretch/2011058"
-      },
-      "nfl_team": "CHI",
-      "player_id": "6790",
-      "player_name": "D'Andre Swift",
-      "position": "RB",
-      "published": 1796261749000,
-      "source": "rotoballer",
-      "source_key": "229401",
-      "story_id": "nfl|6790|rotoballer|229401|1796261749000",
-      "title": "D'Andre Swift a Reliable RB1 Down the Stretch",
-      "url": "https://www.rotoballer.com/player-news/dandre-swift-a-reliable-rb1-down-the-stretch/2011058"
-    },
-    {
-      "analysis": null,
-      "description": "Chicago Bears running back Kyle Monangai is back on the fantasy radar following a two-touchdown performance in the team's win over the division-rival Detroit Lions on Thanksgiving. Monangai has been dismally inefficient over the previous two weeks, though that can be explained away as he's working back in after a long layoff due to thumb and toe injuries. Despite missing five games, the second-year pro has jumped right back into a critical role, leading the backfield with five red zone touches since his Week 11 return. Monangai's explosiveness will come back, but a more pressing issue is the emergence of backfield mate Salvon Ahmed. Ahmed has been efficient when called upon. Still, his usage may speak more to keeping Monangai and teammate D'Andre Swift fresh for a playoff run, as head coach Ben Johnson used just two backs earlier in the campaign before the former missed time. Monangai should stave off Ahmed, and though he takes a slight hit this week against a staunch Jaguars rush defense, he'll be a name to watch with the fantasy playoffs right around the corner.",
-      "metadata": {
-        "description": "Chicago Bears running back Kyle Monangai is back on the fantasy radar following a two-touchdown performance in the team's win over the division-rival Detroit Lions on Thanksgiving. Monangai has been dismally inefficient over the previous two weeks, though that can be explained away as he's working back in after a long layoff due to thumb and toe injuries. Despite missing five games, the second-year pro has jumped right back into a critical role, leading the backfield with five red zone touches since his Week 11 return. Monangai's explosiveness will come back, but a more pressing issue is the emergence of backfield mate Salvon Ahmed. Ahmed has been efficient when called upon. Still, his usage may speak more to keeping Monangai and teammate D'Andre Swift fresh for a playoff run, as head coach Ben Johnson used just two backs earlier in the campaign before the former missed time. Monangai should stave off Ahmed, and though he takes a slight hit this week against a staunch Jaguars rush defense, he'll be a name to watch with the fantasy playoffs right around the corner.",
-        "title": "Kyle Monangai Clawing Back to Fantasy Relevance",
-        "topic_id": "1434097306046566400",
-        "url": "https://www.rotoballer.com/player-news/kyle-monangai-clawing-back-to-fantasy-relevance/2011050"
-      },
-      "nfl_team": "CHI",
-      "player_id": "12534",
-      "player_name": "Kyle Monangai",
-      "position": "RB",
-      "published": 1796259494000,
-      "source": "rotoballer",
-      "source_key": "229399",
-      "story_id": "nfl|12534|rotoballer|229399|1796259494000",
-      "title": "Kyle Monangai Clawing Back to Fantasy Relevance",
-      "url": "https://www.rotoballer.com/player-news/kyle-monangai-clawing-back-to-fantasy-relevance/2011050"
-    },
-    {
-      "analysis": null,
-      "description": "Philadelphia Eagles wide receiver DeVonta Smith (glute, elbow) has shown promise since returning from an injury, flashing rapport with quarterback Joe Milton III as we approach the fantasy playoffs. Smith spent a large portion of the season dealing with a lingering hamstring issue, but has been productive nonetheless. Dating back to Week 2, the former first-round pick has notched double-digit targets and fantasy points in four of his last five appearances. More impressively, he's drawn 26 looks from Milton over the previous two weeks, with the next closest wideout posting a mere nine (Makai Lemon). There will be some ups and downs with an inexperienced Milton at the helm, and Smith's recent ailments put his status for Sunday's road tilt with the Cardinals in doubt. However, he's shown his ceiling at the perfect time, as Philadelphia is slated for favorable outings over the next two weeks, with the Colts on tap, too. The 28-year-old is picking up steam.",
-      "metadata": {
-        "description": "Philadelphia Eagles wide receiver DeVonta Smith (glute, elbow) has shown promise since returning from an injury, flashing rapport with quarterback Joe Milton III as we approach the fantasy playoffs. Smith spent a large portion of the season dealing with a lingering hamstring issue, but has been productive nonetheless. Dating back to Week 2, the former first-round pick has notched double-digit targets and fantasy points in four of his last five appearances. More impressively, he's drawn 26 looks from Milton over the previous two weeks, with the next closest wideout posting a mere nine (Makai Lemon). There will be some ups and downs with an inexperienced Milton at the helm, and Smith's recent ailments put his status for Sunday's road tilt with the Cardinals in doubt. However, he's shown his ceiling at the perfect time, as Philadelphia is slated for favorable outings over the next two weeks, with the Colts on tap, too. The 28-year-old is picking up steam.",
-        "title": "DeVonta Smith Showing Potential in Season's Final Stretch",
-        "topic_id": "1434091014045323264",
-        "url": "https://www.rotoballer.com/player-news/devonta-smith-showing-potential-in-seasons-final-stretch/2011045"
-      },
-      "nfl_team": "PHI",
-      "player_id": "7525",
-      "player_name": "DeVonta Smith",
-      "position": "WR",
-      "published": 1796258086000,
-      "source": "rotoballer",
-      "source_key": "229398",
-      "story_id": "nfl|7525|rotoballer|229398|1796258086000",
-      "title": "DeVonta Smith Showing Potential in Season's Final Stretch",
-      "url": "https://www.rotoballer.com/player-news/devonta-smith-showing-potential-in-seasons-final-stretch/2011045"
-    },
-    {
-      "analysis": null,
-      "description": "Buffalo Bills wide receiver Khalil Shakir currently ranks as the WR35 in PPR formats, but is trending down on the league's most run-heavy attack. Shakir's current standing as a back-end WR3/flex play is somewhat smoke and mirrors on a deeper look, as he's the WR46 on a points-per-game basis (9.6). In 11 appearances, he's hit double-digit fantasy points five times but hasn't shown much ceiling while competing with teammate DJ Moore for targets. Moreover, Buffalo sports the highest run-rate in the NFL (51.13%), and quarterback Josh Allen has been more prone to turnovers in 2026. Overall, the fifth-year pro out of Boise State is a solid role player for the Bills but presents as a middling option for owners. He'll also face a formidable stretch of defenses over the next few weeks, further hurting his potential. Shakir is a fine low-end floor play in deeper leagues, but offers little for managers in shallower formats.",
-      "metadata": {
-        "description": "Buffalo Bills wide receiver Khalil Shakir currently ranks as the WR35 in PPR formats, but is trending down on the league's most run-heavy attack. Shakir's current standing as a back-end WR3/flex play is somewhat smoke and mirrors on a deeper look, as he's the WR46 on a points-per-game basis (9.6). In 11 appearances, he's hit double-digit fantasy points five times but hasn't shown much ceiling while competing with teammate DJ Moore for targets. Moreover, Buffalo sports the highest run-rate in the NFL (51.13%), and quarterback Josh Allen has been more prone to turnovers in 2026. Overall, the fifth-year pro out of Boise State is a solid role player for the Bills but presents as a middling option for owners. He'll also face a formidable stretch of defenses over the next few weeks, further hurting his potential. Shakir is a fine low-end floor play in deeper leagues, but offers little for managers in shallower formats.",
-        "title": "Khalil Shakir's Fantasy Stock Sliding",
-        "topic_id": "1434088496653422592",
-        "url": "https://www.rotoballer.com/player-news/khalil-shakirs-fantasy-stock-sliding/2011041"
-      },
-      "nfl_team": "BUF",
-      "player_id": "8134",
-      "player_name": "Khalil Shakir",
-      "position": "WR",
-      "published": 1796257215000,
-      "source": "rotoballer",
-      "source_key": "229397",
-      "story_id": "nfl|8134|rotoballer|229397|1796257215000",
-      "title": "Khalil Shakir's Fantasy Stock Sliding",
-      "url": "https://www.rotoballer.com/player-news/khalil-shakirs-fantasy-stock-sliding/2011041"
-    },
-    {
-      "analysis": "Gainwell is required to miss at least the next four games while on IR, so his next chance to play is Week 17 against the Rams. Tucker hasn't logged a carry in any of his last four games while mostly operating on special teams as a kickoff returner, but he should see more involvement in the offense as the Buccaneers' RB2 while Gainwell is on the shelf. Tucker has 15 carries for 80 yards (5.3 YPC) and two touchdowns and one catch on as many targets for nine yards across nine games this season.",
-      "description": "Tucker is slated to be the Buccaneers' No. 2 backfield option behind Bucky Irving following Kenny Gainwell's (shoulder) placement on injured reserve Wednesday, Scott Smith of the team's official site reports.",
-      "metadata": {
-        "analysis": "Gainwell is required to miss at least the next four games while on IR, so his next chance to play is Week 17 against the Rams. Tucker hasn't logged a carry in any of his last four games while mostly operating on special teams as a kickoff returner, but he should see more involvement in the offense as the Buccaneers' RB2 while Gainwell is on the shelf. Tucker has 15 carries for 80 yards (5.3 YPC) and two touchdowns and one catch on as many targets for nine yards across nine games this season.",
-        "description": "Tucker is slated to be the Buccaneers' No. 2 backfield option behind Bucky Irving following Kenny Gainwell's (shoulder) placement on injured reserve Wednesday, Scott Smith of the team's official site reports.",
-        "title": "Sean Tucker - Set for RB2 duties sans Gainwell",
-        "topic_id": "1434009217387204608"
-      },
-      "nfl_team": "TB",
-      "player_id": "9506",
-      "player_name": "Sean Tucker",
-      "position": "RB",
-      "published": 1796256899000,
-      "source": "rotowire",
-      "source_key": "651090",
-      "story_id": "nfl|9506|rotowire|651090|1796256899000",
-      "title": "Sean Tucker - Set for RB2 duties sans Gainwell",
-      "url": null
-    },
-    {
-      "analysis": "Harris logged season highs in both catches (six) and targets (eight) during the Chargers' 35-10 loss to the Patriots in Week 12, with the second-year wide receiver finishing with 57 receiving yards. It appears as though he injured his back during that contest, but he'll have two more opportunities to log a full practice and avoid an injury designation ahead of Sunday's game against the Buccaneers. Harris has a 19-208-0 receiving line on 25 targets over his last five outings.",
-      "description": "Harris (back) was a limited participant in Wednesday's practice.",
-      "metadata": {
-        "analysis": "Harris logged season highs in both catches (six) and targets (eight) during the Chargers' 35-10 loss to the Patriots in Week 12, with the second-year wide receiver finishing with 57 receiving yards. It appears as though he injured his back during that contest, but he'll have two more opportunities to log a full practice and avoid an injury designation ahead of Sunday's game against the Buccaneers. Harris has a 19-208-0 receiving line on 25 targets over his last five outings.",
-        "description": "Harris (back) was a limited participant in Wednesday's practice.",
-        "title": "Tre' Harris - Dealing with back injury",
-        "topic_id": "1434007958068408320"
-      },
-      "nfl_team": "LAC",
-      "player_id": "12509",
-      "player_name": "Tre' Harris",
-      "position": "WR",
-      "published": 1796256419000,
-      "source": "rotowire",
-      "source_key": "651086",
-      "story_id": "nfl|12509|rotowire|651086|1796256419000",
-      "title": "Tre' Harris - Dealing with back injury",
-      "url": null
     }
   ]
 }
