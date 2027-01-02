@@ -3,38 +3,76 @@
 Undocumented Sleeper GraphQL feed for players rostered in this league.
 
 - Stored stories: **6412**
-- Newly captured: **38**
+- Newly captured: **19**
 
 ## Latest news
 
-- **NEW — Kaleb Johnson** — Kaleb Johnson - Could be available for Week 17 (2027-01-02T02:57:07Z)
+- **NEW — Caleb Douglas** — Caleb Douglas Is A Solid Starter after Breakout Performance (2027-01-02T07:31:12Z)
+  - Source: https://www.rotoballer.com/player-news/caleb-douglas-is-a-solid-starter-after-breakout-performance/2036652
+- **NEW — Kaytron Allen** — Kaytron Allen in a Growing Role (2027-01-02T07:21:11Z)
+  - Source: https://www.rotoballer.com/player-news/kaytron-allen-in-a-growing-role/2036647
+- **NEW — Ollie Gordon II** — Ollie Gordon II Remains a Fringe Starter in Most Formats (2027-01-02T07:13:16Z)
+  - Source: https://www.rotoballer.com/player-news/ollie-gordon-ii-remains-a-fringe-starter-in-most-formats/2036643
+- **NEW — Chris Olave** — Chris Olave Keeps Rolling Regardless of Signal Caller (2027-01-02T03:24:15Z)
+  - Source: https://www.rotoballer.com/player-news/chris-olave-keeps-rolling-regardless-of-signal-caller/2036604
+- **NEW — Kyren Williams** — Kyren Williams' Workload Quickly Evaporating (2027-01-02T03:08:14Z)
+  - Source: https://www.rotoballer.com/player-news/kyren-williams-workload-quickly-evaporating/2036602
+- **Kaleb Johnson** — Kaleb Johnson - Could be available for Week 17 (2027-01-02T02:57:07Z)
   - Head coach Matt LaFleur indicated Friday that making Johnson inactive in Week 16 was due to the second-year running back needing to improve on the details "of some of the things that we were doing." If Jacobs cannot play Monday, then Johnson would likely suit up as the Packers' RB3 behind Chris Brooks and MarShawn Lloyd.
-- **NEW — Kaelon Black** — Kaelon Black - San Francisco's RB1 for Week 17 (2027-01-02T02:42:10Z)
+- **NEW — Emeka Egbuka** — Emeka Egbuka Looking to Build on Season-Best Performance (2027-01-02T02:50:11Z)
+  - Source: https://www.rotoballer.com/player-news/emeka-egbuka-looking-to-build-on-season-best-performance/2036598
+- **Kaelon Black** — Kaelon Black - San Francisco's RB1 for Week 17 (2027-01-02T02:42:10Z)
   - Per Cam Inman of The San Jose Mercury News, McCaffrey is considered "week-to-week" due to his kidney injury, so Black could be the 49ers' top running back beyond Week 17. The rookie third-rounder is averaging 4.4 yards per carry and has found the end zone four times across 15 games, and he'll face an Eagles defense that will likely be without star defensive tackle Jalen Carter (neck/hand), who is listed as doubtful for Sunday's game.
+- **NEW — Javonte Williams** — Javonte Williams Fading Amid Tough Stretch (2027-01-02T02:34:16Z)
+  - Source: https://www.rotoballer.com/player-news/javonte-williams-fading-amid-tough-stretch/2036596
+- **NEW — Jalen Coker** — Jalen Coker Heating Back Up After Midseason Lull (2027-01-02T02:16:12Z)
+  - Source: https://www.rotoballer.com/player-news/jalen-coker-heating-back-up-after-midseason-lull/2036593
+- **NEW — Trey McBride** — Trey McBride's Rebound Potential High Against Raiders (2027-01-02T01:31:12Z)
+  - Source: https://www.rotoballer.com/player-news/trey-mcbrides-rebound-potential-high-against-raiders/2036583
+- **NEW — Reggie Virgil** — Reggie Virgil Is a Deep League Dart Throw (2027-01-02T01:30:11Z)
+  - Source: https://www.rotoballer.com/player-news/reggie-virgil-is-a-deep-league-dart-throw/2036581
+- **NEW — Harrison Wallace III** — Harrison Wallace III Has Rebound Potential Against Raiders (2027-01-02T01:24:15Z)
+  - Source: https://www.rotoballer.com/player-news/harrison-wallace-iii-has-rebound-potential-against-raiders/2036578
+- **NEW — Tyler Allgeier** — Tyler Allgeier Retains Fantasy Value in Week 17 Matchup (2027-01-02T01:21:12Z)
+  - Source: https://www.rotoballer.com/player-news/tyler-allgeier-retains-fantasy-value-in-week-17-matchup/2036576
+- **NEW — Jeremiyah Love** — Jeremiyah Love's Prospects Improve Against Raiders (2027-01-02T01:20:11Z)
+  - Source: https://www.rotoballer.com/player-news/jeremiyah-loves-prospects-improve-against-raiders/2036574
+- **NEW — Carson Beck** — Carson Beck Not Worth Betting On in Week 17 (2027-01-02T01:15:11Z)
+  - Source: https://www.rotoballer.com/player-news/carson-beck-not-worth-betting-on-in-week-17/2036572
+- **NEW — George Kittle** — George Kittle Could See More Targets During Teammates' Absence (2027-01-02T01:11:12Z)
+  - Source: https://www.rotoballer.com/player-news/george-kittle-could-see-more-targets-during-teammates-absence/2036566
+- **NEW — Demarcus Robinson** — Demarcus Robinson a Dart Throw for Week 17 (2027-01-02T01:10:11Z)
+  - Source: https://www.rotoballer.com/player-news/demarcus-robinson-a-dart-throw-for-week-17/2036564
+- **NEW — Keenan Allen** — Keenan Allen to Reprise WR1 Role in Week 17 (2027-01-02T01:08:18Z)
+  - Source: https://www.rotoballer.com/player-news/keenan-allen-to-reprise-wr1-role-in-week-17/2036562
+- **NEW — Kaelon Black** — Kaelon Black Pushed to Top of Depth Chart for Week 17 (2027-01-02T01:07:12Z)
+  - Source: https://www.rotoballer.com/player-news/kaelon-black-pushed-to-top-of-depth-chart-for-week-17/2036560
+- **NEW — Brock Purdy** — Brock Purdy Projected for Another Strong Showing in Fantasy Championship (2027-01-02T01:06:11Z)
+  - Source: https://www.rotoballer.com/player-news/brock-purdy-projected-for-another-strong-showing-in-fantasy-championship/2036558
 - **Demarcus Robinson** — Demarcus Robinson - Set to start again (2027-01-01T23:33:48Z)
   - Robinson made the most of the same opportunity last week, catching five of his team-high nine targets for 74 yards in a 20-9 loss at Kansas City. His 62 percent route share was tied for fourth on the team, behind TE George Kittle (84 percent), RB Christian McCaffrey (78 percent) and WR Keenan Allen (73 percent). With McCaffrey out this week, the safest bets for touches/targets are Kittle, Allen and RB Kaelon Black, with Robinson and WR Jordan Watkins also in the mix as big-play threats.
 - **Keenan Allen** — Keenan Allen - Primed for key role (2027-01-01T23:29:00Z)
   - With Evans and Samuel out last week, Allen and Demarcus Robinson combined for 153 yards on 17 targets in a 20-9 loss at Kansas City. The only other 49er with more than four targets was RB Christian McCaffrey, who is now week-to-week with a kidney issue. Meanwhile, rookie wideout De'Zhaun Stribling (ankle) still isn't ready, leaving Allen, Robinson and Jordan Watkins unchallenged atop the depth chart for Week 17. The Eagles are also banged up, of course, with CB Quinyon Mitchell (quad) ruled out and DT Jalen Carter (neck) deemed doubtful, not to mention the handful of starters on injured reserve. It's a good spot for Allen to cash in again, following last week's 7-79-0 receiving line (eight targets, 23 routes).
-- **NEW — Justin Herbert** — Shane Day has Let Justin Herbert "Play Ball" (2027-01-01T23:20:11Z)
+- **Justin Herbert** — Shane Day has Let Justin Herbert "Play Ball" (2027-01-01T23:20:11Z)
   - Source: https://www.rotoballer.com/player-news/shane-day-has-let-justin-herbert-play-ball/2036550
-- **NEW — Jalen Coker** — Jalen Coker Faces Difficult Matchup and Volatile Volume as a WR3 in Week 17 (2027-01-01T23:00:12Z)
+- **Jalen Coker** — Jalen Coker Faces Difficult Matchup and Volatile Volume as a WR3 in Week 17 (2027-01-01T23:00:12Z)
   - Source: https://www.rotoballer.com/player-news/jalen-coker-faces-difficult-matchup-and-volatile-volume-as-a-wr3-in-week-17/2036542
-- **NEW — Jeremiyah Love** — Jeremiyah Love Reminds Fantasy Managers of His Potential (2027-01-01T22:57:12Z)
+- **Jeremiyah Love** — Jeremiyah Love Reminds Fantasy Managers of His Potential (2027-01-01T22:57:12Z)
   - Source: https://www.rotoballer.com/player-news/jeremiyah-love-reminds-fantasy-managers-of-his-potential/2036540
-- **NEW — Jameson Williams** — Jameson Williams Offering More Consistency in the Fantasy Playoffs (2027-01-01T22:51:11Z)
+- **Jameson Williams** — Jameson Williams Offering More Consistency in the Fantasy Playoffs (2027-01-01T22:51:11Z)
   - Source: https://www.rotoballer.com/player-news/jameson-williams-offering-more-consistency-in-the-fantasy-playoffs/2036538
-- **NEW — Braelon Allen** — Braelon Allen Continues to Lead the Backfield as End of Season Approaches (2027-01-01T22:44:51Z)
+- **Braelon Allen** — Braelon Allen Continues to Lead the Backfield as End of Season Approaches (2027-01-01T22:44:51Z)
   - Source: https://www.rotoballer.com/player-news/braelon-allen-continues-to-lead-the-backfield-as-end-of-season-approaches/2036536
 - **De'Zhaun Stribling** — De'Zhaun Stribling will not be activated ahead of Week 17 (2027-01-01T22:40:22.662000Z)
   - Stribling had a good week of practice, but will not be activated. His return appears to be close, but with Stribling out in addition to Mike Evans and Deebo Samuel, the wide receiver group is awfully thin.
   - Source: https://www.fantasypros.com/nfl/news/630441/dezhaun-stribling-will-not-be-activated-ahead-week-17.php
-- **NEW — Harold Fannin Jr.** — Harold Fannin Jr. a Steady Tight End Play After Midseason QB Change (2027-01-01T22:40:11Z)
+- **Harold Fannin Jr.** — Harold Fannin Jr. a Steady Tight End Play After Midseason QB Change (2027-01-01T22:40:11Z)
   - Source: https://www.rotoballer.com/player-news/harold-fannin-jr-a-steady-tight-end-play-after-midseason-qb-change/2036534
 - **Darius Cooper** — Darius Cooper - Questionable for Week 17 (2027-01-01T22:38:38Z)
   - With DeVonta Smith (calf) already ruled out, Makai Lemon and Elijah Moore are left as Philadelphia's top healthy wide receivers. Cooper was a limited practice participant Thursday and Friday after sitting out the past two games. He should have a top-three role if he ends up playing.
-- **NEW — Malik Nabers** — Malik Nabers Could Benefit Under New Quarterback (2027-01-01T22:35:11Z)
+- **Malik Nabers** — Malik Nabers Could Benefit Under New Quarterback (2027-01-01T22:35:11Z)
   - Source: https://www.rotoballer.com/player-news/malik-nabers-could-benefit-under-new-quarterback/2036532
-- **NEW — Tetairoa McMillan** — Tetairoa McMillan to Retain High-End WR2 Value in Week 17 Uphill Battle (2027-01-01T22:30:11Z)
+- **Tetairoa McMillan** — Tetairoa McMillan to Retain High-End WR2 Value in Week 17 Uphill Battle (2027-01-01T22:30:11Z)
   - Source: https://www.rotoballer.com/player-news/tetairoa-mcmillan-to-retain-high-end-wr2-value-in-week-17-uphill-battle-vs-seahawks/2036530
 - **Deebo Samuel Sr.** — Deebo Samuel Sr. (shoulder) out against Eagles in Week 17 (2027-01-01T22:25:23.936000Z)
   - Samuel was deemed unlikely to play by HC Kyle Shanahan, and that has come to fruition. With Samuel out, the Niners are very short handed with Mike Evans also ruled out. De'Zhaun Stribling has made a return to practice, but it's up in the air as to when he will make his return. Keenan Allen and George Kittle will likely take on additional work.
@@ -51,7 +89,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Stribling logged his first practice reps this week since Week 1 prep, as he's been in recovery mode in the meantime due to a deltoid sprain in his left ankle. Head coach Kyle Shanahan relayed to Nick Wagoner of ESPN.com on Wednesday that "it's pretty unrealistic this week" to expect the rookie second-round pick to be available in Week 17, which now has been confirmed. With Mike Evans (Achilles) and Deebo Samuel (shoulder) also sidelined at the moment, Keenan Allen, Demarcus Robinson, Jordan Watkins, Brandin Cooks and Jacob Cowing are the healthy available wide receivers on the 49ers' active roster.
 - **Elijah Sarratt** — Elijah Sarratt - Not targeted in Week 17 loss (2027-01-01T22:14:46Z)
   - Sarratt's snap count was fourth most among Ravens wide receivers behind Ja'Kobi Lane (59), Zay Flowers (57) and practice squad member Gage Larvadain (26). Sarratt has been a healthy scratch for most of the season but has suited up for the Ravens' last four games. His role on offense has been minimal despite the absences of Rashod Bateman (Commissioner Exempt List) and Devontez Walker (knee, IR). The Ravens will wrap up their 2026 season in Week 18 against the Steelers.
-- **NEW — Juwan Johnson** — Juwan Johnson Remains Set Up for Success with Backup QB vs. Atlanta (2027-01-01T22:14:21Z)
+- **Juwan Johnson** — Juwan Johnson Remains Set Up for Success with Backup QB vs. Atlanta (2027-01-01T22:14:21Z)
   - Source: https://www.rotoballer.com/player-news/juwan-johnson-remains-set-up-for-success-with-backup-qb-vs-atlanta/2036526
 - **Tommy DeVito** — Tommy DeVito - Listed as questionable for Week 17 (2027-01-01T22:12:51Z)
   - DeVito's been managing a chest/rib injury that he sustained Dec. 10 against the Vikings, and he was listed as a limited practice participant Wednesday through Friday. Still, there's little doubt that he'll be available for Sunday night's 8:20 p.m. ET kickoff, with the more pressing question being whether DeVito and his teammates can reset and bounce back from last weekend's 34-0 loss to the Jets, a game in which the QB threw for just 49 yards, after having completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions in the Patriots' gutsy 23-20 win over the Chiefs in Week 15.
@@ -61,25 +99,25 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - One day after being listed as a non-participant due to a kidney issue, McCaffrey will miss his first game of the season in Week 17. Head coach Kyle Shanahan told Inman on Friday that McCaffrey is "week-to-week" after the running back relayed to the team that "he had discomfort Wednesday." Considering the prognosis, it's unclear if McCaffrey has a chance to play in Week 18, but if the  49ers -- who are 13-2 -- end up securing a first-round bye, they wouldn't open the playoffs until the divisional round. In the meantime, Kaelon Black will lead San Francisco's backfield, with Jordan James on hand for any RB reps that linger.
 - **Rhamondre Stevenson** — Rhamondre Stevenson - Listed as questionable for SNF (2027-01-01T22:04:46Z)
   - After logging three straight limited practices ahead of Week 16 action, Stevenson was listed as questionable for last Sunday's 34-0 loss to the Jets, a game in which he recorded a 53 percent snap share while carrying six times for 25 yards and catching all four of his targets for 19 yards. Given his official questionable designation, paired with the Patriots' 8:20 p.m. ET kickoff time this week, ideally we'll have added context regarding Stevenson's playing prospects ahead of the first wave of kickoffs this Sunday, but we'd be surprised if he ended up out. The Patriots will continue to be without TreVeyon Henderson (illness), in any case, with Corey Kiner and Lan Larison not on the injury report and thus slated to be in the team's Week 17 backfield mix.
-- **NEW — Pat Freiermuth** — Pat Freiermuth Not Worth the Risk in Week 17 (2027-01-01T22:02:54Z)
+- **Pat Freiermuth** — Pat Freiermuth Not Worth the Risk in Week 17 (2027-01-01T22:02:54Z)
   - Source: https://www.rotoballer.com/player-news/pat-freiermuth-not-worth-the-risk-in-week-17/2036524
 - **Deebo Samuel Sr.** — Deebo Samuel - Officially out this week (2027-01-01T21:59:06Z)
   - Samuel and Mike Evans (Achilles) are both ruled out for a second straight week, leaving Keenan Allen, Demarcus Robinson and Jordan Watkins as San Francisco's top wide receivers this weekend. Samuel was spotted doing some side work Friday, but it would still be surprising to see him on the field before the playoffs.
-- **NEW — Jonathon Brooks** — Jonathon Brooks and His Limited Role Do Not Belong in Lineups in Week 17 (2027-01-01T21:58:18Z)
+- **Jonathon Brooks** — Jonathon Brooks and His Limited Role Do Not Belong in Lineups in Week 17 (2027-01-01T21:58:18Z)
   - Source: https://www.rotoballer.com/player-news/jonathon-brooks-and-his-limited-role-do-not-belong-in-lineups-in-week-17/2036521
 - **Mike Evans** — Mike Evans - Ruled out for Sunday's game (2027-01-01T21:57:28Z)
   - Evans will miss a second straight game after sitting out practice all week. With Deebo Samuel (shoulder) also ruled out, the 49ers are left with Keenan Allen, Demarcus Robinson and Jordan Watkins as their top wide receivers in Week 17.
-- **NEW — Jordyn Tyson** — Jordyn Tyson Could Offer Deep-League Flex Value (2027-01-01T21:56:11Z)
+- **Jordyn Tyson** — Jordyn Tyson Could Offer Deep-League Flex Value (2027-01-01T21:56:11Z)
   - Source: https://www.rotoballer.com/player-news/jordyn-tyson-could-offer-deep-league-flex-value/2036519
-- **NEW — Chuba Hubbard** — Chuba Hubbard Not to Be Discounted Despite Tough Week 17 Opponent (2027-01-01T21:52:54Z)
+- **Chuba Hubbard** — Chuba Hubbard Not to Be Discounted Despite Tough Week 17 Opponent (2027-01-01T21:52:54Z)
   - Source: https://www.rotoballer.com/player-news/chuba-hubbard-disrespected-but-not-to-be-discounted-despite-tough-week-17-opponent/2036516
 - **J.J. McCarthy** — J.J. McCarthy - Lands on injured reserve (2027-01-01T21:52:19Z)
   - McCarthy is officially ineligible for the rest of the regular season and the first two rounds of the playoffs. Jameis Winston takes over as the Giants' starting quarterback for the stretch run, with Carson Wentz having been claimed on waivers Friday in order to back him up.
-- **NEW — Germie Bernard** — Germie Bernard Remains Off Fantasy Radar Against Titans (2027-01-01T21:51:12Z)
+- **Germie Bernard** — Germie Bernard Remains Off Fantasy Radar Against Titans (2027-01-01T21:51:12Z)
   - Source: https://www.rotoballer.com/player-news/germie-bernard-remains-off-fantasy-radar-against-titans/2036514
-- **NEW — Chris Olave** — Chris Olave Remains Strong WR1 for Week 17 (2027-01-01T21:49:16Z)
+- **Chris Olave** — Chris Olave Remains Strong WR1 for Week 17 (2027-01-01T21:49:16Z)
   - Source: https://www.rotoballer.com/player-news/chris-olave-remains-strong-wr1-for-week-17/2036512
-- **NEW — DK Metcalf** — DK Metcalf a Volume-Based Flex Option in Week 17 (2027-01-01T21:41:11Z)
+- **DK Metcalf** — DK Metcalf a Volume-Based Flex Option in Week 17 (2027-01-01T21:41:11Z)
   - Source: https://www.rotoballer.com/player-news/dk-metcalf-a-volume-based-flex-option-in-week-17/2036507
 - **Zach Charbonnet** — Zach Charbonnet - Clears concussion protocol (2027-01-01T21:38:31Z)
   - Charbonnet thus will miss just one game due to a concussion, while fellow RB Emanuel Wilson (shoulder) also is available in Week 17. As such, Charbonnet should be good for something along the lines of the 19.8 touches per game he's handled in four appearances since the Seahawks' Week 11 bye.
@@ -93,23 +131,23 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Source: https://www.fantasypros.com/nfl/news/630429/xavier-worthy-shoulder-ruled-out-week-17.php
 - **Jalen Nailor** — Jalen Nailor - Uncertain for Sunday (2027-01-01T21:35:15Z)
   - Nailor was a full practice participant Thursday but didn't take part Wednesday or Friday. An absence would free up more snaps for some combination of Jack Bech, Dareke Young and Malik Benson in an offense where TE Brock Bowers and RB Ashton Jeanty dominate the production.
-- **NEW — Travis Etienne Jr.** — Travis Etienne Jr. Could be a Deep-League Flex Play (2027-01-01T21:34:16Z)
+- **Travis Etienne Jr.** — Travis Etienne Jr. Could be a Deep-League Flex Play (2027-01-01T21:34:16Z)
   - Source: https://www.rotoballer.com/player-news/travis-etienne-jr-could-be-a-deep-league-flex-play/2036505
 - **Trey McBride** — Trey McBride - Set for Week 17 (2027-01-01T21:29:52Z)
   - McBride opened Week 17 prep with back-to-back limited listings due to a knee injury, but after logging a full session Friday, he's in the clear for Sunday's matchup. He's just 87 receiving yards shy of reaching 1,000 for a third consecutive season.
-- **NEW — Rico Dowdle** — Rico Dowdle Offers Limited Fantasy Appeal Against Titans (2027-01-01T21:28:17Z)
+- **Rico Dowdle** — Rico Dowdle Offers Limited Fantasy Appeal Against Titans (2027-01-01T21:28:17Z)
   - Source: https://www.rotoballer.com/player-news/rico-dowdle-offers-limited-fantasy-appeal-against-titans/2036500
 - **CeeDee Lamb** — CeeDee Lamb - Listed as doubtful for Week 17 (2027-01-01T21:28:16Z)
   - Lamb was injured in the fourth quarter of last week's loss to Jacksonville and didn't practice this week. Cowboys coach Brian Schottenheimer has already said that he doesn't expect Lamb to play. George Pickens gets a big boost in target-share projection, and Ryan Flournoy should take on extra snaps and targets.
-- **NEW — Audric Estime** — Audric Estime Offers Deep-League Flex Appeal (2027-01-01T21:21:12Z)
+- **Audric Estime** — Audric Estime Offers Deep-League Flex Appeal (2027-01-01T21:21:12Z)
   - Source: https://www.rotoballer.com/player-news/audric-estime-offers-deep-league-flex-appeal/2036495
 - **DeVonta Smith** — DeVonta Smith - Ruled out for Week 17 (2027-01-01T21:19:49Z)
   - After a third straight absence due to a calf injury during Week 17 prep, Smith will miss his sixth game of the campaign. With fellow WR Darius Cooper (knee) listed as questionable, Makai Lemon, Elijah Moore, Britain Covey and Emmanuel Henderson are the healthy options at the position on the Eagles' active roster.
-- **NEW — Jaylen Warren** — Jaylen Warren Could Surprise in Week 17 (2027-01-01T21:18:29Z)
+- **Jaylen Warren** — Jaylen Warren Could Surprise in Week 17 (2027-01-01T21:18:29Z)
   - Source: https://www.rotoballer.com/player-news/jaylen-warren-could-surprise-in-week-17/2036493
 - **Keon Coleman** — Keon Coleman - Set up for starring role? (2027-01-01T21:16:00Z)
   - The Bills are also banged up at tight end, with Dawson Knox (ankle/knee) and Keleki Latu (thumb) ruled out and Dalton Kincaid (hip) listed as questionable. It's a big opportunity for Coleman, who has finished south of 25 receiving yards in eight straight games. His season-long mark of 1.12 yards per route ranks 54th out of 66 WRs with 300-plus routes run this year.
-- **NEW — Spencer Rattler** — Spencer Rattler Sits in QB2 Territory for Week 17 (2027-01-01T21:12:11Z)
+- **Spencer Rattler** — Spencer Rattler Sits in QB2 Territory for Week 17 (2027-01-01T21:12:11Z)
   - Source: https://www.rotoballer.com/player-news/spencer-rattler-sits-in-qb2-territory-for-week-17/2036490
 - **Khalil Shakir** — Khalil Shakir - Locked in as top target (2027-01-01T21:10:25Z)
   - Shakir has scored touchdowns in four straight games, enjoying the most productive stretch of his career in an offense where Moore is also thriving. The Bills may not have anything left to play for by Week 18, but it shouldn't be too hard this Sunday to get Shakir the 37 yards he needs to reach 1,000 for the first time. With Moore out, fantasy managers will be expecting that and more.
@@ -119,9 +157,9 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - Gibbs was tacked on to the Lions' Week 17 injury report Thursday as limited due to an ankle issue. Earlier Friday, head coach Dan Campbell told Jeremy Reisman of PrideOfDetroit.com that Gibbs is "good to go" for Sunday's matchup, and the running back subsequently said that he isn't tending to any soreness in his ankle, with Thursday's absence from practice merely precautionary, per Reisman. Despite Gibbs' listing in advance of the weekend, it appears as if he'll be available this weekend, which will be confirmed about 90 minutes before a 4:25 p.m. ET kickoff.
 - **Xavier Worthy** — Xavier Worthy - Injury not serious (2027-01-01T20:59:41Z)
   - It sounds like the Chiefs expect Worthy to be available for the playoffs. We may not see him again during the regular season, which sets up a nice opportunity for any and all of Rashee Rice, Josh Downs, Cyrus Allen and Andrew Armstrong to pick up extra routes this Saturday against the Chargers.
-- **NEW — Josh Jacobs** — Josh Jacobs a Risky RB2 Ahead of Monday Night (2027-01-01T20:59:11Z)
+- **Josh Jacobs** — Josh Jacobs a Risky RB2 Ahead of Monday Night (2027-01-01T20:59:11Z)
   - Source: https://www.rotoballer.com/player-news/josh-jacobs-a-risky-rb2-ahead-of-monday-night/2036487
-- **NEW — Drew Allar** — Drew Allar Draws Great Matchup in First Career Start (2027-01-01T20:58:12Z)
+- **Drew Allar** — Drew Allar Draws Great Matchup in First Career Start (2027-01-01T20:58:12Z)
   - Source: https://www.rotoballer.com/player-news/drew-allar-draws-great-matchup-in-first-career-start/2036485
 - **Deebo Samuel Sr.** — Deebo Samuel - Works on side Friday (2027-01-01T20:57:39Z)
   - After back-to-back absences on the 49ers' injury report Wednesday and Thursday, Samuel's presence during the open portion of practice at least offers a sign of progress. He still seems unlikely to play Sunday against the Eagles, but he could perhaps come back for Week 18 if the 49ers still have anything to play for.
@@ -131,7 +169,7 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
   - One day removed from not practicing due to a kidney issue that's expected to sideline him in Week 17, McCaffrey again didn't mix into any drills. The 49ers can make a ruling on McCaffrey's status on Friday's injury report, which, if it comes to pass, will thrust Kaelon Black into the lead role out of San Francisco's backfield.
 - **Mike Washington Jr.** — Mike Washington - Out this week (2027-01-01T20:47:18Z)
   - Washington was forced out of the Raiders' Week 16 win over the Titans due to a concussion that continues to affect him. The 2026 fourth-rounder thus has one more opportunity to see game action, a week from Sunday against the Chiefs.  This weekend, Dylan Laube is on hand to provide depth behind top back Ashton Jeanty, with Owen Wright and Roman Hemby candidates to be elevated from the Las Vegas practice squad Saturday.
-- **NEW — George Pickens** — Brian Schottenheimer has had Open Conversations With George Pickens (2027-01-01T20:39:18Z)
+- **George Pickens** — Brian Schottenheimer has had Open Conversations With George Pickens (2027-01-01T20:39:18Z)
   - Source: https://www.rotoballer.com/player-news/hc-schottenheimer-says-he-has-open-conversations-with-george-pickens-amid-recent/2035898
 - **Davante Adams** — Davante Adams - Ruled out for Sunday's game (2027-01-01T20:35:44Z)
   - Adams was gearing up for a return last week but then felt "grabbing" in his hamstring during a practice. He didn't end up playing, hasn't practiced since, and will now miss another game. The Rams may be eliminated from playoff contention before Week 18, in which case Adams likely would sit even if his hamstring improves.
@@ -142,27 +180,27 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Denzel Boston** — Denzel Boston (hamstring) off injury report for Week 17 (2027-01-01T20:05:21.914000Z)
   - Boston popped up on the injury report after experiencing hamstring tightness Thursday, but will suit up and offer quarterback Shedeur Sanders another impactful pass-catching option against the Colts Sunday.
   - Source: https://www.fantasypros.com/nfl/news/630412/denzel-boston-hamstring-off-injury-report-week-17.php
-- **NEW — De'Zhaun Stribling** — De'Zhaun Stribling Will Not be Activated for Sunday (2027-01-01T20:05:13Z)
+- **De'Zhaun Stribling** — De'Zhaun Stribling Will Not be Activated for Sunday (2027-01-01T20:05:13Z)
   - Source: https://www.rotoballer.com/player-news/dezhaun-stribling-will-not-be-activated-for-sunday/2036276
-- **NEW — Woody Marks** — Woody Marks Officially Misses Practice Again on Friday (2027-01-01T19:57:13Z)
+- **Woody Marks** — Woody Marks Officially Misses Practice Again on Friday (2027-01-01T19:57:13Z)
   - Source: https://www.rotoballer.com/player-news/woody-marks-tank-dell-officially-miss-practice-for-second-straight-day-friday/2036224
-- **NEW — J.J. McCarthy** — J.J. McCarthy Placed on Injured Reserve, Out at Least Four Games (2027-01-01T19:46:14Z)
+- **J.J. McCarthy** — J.J. McCarthy Placed on Injured Reserve, Out at Least Four Games (2027-01-01T19:46:14Z)
   - Source: https://www.rotoballer.com/player-news/j-j-mccarthy-placed-on-ir-out-at-least-four-games/2036293
 - **Dalton Kincaid** — Dalton Kincaid (hip) questionable for Week 17 (2027-01-01T19:45:22.041000Z)
   - Kincaid will look to progress through pregame testing without any issues in hopes of suiting up against the Dolphins. Jackson Hawes and Zach Davidson could be in line for large workloads at tight end with Dawson Knox (ankle/knee) already ruled out.
   - Source: https://www.fantasypros.com/nfl/news/630408/dalton-kincaid-hip-questionable-week-17.php
-- **NEW — Eli Stowers** — Will Rookie Eli Stowers Be More Involved for Eagles Vs. 49ers? (2027-01-01T19:40:11Z)
+- **Eli Stowers** — Will Rookie Eli Stowers Be More Involved for Eagles Vs. 49ers? (2027-01-01T19:40:11Z)
   - Source: https://www.rotoballer.com/player-news/will-rookie-eli-stowers-be-more-involved-for-eagles-vs-49ers/2036431
-- **NEW — Darius Cooper** — Darius Cooper Could Return and Play Increased Role Vs. 49ers (2027-01-01T19:39:16Z)
+- **Darius Cooper** — Darius Cooper Could Return and Play Increased Role Vs. 49ers (2027-01-01T19:39:16Z)
   - Source: https://www.rotoballer.com/player-news/darius-cooper-could-return-and-play-increased-role-vs-49ers/2036429
 - **DJ Moore** — DJ Moore (knee) ruled out for Week 17 (2027-01-01T19:35:21.572000Z)
   - Moore will not suit up after being unable to practice throughout the week for head coach Joe Brady, with Khalil Shakir, Keon Coleman, and Tyrell Shavers to see increased snaps against the Dolphins Sunday.
   - Source: https://www.fantasypros.com/nfl/news/630406/dj-moore-knee-ruled-out-week-17.php
-- **NEW — Dallas Goedert** — Dallas Goedert Has Safe Floor in Matchup Vs. 49ers (2027-01-01T19:34:15Z)
+- **Dallas Goedert** — Dallas Goedert Has Safe Floor in Matchup Vs. 49ers (2027-01-01T19:34:15Z)
   - Source: https://www.rotoballer.com/player-news/dallas-goedert-has-safe-floor-in-matchup-vs-49ers/2036422
-- **NEW — Makai Lemon** — Makai Lemon Should Operate as No. 1 WR for Eagles Vs. 49ers (2027-01-01T19:33:13Z)
+- **Makai Lemon** — Makai Lemon Should Operate as No. 1 WR for Eagles Vs. 49ers (2027-01-01T19:33:13Z)
   - Source: https://www.rotoballer.com/player-news/makai-lemon-should-operate-as-no-1-wr-for-eagles-vs-49ers/2036420
-- **NEW — Tank Bigsby** — Tank Bigsby Could Lead Philly's Backfield Vs. 49ers (2027-01-01T19:31:12Z)
+- **Tank Bigsby** — Tank Bigsby Could Lead Philly's Backfield Vs. 49ers (2027-01-01T19:31:12Z)
   - Source: https://www.rotoballer.com/player-news/tank-bigsby-could-lead-phillys-backfield-vs-49ers/2036416
 - **Tee Higgins** — Tee Higgins surpasses 100 yards in Week 17 win over Ravens (2027-01-01T19:25:21.723000Z)
   - Higgins has heated back up in the Cincinnati passing attack of late, recording six or more receptions and over 95 receiving yards in two of his last three games. The streaky wideout could be in line for reduced snaps for a Bengals team with little to play for in a Week 18 matchup against the Cleveland Browns.
@@ -173,54 +211,11 @@ Undocumented Sleeper GraphQL feed for players rostered in this league.
 - **Joe Burrow** — Joe Burrow tosses four touchdowns in Week 17 win over Ravens (2027-01-01T19:25:21.699000Z)
   - Burrow has been dynamic behind center of late, passing for two or more touchdowns in each of his last three games. The signal-caller could see reduced snaps in a Week 18 matchup against the Cleveland Browns with a postseason berth already locked up for the Bengals, recording 4,543 passing yards to go along with 40 touchdowns and just eight interceptions so far this season.
   - Source: https://www.fantasypros.com/nfl/news/630405/joe-burrow-tosses-four-touchdowns-week-17-win-over-ravens.php
-- **NEW — Savion Williams** — Savion Williams Faces Tough Test Against Houston (2027-01-01T19:24:15Z)
+- **Savion Williams** — Savion Williams Faces Tough Test Against Houston (2027-01-01T19:24:15Z)
   - Source: https://www.rotoballer.com/player-news/savion-williams-faces-tough-test-against-houston/2036408
 - **Audric Estime** — Audric Estime - Listed as questionable for Sunday (2027-01-01T19:23:39Z)
   - After opening the week with back-to-back absences due to the illness, Estime returned to a limited practice Friday. Saints coach Kellen Moore said he expects Estime to play, in which case the RB will continue in his timeshare with Travis Etienne.
 - **Jahmyr Gibbs** — Jahmyr Gibbs - Practicing Friday (2027-01-01T19:18:56Z)
   - After sitting out Thursday's practice, Gibbs appears on track to handle his usual role Sunday in a game that will determine the NFC North champion.
-- **NEW — Christian Watson** — Christian Watson Looks to Bounce Back Against Texans (2027-01-01T19:16:11Z)
+- **Christian Watson** — Christian Watson Looks to Bounce Back Against Texans (2027-01-01T19:16:11Z)
   - Source: https://www.rotoballer.com/player-news/christian-watson-looks-to-bounce-back-against-texans/2036398
-- **Chase Brown** — Chase Brown bottled up in Week 17 win (2027-01-01T19:15:21.930000Z)
-  - Brown fell victim to a strong Baltimore rushing defense Thursday night, rushing for less than 4.5 yards per carry for the first time in his last four games. The running back will look for more productive results in a Week 18 matchup against the Cleveland Browns.
-  - Source: https://www.fantasypros.com/nfl/news/630402/chase-brown-bottled-up-week-17-win.php
-- **Samaje Perine** — Samaje Perine held in check in Week 17 win (2027-01-01T19:15:21.748000Z)
-  - Perine was unable to find much room against a stout Baltimore rushing defense, averaging just 2.8 yards per carry in the win. The running back will look to offer more impactful results out of the backfield in Week 18 against the Cleveland Browns.
-  - Source: https://www.fantasypros.com/nfl/news/630401/samaje-perine-held-check-week-17-win.php
-- **Chris Boswell** — Chris Boswell - Good to go (2027-01-01T19:09:42Z)
-  - Boswell missed Wednesday's practice but made it back to full participation Friday. He's ready for Sunday's game in Tennessee.
-- **Pat Freiermuth** — Pat Freiermuth - Cleared for Week 17 return (2027-01-01T19:08:21Z)
-  - Freiermuth upgraded to full practice participation Friday and should be ready for his usual role as the Steelers fight for a wild-card spot. Rookie quarterback Drew Allar will make his first career start this Sunday.
-- **Dalton Kincaid** — Dalton Kincaid - Listed as questionable for Week 17 (2027-01-01T19:02:10Z)
-  - Kincaid, who came out of Week 16 action managing a hip issue, was listed as a limited participant in Wednesday's walk-through before logging a DNP on Thursday. The tight end's return to practice Friday is a good sign with regard to his availability for Sunday's 1:00 p.m. ET kickoff, but his official questionable designation nonetheless makes his status worth tracking until then. If active, Kincaid would lead Buffalo's TE corps this weekend, with Jackson Hawes and Zach Davidson mixing in. Both Dawson Knox (ankle/knee) and Keleki Latu (thumb) have been ruled out versus Miami.
-- **NEW — Cooper Kupp** — Cooper Kupp Difficult to Trust in Week 17 (2027-01-01T19:01:12Z)
-  - Source: https://www.rotoballer.com/player-news/cooper-kupp-difficult-to-trust-in-week-17/2036387
-- **NEW — Matthew Golden** — Matthew Golden Remains a WR1 Against Houston (2027-01-01T18:57:12Z)
-  - Source: https://www.rotoballer.com/player-news/matthew-golden-remains-a-wr1-against-houston/2036383
-- **Denzel Boston** — Denzel Boston - No injury designation for Week 17 (2027-01-01T18:49:33Z)
-  - Boston was added to the Browns' Week 17 injury report Thursday due to a listed hamstring injury. However, coach Todd Monken downplayed the wideout's downgrade in participation, noting that Boston simply had some hamstring tightness, so the team was cautious with him Thursday, per Scott Petrak of the Elyria Chronicle-Telegram. Following his return to practice Friday, Boston was cleared to face Indy on Sunday, and he'll look to build off a Week 16 effort that saw him catch five of his six targets for 79 yards and a touchdown in a 23-20 overtime loss to the Ravens this past Sunday.
-- **Rhamondre Stevenson** — Rhamondre Stevenson Questionable vs. Broncos (2027-01-01T18:38:32Z)
-  - Source: https://www.rotoballer.com/player-news/rhamondre-stevenson-knee-questionable-vs-broncos/2036258
-- **DJ Moore** — DJ Moore - Won't play Sunday (2027-01-01T18:37:10Z)
-  - Moore's looming  absence comes as no surprise after the wideout was unable to practice this week. His next chance to see game action will arrive in Week 18 against the Jets, but whether or not Moore plays then hinges both on the soundness of his knee and what the Bills are playing for in their regular-season finale. With a win over Miami this weekend, Buffalo would clinch the top playoff seed in the AFC.
-- **Evan McPherson** — Evan McPherson misses field goal in Week 17 (2027-01-01T18:35:21.528000Z)
-  - McPherson continues a productive stretch of late, recording eight or more points in each of his last three contests. The kicker will look for another impactful performance to close out the season in a Week 18 contest against the Cleveland Browns.
-  - Source: https://www.fantasypros.com/nfl/news/630392/evan-mcpherson-misses-field-goal-week-17.php
-- **Kyle Pitts Sr.** — Kyle Pitts - Ready for Week 17 (2027-01-01T18:31:25Z)
-  - Despite enduring practice restrictions for a fourth week in row, Pitts will continue to play through a foot injury. In the tight end's previous three appearances while dealing with the concern, he put up a 13-121-1 line on 21 targets during that span.
-- **Bucky Irving** — Bucky Irving Ruled Out in Week 17 (2027-01-01T18:29:16Z)
-  - Source: https://www.rotoballer.com/player-news/bucky-irving-ruled-out-in-week-17/2036253
-- **Jordan Love** — Jordan Love Remains a Strong QB1 Option in Week 17 (2027-01-01T18:27:11Z)
-  - Source: https://www.rotoballer.com/player-news/jordan-love-remains-a-strong-qb1-option-in-week-17/2036366
-- **TreVeyon Henderson** — TreVeyon Henderson - Won't play Sunday (2027-01-01T18:25:36Z)
-  - Henderson, who last played Oct. 22 against the Bears, didn't practice at all this week, and now has one more chance to suit up for regular-season action when the Patriots face the Dolphins on Jan. 10. In his ongoing absence, Rhamondre Stevenson (knee), Corey Kiner and Lan Larison are on track to handle the team's backfield duties this weekend. Per Kyed, the 21-day window to activate Henderson from IR expires Tuesday, Jan. 5. If he's not activated by then, his 2026 season will be over.
-- **Jahmyr Gibbs** — Jahmyr Gibbs (ankle) good to go Sunday (2027-01-01T18:25:21.571000Z)
-  - Gibbs popped back up on the injury report Thursday with an ankle issue after originally being cleared earlier in the week, offering an explosive RB1 option in all formats facing a tough Chicago Bears defense in Week 17.
-  - Source: https://www.fantasypros.com/nfl/news/630391/jahmyr-gibbs-ankle-good-to-go-sunday.php
-- **Drake London** — Drake London - Clear for Week 17 (2027-01-01T18:19:03Z)
-  - London ended Week 17 prep with back-to-back full practices, and after gaining clearance from an independent neurologist, he's good to go ahead of Sunday's matchup. Prior to suffering a concussion in Week 15 at Washington, he tallied 100-plus receiving yards in three of the previous four contests.
-- **Bijan Robinson** — Bijan Robinson - No Week 17 injury designation (2027-01-01T18:16:29Z)
-  - The Falcons' star running back sustained a knee injury during the team's Week 15 win at Washington and then missed this past Sunday's loss to the Buccaneers. However, following a week of full practice participation, Robinson is good to go in Week 17 and ready to handle the featured role that has led to him averaging 18.4 carries for 87.1 yards with seven TDs to go along with 49 catches (on 66 targets) for 422 yards and a pair of receiving scores through 14 contests to date.
-- **Bijan Robinson** — Bijan Robinson (knee) cleared to play Sunday (2027-01-01T18:15:21.517000Z)
-  - Robinson is good to go after sitting out Week 16 due to the knee issue, offering head coach Kevin Stefanski a dynamic backfield option against the New Orleans Saints Sunday.
-  - Source: https://www.fantasypros.com/nfl/news/630389/bijan-robinson-knee-cleared-to-play-sunday.php
